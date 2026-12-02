@@ -1,0 +1,182 @@
+{
+ "panel1": {
+  "YT": {
+   "id": "ep01",
+   "tipo": "ancla"
+  },
+  "TQ": {
+   "id": "ep02",
+   "tipo": "ancla"
+  },
+  "AG": {
+   "id": "ep04",
+   "tipo": "ancla"
+  },
+  "YX": {
+   "id": "ep05",
+   "tipo": "ancla"
+  },
+  "UD": {
+   "id": "A-v1b",
+   "tipo": "candidato"
+  },
+  "DJ": {
+   "id": "ep07",
+   "tipo": "ancla"
+  },
+  "JE": {
+   "id": "ep03",
+   "tipo": "ancla"
+  }
+ },
+ "panel2": {
+  "GU": {
+   "id": "ep01",
+   "tipo": "ancla"
+  },
+  "UM": {
+   "id": "ep03",
+   "tipo": "ancla"
+  },
+  "HA": {
+   "id": "C-v1b",
+   "tipo": "candidato"
+  },
+  "GE": {
+   "id": "ep05",
+   "tipo": "ancla"
+  },
+  "DZ": {
+   "id": "ep04",
+   "tipo": "ancla"
+  },
+  "GZ": {
+   "id": "ep07",
+   "tipo": "ancla"
+  },
+  "DC": {
+   "id": "ep02",
+   "tipo": "ancla"
+  }
+ },
+ "panel3": {
+  "FO": {
+   "id": "ep04",
+   "tipo": "ancla"
+  },
+  "UI": {
+   "id": "ep05",
+   "tipo": "ancla"
+  },
+  "DK": {
+   "id": "ep07",
+   "tipo": "ancla"
+  },
+  "IS": {
+   "id": "ep02",
+   "tipo": "ancla"
+  },
+  "WH": {
+   "id": "ep01",
+   "tipo": "ancla"
+  },
+  "IA": {
+   "id": "A-v1b",
+   "tipo": "candidato"
+  },
+  "SJ": {
+   "id": "ep03",
+   "tipo": "ancla"
+  }
+ },
+ "panel4": {
+  "WR": {
+   "id": "ep07",
+   "tipo": "ancla"
+  },
+  "MB": {
+   "id": "ep02",
+   "tipo": "ancla"
+  },
+  "TK": {
+   "id": "ep01",
+   "tipo": "ancla"
+  },
+  "UT": {
+   "id": "C-v1b",
+   "tipo": "candidato"
+  },
+  "AF": {
+   "id": "ep05",
+   "tipo": "ancla"
+  },
+  "RY": {
+   "id": "ep04",
+   "tipo": "ancla"
+  },
+  "SF": {
+   "id": "ep03",
+   "tipo": "ancla"
+  }
+ },
+ "panel5": {
+  "CF": {
+   "id": "A-v1b",
+   "tipo": "candidato"
+  },
+  "YP": {
+   "id": "ep05",
+   "tipo": "ancla"
+  },
+  "DP": {
+   "id": "ep01",
+   "tipo": "ancla"
+  },
+  "BZ": {
+   "id": "ep03",
+   "tipo": "ancla"
+  },
+  "ZJ": {
+   "id": "ep07",
+   "tipo": "ancla"
+  },
+  "QN": {
+   "id": "ep02",
+   "tipo": "ancla"
+  },
+  "AZ": {
+   "id": "ep04",
+   "tipo": "ancla"
+  }
+ },
+ "panel6": {
+  "FX": {
+   "id": "ep01",
+   "tipo": "ancla"
+  },
+  "OB": {
+   "id": "ep05",
+   "tipo": "ancla"
+  },
+  "YU": {
+   "id": "C-v1b",
+   "tipo": "candidato"
+  },
+  "UU": {
+   "id": "ep04",
+   "tipo": "ancla"
+  },
+  "ZU": {
+   "id": "ep02",
+   "tipo": "ancla"
+  },
+  "ZD": {
+   "id": "ep07",
+   "tipo": "ancla"
+  },
+  "ED": {
+   "id": "ep03",
+   "tipo": "ancla"
+  }
+ }
+}

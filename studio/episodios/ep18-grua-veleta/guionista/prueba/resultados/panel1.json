@@ -1,0 +1,88 @@
+{
+ "perfil": "Matías, 31, Monterrey, mecánico, con sonido",
+ "videos": [
+  {
+   "codigo": "YT",
+   "se_queda_2s": false,
+   "por_que_2s": "Un helado y un dolor de cabeza, ya lo sé, es lo de siempre.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 12,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "TQ",
+   "se_queda_2s": true,
+   "por_que_2s": "Un pájaro que se come un ají y no siente nada, y un ratón echando fuego. Quiero ver por qué.",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 55,
+   "lo_manda": true,
+   "a_quien": "Al compa que presume que aguanta el picante",
+   "pregunta_que_te_dejo": "¿Por qué el pájaro no siente el ají?"
+  },
+  {
+   "codigo": "AG",
+   "se_queda_2s": true,
+   "por_que_2s": "Me pasa en mi baño todos los días y nunca supe por qué.",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 68,
+   "lo_manda": true,
+   "a_quien": "A mi esposa, siempre se queja de la cortina",
+   "pregunta_que_te_dejo": "¿Por qué la cortina se me pega?"
+  },
+  {
+   "codigo": "YX",
+   "se_queda_2s": false,
+   "por_que_2s": "Dice SIMULACIÓN y el tipo flota. Es puro humo, no me muestra nada real.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 8,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "UD",
+   "se_queda_2s": true,
+   "por_que_2s": "Una grúa girando sola con la cabina vacía, de noche. Es de mi rubro y quiero saber qué pasa.",
+   "se_va_en": "Pero un cartel colgado agarra viento y la puede trabar.",
+   "lo_ve_entero_pct": 50,
+   "lo_manda": true,
+   "a_quien": "A un compa que trabaja en obra",
+   "pregunta_que_te_dejo": "¿Por qué gira sola la grúa y nadie la maneja?"
+  },
+  {
+   "codigo": "DJ",
+   "se_queda_2s": true,
+   "por_que_2s": "Veo el edificio bajando de verdad con el contador de pisos. Quiero ver cómo lo hacen sin explosión.",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 62,
+   "lo_manda": true,
+   "a_quien": "A mi cuñado que es ingeniero civil",
+   "pregunta_que_te_dejo": "¿Cómo botan un rascacielos sin explosión?"
+  },
+  {
+   "codigo": "JE",
+   "se_queda_2s": true,
+   "por_que_2s": "Un edificio con patas que se fue caminando. Suena a mentira, quiero ver si lo muestran.",
+   "se_va_en": "Y por qué no usaron rieles",
+   "lo_ve_entero_pct": 45,
+   "lo_manda": true,
+   "a_quien": "A mis compas del taller",
+   "pregunta_que_te_dejo": "¿Cómo camina un edificio de cinco pisos?"
+  }
+ ],
+ "orden": [
+  "DJ",
+  "AG",
+  "UD",
+  "TQ",
+  "JE",
+  "YT",
+  "YX"
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "f1a84cb0499e82cd7eb66381404e16d9682c72fe043abba90d8b77f47d8699cd"
+ }
+}

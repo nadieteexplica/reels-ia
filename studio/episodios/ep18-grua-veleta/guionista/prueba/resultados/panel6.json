@@ -1,0 +1,88 @@
+{
+ "perfil": "Ximena, 28, Ciudad de México",
+ "videos": [
+  {
+   "codigo": "FX",
+   "se_queda_2s": true,
+   "por_que_2s": "Me pasa siempre con el helado, me sentí identificada. Pero el arranque 'te comes un helado y zas' ya me suena a todos los datos curiosos.",
+   "se_va_en": "En 2012, científicos de Harvard lo midieron con trece voluntarios y agua helada.",
+   "lo_ve_entero_pct": 40,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿Por qué me duele la frente si el frío está en la boca?"
+  },
+  {
+   "codigo": "OB",
+   "se_queda_2s": true,
+   "por_que_2s": "Podría flotar con un imán, qué raro. La etiqueta SIMULACIÓN y el señor con casco no me dicen nada.",
+   "se_va_en": "Primero: un hueco donde quepas.",
+   "lo_ve_entero_pct": 35,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿De verdad podría flotar?"
+  },
+  {
+   "codigo": "YU",
+   "se_queda_2s": true,
+   "por_que_2s": "Estoy en la cama de noche y dice que la grúa frente a mi ventana gira sola. Me da un poco de miedo y de curiosidad. Se ve oscuro y distinto a los otros.",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 75,
+   "lo_manda": true,
+   "a_quien": "A mi pareja, porque vivimos frente a una obra.",
+   "pregunta_que_te_dejo": "¿Quién la maneja si la cabina está vacía?"
+  },
+  {
+   "codigo": "UU",
+   "se_queda_2s": true,
+   "por_que_2s": "La cortina de la ducha me la hace todos los días. Me dio risa porque sé exactamente cómo se siente.",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 70,
+   "lo_manda": true,
+   "a_quien": "A mi pareja, que siempre se queja de la cortina.",
+   "pregunta_que_te_dejo": "¿Por qué la cortina se me pega si no hay nadie?"
+  },
+  {
+   "codigo": "ZU",
+   "se_queda_2s": true,
+   "por_que_2s": "Un pájaro con un ají y un ratón echando fuego, me dio risa. Pero la frase de arranque es normalita.",
+   "se_va_en": "En Arizona, científicos filmaron un chiltepín, un ají silvestre.",
+   "lo_ve_entero_pct": 35,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿Por qué el pájaro no siente el picante?"
+  },
+  {
+   "codigo": "ZD",
+   "se_queda_2s": false,
+   "por_que_2s": "Un edificio japonés y muchos textos y números. Me cansa leer en la cama.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 5,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "ED",
+   "se_queda_2s": true,
+   "por_que_2s": "Un edificio que se fue caminando me suena a chiste y quiero saber cómo. Pero el plano es sosito.",
+   "se_va_en": "Primero cavaron alrededor.",
+   "lo_ve_entero_pct": 30,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿Cómo camina un edificio?"
+  }
+ ],
+ "orden": [
+  "YU",
+  "UU",
+  "FX",
+  "ED",
+  "ZU",
+  "OB",
+  "ZD"
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "61f46ad9d53cc5575ed904e8faed26426e238bcfc5eebc09517e9fb6494ee11a"
+ }
+}

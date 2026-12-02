@@ -1,0 +1,186 @@
+{
+ "paneles": 6,
+ "calibracion": {
+  "rho_quedan_vs_yt_se_quedo": 0.7,
+  "rho_quedan_vs_ig_pasa_3s": 0.58,
+  "rho_borda_vs_yt_vistas": 0.52,
+  "peor_real": "ep05",
+  "peor_real_en_ultimo_tercio": true,
+  "rho_quedan_vs_yt_se_quedo_sin_el_peor": 0.45,
+  "se_puede_usar_para_descartar": true
+ },
+ "videos": {
+  "ep01": {
+   "tipo": "ancla",
+   "quedan_2s": 66.7,
+   "entero": 25.8,
+   "manda": 33.3,
+   "borda": 0.583,
+   "se_va_en": [
+    "cuadro0",
+    "Su nombre científico es ganglioneuralgia esfenopalatina.",
+    "Su nombre científico es ganglioneuralgia esfenopalatina.",
+    "El helado toca el techo de tu boca y lo enfría de golpe.",
+    "cuadro0",
+    "En 2012, científicos de Harvard lo midieron con trece voluntarios y agua helada."
+   ],
+   "por_que_2s": [
+    "Un helado y un dolor de cabeza, ya lo sé, es lo de siempre.",
+    "Personaje 3D lindo mordiendo un helado y la frente que se pone roja, se entiende al tiro y me pasa a mí.",
+    "Todos hemos sentido el dolor de helado en la frente",
+    "Un muñeco 3D con cara de dolor por el helado, me pasó mil veces y se entiende mudo.",
+    "Personaje 3D caricaturesco comiendo helado, se ve hecho con IA y es un tema muy visto.",
+    "Me pasa siempre con el helado, me sentí identificada. Pero el arranque 'te comes un helado y zas' ya me suena a todos los datos curiosos."
+   ]
+  },
+  "ep02": {
+   "tipo": "ancla",
+   "quedan_2s": 66.7,
+   "entero": 26.7,
+   "manda": 33.3,
+   "borda": 0.583,
+   "se_va_en": [
+    "final",
+    "Los científicos creen que el picante es un guardia.",
+    "cuadro0",
+    "Los pájaros tienen la misma alarma, pero la capsaicina no la activa.",
+    "cuadro0",
+    "En Arizona, científicos filmaron un chiltepín, un ají silvestre."
+   ],
+   "por_que_2s": [
+    "Un pájaro que se come un ají y no siente nada, y un ratón echando fuego. Quiero ver por qué.",
+    "Pajarito con ají y un ratón botando fuego, es chistoso y se ve colorido.",
+    "Pájaro con ají y un ratón con fuego, raro y confuso",
+    "Un pájaro con un ají en el pico y un ratón tirando fuego, es absurdo y gracioso.",
+    "Pájaro y ratón con fuego, animación que parece IA; no me convence.",
+    "Un pájaro con un ají y un ratón echando fuego, me dio risa. Pero la frase de arranque es normalita."
+   ]
+  },
+  "ep04": {
+   "tipo": "ancla",
+   "quedan_2s": 83.3,
+   "entero": 53.0,
+   "manda": 83.3,
+   "borda": 0.167,
+   "se_va_en": [
+    "final",
+    "final",
+    "final",
+    "Mira la ducha por dentro.",
+    "cuadro0",
+    "final"
+   ],
+   "por_que_2s": [
+    "Me pasa en mi baño todos los días y nunca supe por qué.",
+    "Me pasa siempre: el señor con espuma y la cortina que se le pega, es gracioso y no necesita sonido.",
+    "Me pasa en mi baño, entendí rápido lo de la cortina",
+    "Un tipo con bigote lleno de espuma y la cortina de la ducha, me pasa todo el tiempo y es cómico.",
+    "Hombre con espuma en la ducha, se ve generado; tema trillado.",
+    "La cortina de la ducha me la hace todos los días. Me dio risa porque sé exactamente cómo se siente."
+   ]
+  },
+  "ep05": {
+   "tipo": "ancla",
+   "quedan_2s": 16.7,
+   "entero": 5.8,
+   "manda": 0.0,
+   "borda": 0.972,
+   "se_va_en": [
+    "cuadro0",
+    "cuadro0",
+    "cuadro0",
+    "cuadro0",
+    "cuadro0",
+    "Primero: un hueco donde quepas."
+   ],
+   "por_que_2s": [
+    "Dice SIMULACIÓN y el tipo flota. Es puro humo, no me muestra nada real.",
+    "Etiqueta SIMULACIÓN y un señor chiquito con casco flotando, se ve feo y confuso.",
+    "Dice simulación, un wey flotando en el aire, no sé qué veo",
+    "Dice simulación, un tipo con casco flotando, parece clase de física.",
+    "Etiqueta SIMULACIÓN y un tipo flotando, se ve a IA/render; desliza.",
+    "Podría flotar con un imán, qué raro. La etiqueta SIMULACIÓN y el señor con casco no me dicen nada."
+   ]
+  },
+  "A-v1b": {
+   "tipo": "candidato",
+   "quedan_2s": 66.7,
+   "entero": 37.3,
+   "manda": 66.7,
+   "borda": 0.333,
+   "se_va_en": [
+    "Pero un cartel colgado agarra viento y la puede trabar.",
+    "cuadro0",
+    "final"
+   ],
+   "por_que_2s": [
+    "Una grúa girando sola con la cabina vacía, de noche. Es de mi rubro y quiero saber qué pasa.",
+    "Grúa de noche, no entendí qué onda con la almohada y la ventana, y la grúa gira porque sí",
+    "Grúa de noche frente a mi ventana, cabina vacía y gira sola; mecánica real, me intriga."
+   ]
+  },
+  "ep07": {
+   "tipo": "ancla",
+   "quedan_2s": 66.7,
+   "entero": 35.3,
+   "manda": 50.0,
+   "borda": 0.472,
+   "se_va_en": [
+    "final",
+    "cuadro0",
+    "final",
+    "Primero, meten columnas de acero y lo paran sobre quince gatos hidráulicos, como un sombrero gigante.",
+    "Dos pisos cada diez días.",
+    "cuadro0"
+   ],
+   "por_que_2s": [
+    "Veo el edificio bajando de verdad con el contador de pisos. Quiero ver cómo lo hacen sin explosión.",
+    "Tres textos y un contador al mismo tiempo, se ve cargado y no entiendo qué mirar.",
+    "Edificio que va bajando con contador, quiero ver cómo lo tiran",
+    "Se ve un edificio gigante que va bajando y el contador de pisos, es raro y visual, se entiende sin sonido.",
+    "Contador de pisos bajando, demolición sin explosión; ingeniería real, me pica la curiosidad.",
+    "Un edificio japonés y muchos textos y números. Me cansa leer en la cama."
+   ]
+  },
+  "ep03": {
+   "tipo": "ancla",
+   "quedan_2s": 100.0,
+   "entero": 40.8,
+   "manda": 66.7,
+   "borda": 0.389,
+   "se_va_en": [
+    "Y por qué no usaron rieles",
+    "Las patas van en dos grupos. Uno aguanta el peso.",
+    "Según el jefe técnico, es como ponerle muletas para que se pare y camine.",
+    "Primero cavaron alrededor.",
+    "Según el jefe técnico, es como ponerle muletas para que se pare y camine.",
+    "Primero cavaron alrededor."
+   ],
+   "por_que_2s": [
+    "Un edificio con patas que se fue caminando. Suena a mentira, quiero ver si lo muestran.",
+    "Un edificio de ladrillo sobre patas de colores, se ve raro y bonito, y dice que se fue caminando.",
+    "Un edificio que camina, quiero ver cómo",
+    "Un edificio con patas que camina, es absurdo y me da ganas de ver cómo.",
+    "Edificio de ladrillo sobre patas, 'se fue caminando'; quiero ver cómo lo hacen de verdad.",
+    "Un edificio que se fue caminando me suena a chiste y quiero saber cómo. Pero el plano es sosito."
+   ]
+  },
+  "C-v1b": {
+   "tipo": "candidato",
+   "quedan_2s": 66.7,
+   "entero": 41.7,
+   "manda": 66.7,
+   "borda": 0.333,
+   "se_va_en": [
+    "Y lo gira hasta dejarlo atrás, como la cola de una veleta.",
+    "cuadro0",
+    "final"
+   ],
+   "por_que_2s": [
+    "Noche, grúa girando detrás de la ventana y el texto grande NADIE LA ESTÁ MANEJANDO, da cosita y se lee sin sonido.",
+    "Pantalla oscura con una grúa y un texto, pero no me hace gracia ni me da curiosidad; parece un video de miedo o de obras.",
+    "Estoy en la cama de noche y dice que la grúa frente a mi ventana gira sola. Me da un poco de miedo y de curiosidad. Se ve oscuro y distinto a los otros."
+   ]
+  }
+ }
+}

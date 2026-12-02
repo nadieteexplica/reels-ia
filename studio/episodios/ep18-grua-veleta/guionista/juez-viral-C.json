@@ -1,0 +1,40 @@
+{
+ "guion": "/private/tmp/claude-501/-Users-tomas-Desktop-Proyecto-reels-ia/5bd96d4a-fc2c-45e7-adcc-b6abca51aae9/scratchpad/ciega-C.md",
+ "comparado_con": "ojos-al-dormir",
+ "gancho": {
+  "veredicto": "GANA",
+  "por_que": "En el cuadro 0 (0,0 s) la pluma ya se mueve con la cabina vacía y la píldora NADIE LA ESTÁ MANEJANDO. Ya se ve algo imposible, mientras que en ojos el cuadro 0 es un ojo quieto y lo raro recién llega en el s 3. Gana por la imagen, no por la voz. 'Mientras duermes' (0–1 s) es preámbulo igual que el 'cada noche, al dormirte' de ojos, 'gira sola' cae en el ~3 s como su 'blanco', y la voz del gancho dura 4,2 s contra 3,4 s. Deja abierta una pregunta que el espectador cree poder contestar (¿se soltó?, ¿el viento?). Riesgo: 'tu ventana' con grúa es menos universal que 'tus ojos'."
+ },
+ "medio": {
+  "veredicto": "EMPATA",
+  "por_que": "Es más denso que ojos: entra un peldaño nuevo cada 2–4 s (4,2 freno suelto · 10,3 brazo largo · 13,9 veleta · 20,0 cara más chica · 25,5 cartel · 31,4 de costado · 34,9 se cae · 38,5 Inglaterra), contra uno cada 8–10 s en ojos. Los peldaños van unidos con 'porque / así / por eso' y hay re-gancho al 15 % (7,1 s) y al 61 % (29,4 s). Lo que le quita el GANA son tres frases que no avanzan: 17,8 s repite lo que la veleta ya dijo, 23,6 s repite 'cara más chica' y 29,4 s es la fórmula genérica de ojos. A eso se suma que los peldaños 3 y 4 son técnicos y ninguno sorprende solo, como sí sorprenden la córnea o las legañas. Salto confuso en 29,4–31,4 s: se pasa del cartel a 'Trabada' sin que la voz diga que es el freno puesto, y uno puede creer que la traba el cartel. Ningún tramo pasa de ~6 s sin novedad. Los más justos son 6,5→12,5 s (sólo la pregunta en medio) y 23,0→27,5 s (sólo una reformulación).",
+  "segundos_sin_novedad": []
+ },
+ "final": {
+  "veredicto": "GANA",
+  "por_que": "Ojos no tiene remate ni loop visible. Aquí el remate en 42,4 s ('la que debería asustarte es la grúa quieta') es la frase más fuerte y da vuelta el miedo del gancho. 'Quieta' empalma con 'gira sola' en la misma ventana del cuadro 0 (45,6–48,2 s), así que el loop funciona en la voz y en la imagen. El CTA en 45,6 s sale de la ventana del gancho. Es menos gracioso que 'el amigo que da miedo cuando duerme', pero es una persona concreta.",
+  "cta_ligado_al_contenido": true
+ },
+ "frases_debiles": [
+  {
+   "segundo": "17,8",
+   "frase": "Si el viento cambia, vuelve a girar.",
+   "arreglo": "La veleta de 13,9 s ya lo dice, así que la frase se repite. Sácala y pon esos 2 s en el peldaño 4, o júntala con la anterior: 'Y lo gira como veleta, cada vez que cambia el viento'."
+  },
+  {
+   "segundo": "23,6",
+   "frase": "Mucha menos fuerza sobre la grúa.",
+   "arreglo": "Repite 'cara más chica' con otras palabras. Cámbiala por un número con fuente ('el viento la empuja X veces menos') o pégala a la frase anterior: 'Así el viento la ve de punta y casi no la empuja'."
+  },
+  {
+   "segundo": "29,4",
+   "frase": "Y aquí viene lo bueno.",
+   "arreglo": "Es una etiqueta genérica copiada de ojos y además deja ambiguo el 'Trabada' que sigue. Cámbiala por un re-gancho con contenido que nombre el freno: '¿Y si alguien se olvida de soltar el freno?'. Así queda claro que lo que traba la grúa es el freno y no el cartel."
+  }
+ ],
+ "pasa": true,
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "9b9dbe41aa64c178fcfa2148bec7dac55fc0087338d382e870ddf1fb38c5407d"
+ }
+}

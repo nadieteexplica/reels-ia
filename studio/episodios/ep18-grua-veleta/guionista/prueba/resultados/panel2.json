@@ -1,0 +1,88 @@
+{
+ "perfil": "Camila, 22, Medellín",
+ "videos": [
+  {
+   "codigo": "GU",
+   "se_queda_2s": true,
+   "por_que_2s": "Personaje 3D lindo mordiendo un helado y la frente que se pone roja, se entiende al tiro y me pasa a mí.",
+   "se_va_en": "Su nombre científico es ganglioneuralgia esfenopalatina.",
+   "lo_ve_entero_pct": 45,
+   "lo_manda": true,
+   "a_quien": "A mi amiga que siempre se queja del dolor de cabeza con el helado",
+   "pregunta_que_te_dejo": "¿Por qué me duele la frente si el helado se come con la boca?"
+  },
+  {
+   "codigo": "UM",
+   "se_queda_2s": true,
+   "por_que_2s": "Un edificio de ladrillo sobre patas de colores, se ve raro y bonito, y dice que se fue caminando.",
+   "se_va_en": "Las patas van en dos grupos. Uno aguanta el peso.",
+   "lo_ve_entero_pct": 35,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿Cómo camina un edificio?"
+  },
+  {
+   "codigo": "HA",
+   "se_queda_2s": true,
+   "por_que_2s": "Noche, grúa girando detrás de la ventana y el texto grande NADIE LA ESTÁ MANEJANDO, da cosita y se lee sin sonido.",
+   "se_va_en": "Y lo gira hasta dejarlo atrás, como la cola de una veleta.",
+   "lo_ve_entero_pct": 50,
+   "lo_manda": true,
+   "a_quien": "A mi roomie que vive frente a una obra",
+   "pregunta_que_te_dejo": "¿Por qué una grúa gira sola y sin nadie?"
+  },
+  {
+   "codigo": "GE",
+   "se_queda_2s": false,
+   "por_que_2s": "Etiqueta SIMULACIÓN y un señor chiquito con casco flotando, se ve feo y confuso.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 5,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "DZ",
+   "se_queda_2s": true,
+   "por_que_2s": "Me pasa siempre: el señor con espuma y la cortina que se le pega, es gracioso y no necesita sonido.",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 65,
+   "lo_manda": true,
+   "a_quien": "A mi mamá y a mi hermana, que siempre pelean con la cortina",
+   "pregunta_que_te_dejo": "¿Por qué la cortina se me pega aunque el agua esté fría?"
+  },
+  {
+   "codigo": "GZ",
+   "se_queda_2s": false,
+   "por_que_2s": "Tres textos y un contador al mismo tiempo, se ve cargado y no entiendo qué mirar.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 8,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "DC",
+   "se_queda_2s": true,
+   "por_que_2s": "Pajarito con ají y un ratón botando fuego, es chistoso y se ve colorido.",
+   "se_va_en": "Los científicos creen que el picante es un guardia.",
+   "lo_ve_entero_pct": 40,
+   "lo_manda": true,
+   "a_quien": "A mi novio, que se cree inmune al picante",
+   "pregunta_que_te_dejo": "¿Por qué el pájaro no siente el picante?"
+  }
+ ],
+ "orden": [
+  "DZ",
+  "HA",
+  "GU",
+  "DC",
+  "UM",
+  "GZ",
+  "GE"
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "1851fa163d84347b0fb23d6df843ab0659d5e4371da6cba4d194e1151c72fada"
+ }
+}

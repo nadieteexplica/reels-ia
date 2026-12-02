@@ -1,0 +1,24 @@
+{
+ "candidatos": [
+  {
+   "id": "A-v1b",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Marco de ventana oscuro en los bordes. Detrás, grúa torre de cerca: torre ~85 % del alto, pluma en diagonal girando. Luz roja en la punta. Viento en líneas oro. Cabina: HUD VACÍA.",
+   "0_3s": "Primer plano: tu almohada y el marco de la ventana; detrás, la pluma barre el cuadro desde el primer cuadro. En 'sola' se marca la cabina vacía. En 'nadie' la pluma frena y gira al otro lado.",
+   "texto_pantalla_0_3s": "NADIE LA ESTÁ MANEJANDO",
+   "voz_0_3s": "Mientras duermes, la grúa frente a tu ventana gira sola. Nadie la maneja.",
+   "resto": "La dejaron así a propósito. Te toca dejarla sola, y viene viento. Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma. Más de lo que aguanta: se puede doblar, o caer entera. Y ha pasado de verdad. Así que haces lo contrario: le sueltas el freno. Pero ahora gira. ¿Hacia dónde? El viento empuja más al brazo largo y lo deja atrás. Así el viento la ve de punta, y empuja mucho menos. Si cambia el viento, gira con él. Pero un cartel colgado agarra viento y la puede trabar. Sin saberlo, acabas de inventar la veleta más grande de tu barrio. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "C-v1b",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Marco de ventana oscuro en los bordes. Detrás, grúa torre de cerca: torre ~85 % del alto, pluma en diagonal girando. Luz roja en la punta. Viento en líneas oro. Cabina: HUD VACÍA.",
+   "0_3s": "Primer plano: tu almohada y el marco de la ventana; detrás, la pluma barre el cuadro desde el primer cuadro. En 'sola' se marca la cabina vacía. En 'nadie' la pluma frena y gira al otro lado.",
+   "texto_pantalla_0_3s": "NADIE LA ESTÁ MANEJANDO",
+   "voz_0_3s": "Mientras duermes, la grúa frente a tu ventana gira sola. Nadie la maneja.",
+   "resto": "No está rota: le soltaron el freno a propósito. ¿Por qué le soltarías el freno a algo tan grande? Porque el viento empuja más el brazo largo que el corto. Y lo gira hasta dejarlo atrás, como la cola de una veleta. Si el viento cambia, vuelve a girar. Así el viento la ve de punta: su cara más chica. Mucha menos fuerza sobre la grúa. Por eso no le puedes colgar cualquier cartel: podría dejar de girar. Y aquí viene lo bueno. Trabada, el viento le pega de costado a todo el brazo. Se le puede doblar el brazo, o caer la grúa entera. Y ha pasado: en Inglaterra investigaron grúas que se cayeron así. Con viento, la que debería asustarte es la grúa quieta. Mándaselo a quien vive frente a una obra."
+  }
+ ]
+}

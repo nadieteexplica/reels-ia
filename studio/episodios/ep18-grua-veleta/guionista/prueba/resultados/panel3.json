@@ -1,0 +1,88 @@
+{
+ "perfil": "Diego, 24, Guadalajara",
+ "videos": [
+  {
+   "codigo": "FO",
+   "se_queda_2s": true,
+   "por_que_2s": "Me pasa en mi baño, entendí rápido lo de la cortina",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 70,
+   "lo_manda": true,
+   "a_quien": "al grupo de amigos",
+   "pregunta_que_te_dejo": "¿Por qué se me pega la cortina?"
+  },
+  {
+   "codigo": "UI",
+   "se_queda_2s": false,
+   "por_que_2s": "Dice simulación, un wey flotando en el aire, no sé qué veo",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 15,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "DK",
+   "se_queda_2s": true,
+   "por_que_2s": "Edificio que va bajando con contador, quiero ver cómo lo tiran",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 60,
+   "lo_manda": true,
+   "a_quien": "un amigo ingeniero",
+   "pregunta_que_te_dejo": "¿Cómo botan un edificio sin explosión?"
+  },
+  {
+   "codigo": "IS",
+   "se_queda_2s": false,
+   "por_que_2s": "Pájaro con ají y un ratón con fuego, raro y confuso",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 20,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "WH",
+   "se_queda_2s": true,
+   "por_que_2s": "Todos hemos sentido el dolor de helado en la frente",
+   "se_va_en": "Su nombre científico es ganglioneuralgia esfenopalatina.",
+   "lo_ve_entero_pct": 45,
+   "lo_manda": true,
+   "a_quien": "mi novia o un amigo",
+   "pregunta_que_te_dejo": "¿Por qué duele la frente si el frío no toca el cerebro?"
+  },
+  {
+   "codigo": "IA",
+   "se_queda_2s": false,
+   "por_que_2s": "Grúa de noche, no entendí qué onda con la almohada y la ventana, y la grúa gira porque sí",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 18,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "SJ",
+   "se_queda_2s": true,
+   "por_que_2s": "Un edificio que camina, quiero ver cómo",
+   "se_va_en": "Según el jefe técnico, es como ponerle muletas para que se pare y camine.",
+   "lo_ve_entero_pct": 55,
+   "lo_manda": true,
+   "a_quien": "grupo de amigos",
+   "pregunta_que_te_dejo": "¿Cómo camina un edificio?"
+  }
+ ],
+ "orden": [
+  "SJ",
+  "FO",
+  "DK",
+  "WH",
+  "IA",
+  "IS",
+  "UI"
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "27a20615998301926af4ba43fac907db82c01de54afddb825af6f5152e1ab8c8"
+ }
+}

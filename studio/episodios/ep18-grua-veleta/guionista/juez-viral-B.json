@@ -1,0 +1,45 @@
+{
+ "guion": "/private/tmp/claude-501/-Users-tomas-Desktop-Proyecto-reels-ia/5bd96d4a-fc2c-45e7-adcc-b6abca51aae9/scratchpad/ciega-B.md",
+ "comparado_con": "touchscreen",
+ "gancho": {
+  "veredicto": "EMPATA",
+  "por_que": "La grúa ya gira en el cuadro 0, en el 3,0 s aparece CABINA: VACÍA y en el 4,2 s 'suelta a propósito' cierra la contradicción, igual que touchscreen (que la completa en 3–5 s). Pero las primeras sílabas, 'Mientras duermes' (0–1 s), son marco y no gancho: 'gira sola' recién suena en ~2,5 s. Además, en el cuadro 0 se ve algo que el espectador ya conoce (una grúa girando), no dos cosas lado a lado donde una funciona y la otra no, como el dedo y el lápiz de touchscreen. La contradicción peligroso/seguro se dice, pero no se ve hasta el s 6,5."
+ },
+ "medio": {
+  "veredicto": "PIERDE",
+  "por_que": "Entre 4,2 y 20,0 s avanza bien (suelta a propósito, freno de giro en 9,4, veleta en 12,6, brazo largo en 15,8, de punta en 20,0), y 'Pero trabada' en 27,2 s más 'ha pasado' con 5 CASOS en 33,4 s funcionan como re-gancho a la mitad. El problema está entre 20,0 y 27,2 s: la frase de 23,5 ('va siguiendo al viento') repite lo que la veleta ya dijo en 12,6 y después viene un respiro, así que son 7,2 s sin dato nuevo. Touchscreen tiene una etiqueta o número nuevo cada ~3 s, números en vivo (100 → 62) y casos extra que el espectador vivió (guantes, lluvia); aquí los casos extra (grúa trabada, carteles) no son experiencias del espectador y hay menos números en vivo. Hay además relleno de conectores: 'Y la parte de arriba…' (12,6) e 'Y ha pasado' (33,4).",
+  "segundos_sin_novedad": [
+   [
+    "20.0",
+    "27.2"
+   ]
+  ]
+ },
+ "final": {
+  "veredicto": "GANA",
+  "por_que": "Touchscreen no se vio hasta el final (por ver), así que la vara es el resto de la biblioteca. En el s 41,6, 'Con viento, la grúa que preocupa es la que no gira' es la frase más fuerte del guion y da vuelta el miedo del gancho. El loop empalma en voz ('no gira' → 'gira sola') y en imagen (vuelve al cuadro 0 en 44,8–47,4). El CTA 'Mándaselo a quien vive frente a una obra' nombra una persona concreta sacada del tema. Ninguna ficha vista junta las tres cosas: ojos-al-dormir tiene CTA sin remate ni loop, buceo tiene loop pero cierra con pregunta y martinete no tiene CTA. Lo único flojo: la persona del CTA sale del gancho y no del último dato, como sí pasa en ojos-al-dormir.",
+  "cta_ligado_al_contenido": true
+ },
+ "frases_debiles": [
+  {
+   "segundo": "23.5",
+   "frase": "Por eso la ves dar vueltas: va siguiendo al viento.",
+   "arreglo": "Repite la veleta del 12,6 y deja el hueco de 7,2 s. Hay dos salidas: fundirla en media frase con la del 20,0 y adelantar 'Pero trabada', o cambiarla por un dato nuevo y verificable con número en pantalla (por ejemplo, desde qué viento se para la obra y se suelta el freno), con su fuente."
+  },
+  {
+   "segundo": "6.5",
+   "frase": "Parece que se va a caer. Es al revés.",
+   "arreglo": "'Es al revés' es vago: no queda claro qué es lo contrario de caerse. Hay que decir el adelanto concreto, como hace touchscreen en el s ~8 ('no mide presión, mide electricidad'): que suelta es más difícil que se caiga. Así se deja abierto sólo el cómo."
+  },
+  {
+   "segundo": "36.9",
+   "frase": "Por eso no se le cuelgan carteles sin permiso: podría dejar de girar.",
+   "arreglo": "Es un caso que el espectador no vive, va justo antes del remate y le quita fuerza. Conviene cortarlo (también ayuda a cerrar el hueco del medio) o cambiarlo por uno que el espectador reconozca desde su ventana, y que de ese caso salga la persona del CTA."
+  }
+ ],
+ "pasa": false,
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "84348660693754e871fe7e7eba2b4a62f337219d244937252e32f7adb14ea502"
+ }
+}

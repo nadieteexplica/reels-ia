@@ -1,0 +1,88 @@
+{
+ "perfil": "Valentina, 19, Buenos Aires",
+ "videos": [
+  {
+   "codigo": "WR",
+   "se_queda_2s": true,
+   "por_que_2s": "Se ve un edificio gigante que va bajando y el contador de pisos, es raro y visual, se entiende sin sonido.",
+   "se_va_en": "Primero, meten columnas de acero y lo paran sobre quince gatos hidráulicos, como un sombrero gigante.",
+   "lo_ve_entero_pct": 40,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿Cómo botan un edificio sin que se caiga?"
+  },
+  {
+   "codigo": "MB",
+   "se_queda_2s": true,
+   "por_que_2s": "Un pájaro con un ají en el pico y un ratón tirando fuego, es absurdo y gracioso.",
+   "se_va_en": "Los pájaros tienen la misma alarma, pero la capsaicina no la activa.",
+   "lo_ve_entero_pct": 30,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿Por qué el pájaro no siente el picante?"
+  },
+  {
+   "codigo": "TK",
+   "se_queda_2s": true,
+   "por_que_2s": "Un muñeco 3D con cara de dolor por el helado, me pasó mil veces y se entiende mudo.",
+   "se_va_en": "El helado toca el techo de tu boca y lo enfría de golpe.",
+   "lo_ve_entero_pct": 25,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": "¿Qué pasa de verdad con el dolor de frente?"
+  },
+  {
+   "codigo": "UT",
+   "se_queda_2s": false,
+   "por_que_2s": "Pantalla oscura con una grúa y un texto, pero no me hace gracia ni me da curiosidad; parece un video de miedo o de obras.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 8,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "AF",
+   "se_queda_2s": false,
+   "por_que_2s": "Dice simulación, un tipo con casco flotando, parece clase de física.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 5,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "RY",
+   "se_queda_2s": true,
+   "por_que_2s": "Un tipo con bigote lleno de espuma y la cortina de la ducha, me pasa todo el tiempo y es cómico.",
+   "se_va_en": "Mira la ducha por dentro.",
+   "lo_ve_entero_pct": 45,
+   "lo_manda": true,
+   "a_quien": "mi mejor amiga, con un meme de la cortina",
+   "pregunta_que_te_dejo": "¿Por qué la cortina se pega?"
+  },
+  {
+   "codigo": "SF",
+   "se_queda_2s": true,
+   "por_que_2s": "Un edificio con patas que camina, es absurdo y me da ganas de ver cómo.",
+   "se_va_en": "Primero cavaron alrededor.",
+   "lo_ve_entero_pct": 35,
+   "lo_manda": true,
+   "a_quien": "mi hermano",
+   "pregunta_que_te_dejo": "¿Cómo camina un edificio?"
+  }
+ ],
+ "orden": [
+  "RY",
+  "SF",
+  "MB",
+  "WR",
+  "TK",
+  "UT",
+  "AF"
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "22890ab378a04a84a575b92ff9ad3242e7c20efd1adb7d08eb31cb41dbd85bf8"
+ }
+}

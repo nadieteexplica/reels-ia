@@ -1,0 +1,88 @@
+{
+ "perfil": "Carlos, 35, Bogotá",
+ "videos": [
+  {
+   "codigo": "CF",
+   "se_queda_2s": true,
+   "por_que_2s": "Grúa de noche frente a mi ventana, cabina vacía y gira sola; mecánica real, me intriga.",
+   "se_va_en": "final",
+   "lo_ve_entero_pct": 62,
+   "lo_manda": true,
+   "a_quien": "un amigo que vive frente a una obra",
+   "pregunta_que_te_dejo": "¿Por qué dejarla girar sola es lo más seguro?"
+  },
+  {
+   "codigo": "YP",
+   "se_queda_2s": false,
+   "por_que_2s": "Etiqueta SIMULACIÓN y un tipo flotando, se ve a IA/render; desliza.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 6,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "DP",
+   "se_queda_2s": false,
+   "por_que_2s": "Personaje 3D caricaturesco comiendo helado, se ve hecho con IA y es un tema muy visto.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 5,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "BZ",
+   "se_queda_2s": true,
+   "por_que_2s": "Edificio de ladrillo sobre patas, 'se fue caminando'; quiero ver cómo lo hacen de verdad.",
+   "se_va_en": "Según el jefe técnico, es como ponerle muletas para que se pare y camine.",
+   "lo_ve_entero_pct": 45,
+   "lo_manda": true,
+   "a_quien": "un colega ingeniero civil",
+   "pregunta_que_te_dejo": "¿Cómo camina un edificio de 7.600 toneladas?"
+  },
+  {
+   "codigo": "ZJ",
+   "se_queda_2s": true,
+   "por_que_2s": "Contador de pisos bajando, demolición sin explosión; ingeniería real, me pica la curiosidad.",
+   "se_va_en": "Dos pisos cada diez días.",
+   "lo_ve_entero_pct": 50,
+   "lo_manda": true,
+   "a_quien": "un colega de la oficina",
+   "pregunta_que_te_dejo": "¿Cómo botan un rascacielos sin que caiga?"
+  },
+  {
+   "codigo": "QN",
+   "se_queda_2s": false,
+   "por_que_2s": "Pájaro y ratón con fuego, animación que parece IA; no me convence.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 8,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  },
+  {
+   "codigo": "AZ",
+   "se_queda_2s": false,
+   "por_que_2s": "Hombre con espuma en la ducha, se ve generado; tema trillado.",
+   "se_va_en": "cuadro0",
+   "lo_ve_entero_pct": 7,
+   "lo_manda": false,
+   "a_quien": "",
+   "pregunta_que_te_dejo": ""
+  }
+ ],
+ "orden": [
+  "CF",
+  "ZJ",
+  "BZ",
+  "AZ",
+  "QN",
+  "DP",
+  "YP"
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "ae33f6d42e355ad4fd01e5c21307e67b777a6d103ac8d6d11d714046d6794717"
+ }
+}

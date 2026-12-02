@@ -1,0 +1,40 @@
+{
+ "guion": "/private/tmp/claude-501/-Users-tomas-Desktop-Proyecto-reels-ia/5bd96d4a-fc2c-45e7-adcc-b6abca51aae9/scratchpad/ciega-A.md",
+ "comparado_con": "martinete",
+ "gancho": {
+  "veredicto": "GANA",
+  "por_que": "El gancho le gana al del martinete. En el cuadro 0 ya se ve algo imposible y en movimiento: la pluma barre sin nadie en la cabina. El martinete abre con un clavo desenfocado y quieto, sin nada raro todavía. Además deja una pregunta que el espectador cree poder contestar ('algo con el viento') y no la responde; en 3,5–6,1 s la sube con 'a propósito'. Gana por poco por dos fallas. La primera: la primera sílaba no es el gancho, porque 'Mientras duermes, la grúa frente a tu ventana' son 8 palabras de preparación y 'gira sola' recién suena a los ~3 s. La segunda: el paquete pone la etiqueta VACÍA desde el cuadro 0, pero la tabla la marca recién en 'sola' (~3 s). Hay que dejarla en el cuadro 0."
+ },
+ "medio": {
+  "veredicto": "EMPATA",
+  "por_que": "Ritmo: aparece algo nuevo cada 1,3–3,6 s (3,5 · 6,1 · 8,4 · 9,7 · 13,2 · 16,8 · 18,5 · 21,4 · 22,9 · 26,4 · 30,0 · 32,2), mucho más seguido que las fallas del martinete, que llegan cada 10–15 s. Las uniones son con 'pero'/'así que' y hay re-gancho a la mitad ('¿Hacia dónde?', 21,4 s = 44 %). Empata y no gana por dos cosas. Primero, la cadena de invención es corta: hay un solo arreglo de verdad (soltar el freno, 18,5 s) y lo que sigue es explicación, no una pieza nueva. El martinete encadena falla y pieza cinco veces y suma una analogía a la mitad. Segundo, la falla 2 (el cartel, 32,2 s) queda colgando: no tiene 'por eso' ni arreglo, y salta directo a 'acabas de inventar'. Encima no dice ninguna cifra, mientras la biblioteca pide números en vivo (×100, 40 golpes/min, 100 → 62); la barra FUERZA no muestra número.",
+  "segundos_sin_novedad": []
+ },
+ "final": {
+  "veredicto": "GANA",
+  "por_que": "El martinete no tiene CTA ni loop visible; este guion tiene las tres cosas. Remate fuerte y contraintuitivo a los 42,6 s ('la grúa que asusta es la que no gira'). Loop de imagen y de idea: el último cuadro es el cuadro 0, y 'la que no gira' empalma con 'gira sola'. CTA a una persona concreta sacada del gancho a los 46,2 s ('al que vive frente a una obra'). Lo flojo: 'acabas de inventar' llega al 73 % (35,5 s) y no al 97 % como en el martinete. Además, 'Así dejan las grúas torre cuando se va el operador' (39,3 s) repite el 'La dejaron así a propósito' de los 3,5 s sin dar un dato nuevo antes del remate.",
+  "cta_ligado_al_contenido": true
+ },
+ "frases_debiles": [
+  {
+   "segundo": "0,0",
+   "frase": "Mientras duermes, la grúa frente a tu ventana gira sola.",
+   "arreglo": "Adelantar lo raro: que la frase parta con 'La grúa frente a tu ventana gira sola' y que el 'mientras duermes' vaya en pantalla (la almohada) o después. Así 'gira sola' suena antes de ~1,5 s."
+  },
+  {
+   "segundo": "32,2",
+   "frase": "Pero un cartel colgado agarra viento y la puede trabar.",
+   "arreglo": "Cerrar la falla con su 'por eso': qué se hace con lo que agarra viento (un hecho real con fuente). Si no, conectarla en voz con el remate ('esa es la que asusta'). Que no quede como una falla suelta antes del pago."
+  },
+  {
+   "segundo": "16,8",
+   "frase": "Y ha pasado de verdad.",
+   "arreglo": "Abre con 'y' y es vaga. Cambiarla por un hecho concreto y visible, por ejemplo qué se cayó o cuántas veces, con un número en pantalla y 2 fuentes, para que suba la apuesta y no se quede en solo afirmar."
+  }
+ ],
+ "pasa": true,
+ "_registro": {
+  "guardado": "2026-12-02 17:00",
+  "sha256_crudo": "6afe633f3a95893d097c4c28733ae87f6121a29e8a391ef5d8af238636235180"
+ }
+}

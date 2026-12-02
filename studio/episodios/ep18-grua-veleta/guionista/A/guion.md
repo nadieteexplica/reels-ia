@@ -7,7 +7,7 @@
 
 - **Estructura:** A · inventaste X. Cosa simple (dejar la grúa sola con viento) → la solución obvia (frenarla) → falla (viento de costado: se dobla o se cae; ha pasado) → arreglo (soltar el freno) → pregunta nueva (¿hacia dónde gira?) → el brazo largo se va atrás, de punta al viento → falla nueva (un cartel la traba) → "acabas de inventar la veleta más grande de tu barrio" → lo real que lo confirma (así las dejan cuando se va el operador) → remate.
 - **Gancho:** X3 (variante de A1 que ganó el cruce). **Apertura: "raro"** (lo imposible primero: una grúa gigante girando sin nadie). A3 es la alternativa "normal→escala" (la veleta del techo que se vuelve grúa) por si el duelo o la rotación piden alternar con el Ep. 17, que abrió "raro"; con A3 cambian sólo las dos primeras frases.
-- **Duración:** ~48,7 s de voz, **151 palabras** a 3,1 pal/s. Cero cifras en la voz.
+- **Duración:** ~48,7 s de voz (tabla, con pausas), **150 palabras** a 3,1 pal/s. Cero cifras en la voz.
 - **Fórmula reusada:** "acabas de inventar ___" del martinete (otro tema, otra secuencia, otros visuales). Para no sonar a plantilla después del Ep. 17 A, sin "Felicitaciones": "Sin saberlo, acabas de inventar…".
 
 ## Paquete de gancho
