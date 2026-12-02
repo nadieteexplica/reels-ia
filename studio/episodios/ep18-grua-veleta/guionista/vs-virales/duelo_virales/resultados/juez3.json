@@ -1,0 +1,53 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "WE",
+   "razon": "Una cuerda y un balde se ven aburridos y la grúa de noche que gira sola llama más la atención."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "AB",
+   "razon": "Los portones del súper son una pregunta común y plana, y la grúa que gira sola intriga más."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "RS",
+   "razon": "Una moneda falsa en una máquina expendedora me da poca curiosidad, y la grúa sin nadie adentro tiene más misterio."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "UY",
+   "razon": "El ojo en primer plano que se pone en blanco da un poco de asco y engancha más que una grúa lenta."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "MA",
+   "razon": "Una arrocera que no cuenta los minutos es un tema aburrido y casi sin gancho."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "UT",
+   "razon": "Esto es un clavo suena a tutorial básico y no me da ninguna razón para quedarme."
+  },
+  {
+   "par": "P7",
+   "desliza_primero": "RM",
+   "razon": "El ¿Sabías que... es un gancho muy repetido y la ilustración plana no llama la atención."
+  },
+  {
+   "par": "P8",
+   "desliza_primero": "TD",
+   "razon": "El cable que se corta con chispas y el golpe metálico enganchan más que una grúa que gira despacio."
+  },
+  {
+   "par": "P9",
+   "desliza_primero": "TQ",
+   "razon": "Un dibujo técnico de la pantalla táctil con etiquetas chicas se siente a clase de física y no tiene gancho."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:57",
+  "sha256_crudo": "ddbd1376ed9276620c0e9bc149682ee717a032c8baf77c4af92468b0c64f8d2f"
+ }
+}

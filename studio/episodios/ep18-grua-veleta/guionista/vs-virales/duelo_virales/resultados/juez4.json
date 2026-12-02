@@ -1,0 +1,53 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "VA",
+   "razon": "La pregunta del ascensor es genérica y la he visto mil veces, mientras que la grúa que gira sola de noche intriga más."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "NL",
+   "razon": "Un dedo sobre una pantalla es aburrido y técnico, y la grúa en la noche se ve más misteriosa."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "VR",
+   "razon": "Los portones del súper son un tema cotidiano que me da lo mismo, y la grúa sola me llama más."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "GT",
+   "razon": "El ojo ilustrado es raro, pero la grúa girando con luz roja en la noche engancha más desde el primer cuadro."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "GG",
+   "razon": "Una cuerda y un balde en un árbol se ven lentos y poco llamativos, y la voz es corta y no dice nada."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "XO",
+   "razon": "La pantalla está cargada, con contador, check y texto largo, y se siente confuso frente a la grúa, que es simple y tiene tensión."
+  },
+  {
+   "par": "P7",
+   "desliza_primero": "TD",
+   "razon": "Explicar qué es un clavo es obvio y aburrido, así que deslizo de inmediato."
+  },
+  {
+   "par": "P8",
+   "desliza_primero": "AZ",
+   "razon": "Una arrocera en corte no me da curiosidad, y la grúa sola me da un poco de miedo y ganas de saber más."
+  },
+  {
+   "par": "P9",
+   "desliza_primero": "ZN",
+   "razon": "La ranura de la máquina es un tema ya visto, y el misterio de la grúa vacía me engancha más."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:57",
+  "sha256_crudo": "4251a6578781c0a9893ca7d0d9a430769cdb2d07be0e39b5db3adcf19bd437f3"
+ }
+}

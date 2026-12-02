@@ -1,0 +1,38 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "OV",
+   "razon": "\"Si no girara se podría caer\" me suena a dato técnico y no me da miedo, y \"nadie la maneja\" me intriga más."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "GO",
+   "razon": "La almohada y \"mientras duermes\" me meten en la escena, y la frase de la caída es más fría."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "OI",
+   "razon": "\"Nadie la maneja, y es a propósito\" deja una pregunta abierta, y \"si no gira se puede caer\" se entiende de una y me da menos curiosidad."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "AR",
+   "razon": "Es la versión más genérica, y la de la almohada y \"mientras duermes\" me toca más de cerca."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "WC",
+   "razon": "\"Nadie la está manejando\" ya lo vi muchas veces, y el giro de \"a propósito\" me engancha más."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "OO",
+   "razon": "El inicio con la almohada es más lento, y \"a propósito\" me da un gancho más rápido y misterioso."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:56",
+  "sha256_crudo": "8ff6269134230a77ebcb057cc3d18a347ea7a8173617023c307132ef89f84941"
+ }
+}

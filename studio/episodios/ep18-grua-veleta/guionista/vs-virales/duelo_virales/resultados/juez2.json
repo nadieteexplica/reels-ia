@@ -1,0 +1,53 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "BP",
+   "razon": "Un clavo y un martillo no tienen ningún misterio, así que lo paso."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "KV",
+   "razon": "'¿Sabías que...?' es un arranque genérico y lo he visto mil veces."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "OQ",
+   "razon": "Una arrocera que no cuenta los minutos no me dice nada y no me llama la atención."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "AT",
+   "razon": "El chasquido del cable y la música dramática enganchan más que una grúa girando."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "YY",
+   "razon": "Una cuerda sobre una rama y un balde se ve a clase de historia y me aburre."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "TK",
+   "razon": "El ojo en blanco da curiosidad rara, y la grúa de noche me engancha menos."
+  },
+  {
+   "par": "P7",
+   "desliza_primero": "XD",
+   "razon": "Una moneda falsa en una máquina expendedora es un tema común y poco urgente."
+  },
+  {
+   "par": "P8",
+   "desliza_primero": "HG",
+   "razon": "Los portones del súper son un tema cotidiano que no me interesa."
+  },
+  {
+   "par": "P9",
+   "desliza_primero": "NM",
+   "razon": "Hablar de pantallas y dedos con diagramas técnicos suena a clase y lo paso."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:57",
+  "sha256_crudo": "42d272dc7b014f6871c6b0f3a06b69a629a0d0fae2e4724b312764eb493942cd"
+ }
+}

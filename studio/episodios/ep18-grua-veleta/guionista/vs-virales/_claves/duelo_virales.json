@@ -1,0 +1,386 @@
+{
+ "items": [
+  "X2",
+  "X3",
+  "v-martinete",
+  "v-monedero",
+  "v-touchscreen",
+  "v-gruas",
+  "v-porton-super",
+  "v-ascensor",
+  "v-arrocera",
+  "v-buceo",
+  "v-ojos"
+ ],
+ "jueces": {
+  "juez1": {
+   "P1": {
+    "codigos": {
+     "CS": "X2",
+     "FH": "v-buceo"
+    },
+    "orden": [
+     "X2",
+     "v-buceo"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "BX": "X2",
+     "FY": "v-arrocera"
+    },
+    "orden": [
+     "X2",
+     "v-arrocera"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "AC": "X2",
+     "JN": "v-ojos"
+    },
+    "orden": [
+     "X2",
+     "v-ojos"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "RF": "X2",
+     "QI": "v-ascensor"
+    },
+    "orden": [
+     "X2",
+     "v-ascensor"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "HE": "X2",
+     "TJ": "v-touchscreen"
+    },
+    "orden": [
+     "X2",
+     "v-touchscreen"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "TR": "X2",
+     "NI": "v-porton-super"
+    },
+    "orden": [
+     "X2",
+     "v-porton-super"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "FX": "X2",
+     "SR": "v-gruas"
+    },
+    "orden": [
+     "X2",
+     "v-gruas"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "GU": "X2",
+     "BY": "v-monedero"
+    },
+    "orden": [
+     "X2",
+     "v-monedero"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "OA": "X2",
+     "IK": "v-martinete"
+    },
+    "orden": [
+     "X2",
+     "v-martinete"
+    ]
+   }
+  },
+  "juez2": {
+   "P1": {
+    "codigos": {
+     "HL": "X3",
+     "BP": "v-martinete"
+    },
+    "orden": [
+     "X3",
+     "v-martinete"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "NS": "X3",
+     "KV": "v-buceo"
+    },
+    "orden": [
+     "X3",
+     "v-buceo"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "LC": "X3",
+     "OQ": "v-arrocera"
+    },
+    "orden": [
+     "X3",
+     "v-arrocera"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "AT": "X3",
+     "AN": "v-ascensor"
+    },
+    "orden": [
+     "X3",
+     "v-ascensor"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "JM": "X3",
+     "YY": "v-gruas"
+    },
+    "orden": [
+     "X3",
+     "v-gruas"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "TK": "X3",
+     "WV": "v-ojos"
+    },
+    "orden": [
+     "X3",
+     "v-ojos"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "NP": "X3",
+     "XD": "v-monedero"
+    },
+    "orden": [
+     "X3",
+     "v-monedero"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "SQ": "X3",
+     "HG": "v-porton-super"
+    },
+    "orden": [
+     "X3",
+     "v-porton-super"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "TU": "X3",
+     "NM": "v-touchscreen"
+    },
+    "orden": [
+     "X3",
+     "v-touchscreen"
+    ]
+   }
+  },
+  "juez3": {
+   "P1": {
+    "codigos": {
+     "WE": "v-gruas",
+     "GY": "X2"
+    },
+    "orden": [
+     "v-gruas",
+     "X2"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "AB": "v-porton-super",
+     "XH": "X2"
+    },
+    "orden": [
+     "v-porton-super",
+     "X2"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "RS": "v-monedero",
+     "BA": "X2"
+    },
+    "orden": [
+     "v-monedero",
+     "X2"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "II": "v-ojos",
+     "UY": "X2"
+    },
+    "orden": [
+     "v-ojos",
+     "X2"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "MA": "v-arrocera",
+     "ZO": "X2"
+    },
+    "orden": [
+     "v-arrocera",
+     "X2"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "UT": "v-martinete",
+     "DX": "X2"
+    },
+    "orden": [
+     "v-martinete",
+     "X2"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "RM": "v-buceo",
+     "RH": "X2"
+    },
+    "orden": [
+     "v-buceo",
+     "X2"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "HQ": "v-ascensor",
+     "TD": "X2"
+    },
+    "orden": [
+     "v-ascensor",
+     "X2"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "TQ": "v-touchscreen",
+     "RC": "X2"
+    },
+    "orden": [
+     "v-touchscreen",
+     "X2"
+    ]
+   }
+  },
+  "juez4": {
+   "P1": {
+    "codigos": {
+     "VA": "v-ascensor",
+     "OR": "X3"
+    },
+    "orden": [
+     "v-ascensor",
+     "X3"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "NL": "v-touchscreen",
+     "SJ": "X3"
+    },
+    "orden": [
+     "v-touchscreen",
+     "X3"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "VR": "v-porton-super",
+     "ZL": "X3"
+    },
+    "orden": [
+     "v-porton-super",
+     "X3"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "GT": "v-ojos",
+     "PW": "X3"
+    },
+    "orden": [
+     "v-ojos",
+     "X3"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "GG": "v-gruas",
+     "NM": "X3"
+    },
+    "orden": [
+     "v-gruas",
+     "X3"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "XO": "v-buceo",
+     "LV": "X3"
+    },
+    "orden": [
+     "v-buceo",
+     "X3"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "TD": "v-martinete",
+     "CM": "X3"
+    },
+    "orden": [
+     "v-martinete",
+     "X3"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "AZ": "v-arrocera",
+     "GQ": "X3"
+    },
+    "orden": [
+     "v-arrocera",
+     "X3"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "ZN": "v-monedero",
+     "JW": "X3"
+    },
+    "orden": [
+     "v-monedero",
+     "X3"
+    ]
+   }
+  }
+ },
+ "anclas": "virales"
+}

@@ -1,0 +1,338 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "GX",
+   "razon": "Candado y etiqueta técnica, menos intriga que la grúa que se mueve sola."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "TK",
+   "razon": "Dos botones y una pregunta se sienten a tarea; el otro misterio engancha más."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "WF",
+   "razon": "Dos grúas y una regla de viento suena a clase."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "RT",
+   "razon": "Dos grúas con una regla técnica; la ventana y la grúa sola llaman más."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "SL",
+   "razon": "Mensaje de seguridad aburrido frente a una grúa sin nadie que se mueve."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "CD",
+   "razon": "Empieza con una veleta de techo, que no me dice nada."
+  },
+  {
+   "par": "P7",
+   "desliza_primero": "VA",
+   "razon": "Dos grúas con una frase de advertencia, poco gancho."
+  },
+  {
+   "par": "P8",
+   "desliza_primero": "ZS",
+   "razon": "Veleta de entrada, nada que me llame la atención."
+  },
+  {
+   "par": "P9",
+   "desliza_primero": "GI",
+   "razon": "Menos tensión que el nadie la maneja."
+  },
+  {
+   "par": "P10",
+   "desliza_primero": "EI",
+   "razon": "Botones y una pregunta son menos intrigantes que la grúa sola con nadie."
+  },
+  {
+   "par": "P11",
+   "desliza_primero": "KM",
+   "razon": "Candado y freno, más técnico; el otro tiene misterio de arriba."
+  },
+  {
+   "par": "P12",
+   "desliza_primero": "YO",
+   "razon": "La veleta aburre; la pregunta me pide decidir."
+  },
+  {
+   "par": "P13",
+   "desliza_primero": "KQ",
+   "razon": "Empieza quieta; el otro ya viene girando con tensión."
+  },
+  {
+   "par": "P14",
+   "desliza_primero": "KT",
+   "razon": "Una grúa girando sola es común; los botones me hacen jugar."
+  },
+  {
+   "par": "P15",
+   "desliza_primero": "RP",
+   "razon": "Veleta de techo, poco impacto."
+  },
+  {
+   "par": "P16",
+   "desliza_primero": "MD",
+   "razon": "Un candado no engancha tanto como nadie la maneja."
+  },
+  {
+   "par": "P17",
+   "desliza_primero": "DM",
+   "razon": "Dos grúas con una regla; el freno suelto a propósito intriga más."
+  },
+  {
+   "par": "P18",
+   "desliza_primero": "KN",
+   "razon": "Mensaje confuso comparado con el nadie arriba."
+  },
+  {
+   "par": "P19",
+   "desliza_primero": "SR",
+   "razon": "Un gira sola simple; nadie arriba suena más raro."
+  },
+  {
+   "par": "P20",
+   "desliza_primero": "GQ",
+   "razon": "La veleta no llama; el freno suelto sí."
+  },
+  {
+   "par": "P21",
+   "desliza_primero": "AJ",
+   "razon": "Voz de consejo aburrido frente a una grúa sin conductor."
+  },
+  {
+   "par": "P22",
+   "desliza_primero": "XF",
+   "razon": "Veleta aburre; gira sola y se puede caer da tensión."
+  },
+  {
+   "par": "P23",
+   "desliza_primero": "HQ",
+   "razon": "Más lento y explicativo, empieza con veleta con etiqueta."
+  },
+  {
+   "par": "P24",
+   "desliza_primero": "NQ",
+   "razon": "Menos novedad; el otro dice hay una grúa girando sola frente a tu ventana."
+  },
+  {
+   "par": "P25",
+   "desliza_primero": "FG",
+   "razon": "Veleta de techo, menos gancho que el freno suelto."
+  },
+  {
+   "par": "P26",
+   "desliza_primero": "OY",
+   "razon": "La veleta no me dice nada."
+  },
+  {
+   "par": "P27",
+   "desliza_primero": "OR",
+   "razon": "Veleta suena a explicación; el otro es más misterioso."
+  },
+  {
+   "par": "P28",
+   "desliza_primero": "JC",
+   "razon": "El mensaje de la quieta es confuso."
+  },
+  {
+   "par": "P29",
+   "desliza_primero": "DV",
+   "razon": "Mensaje poco claro frente a nadie la maneja."
+  },
+  {
+   "par": "P30",
+   "desliza_primero": "WY",
+   "razon": "Veleta de techo, nada urgente."
+  },
+  {
+   "par": "P31",
+   "desliza_primero": "DH",
+   "razon": "Más técnico y menos humano que nadie la maneja."
+  },
+  {
+   "par": "P32",
+   "desliza_primero": "AX",
+   "razon": "Veleta aburre más que una grúa que se puede caer."
+  },
+  {
+   "par": "P33",
+   "desliza_primero": "WI",
+   "razon": "Ventana y gira sola es más común que el riesgo de caerse."
+  },
+  {
+   "par": "P34",
+   "desliza_primero": "RL",
+   "razon": "Veleta de techo, poco gancho."
+  },
+  {
+   "par": "P35",
+   "desliza_primero": "QG",
+   "razon": "Dos grúas y una regla, aburre más que soltar el freno para que no se caiga."
+  },
+  {
+   "par": "P36",
+   "desliza_primero": "SK",
+   "razon": "Mensaje confuso; el otro tiene una grúa sola frente a tu ventana."
+  },
+  {
+   "par": "P37",
+   "desliza_primero": "SQ",
+   "razon": "Veleta explicativa; el otro intriga con nadie arriba."
+  },
+  {
+   "par": "P38",
+   "desliza_primero": "VV",
+   "razon": "Voz de consejo sin tensión."
+  },
+  {
+   "par": "P39",
+   "desliza_primero": "HZ",
+   "razon": "Veleta, poco gancho."
+  },
+  {
+   "par": "P40",
+   "desliza_primero": "HW",
+   "razon": "Veleta de entrada."
+  },
+  {
+   "par": "P41",
+   "desliza_primero": "TR",
+   "razon": "La pregunta con botones me hace participar; el candado menos."
+  },
+  {
+   "par": "P42",
+   "desliza_primero": "AD",
+   "razon": "Mensaje confuso de la quieta; el otro suena más raro."
+  },
+  {
+   "par": "P43",
+   "desliza_primero": "NA",
+   "razon": "Gira sola común frente a un freno suelto a propósito."
+  },
+  {
+   "par": "P44",
+   "desliza_primero": "PZ",
+   "razon": "Mensaje poco claro frente a la pregunta con botones."
+  },
+  {
+   "par": "P45",
+   "desliza_primero": "YT",
+   "razon": "Ya empieza con grúa girando; el otro tiene un cuadro tranquilo que dice nadie arriba."
+  },
+  {
+   "par": "P46",
+   "desliza_primero": "DE",
+   "razon": "Pregunta que me involucra supera a una explicación del freno."
+  },
+  {
+   "par": "P47",
+   "desliza_primero": "VI",
+   "razon": "Veleta de techo, menos impacto."
+  },
+  {
+   "par": "P48",
+   "desliza_primero": "CO",
+   "razon": "Candado menos intrigante que la grúa girando sola."
+  },
+  {
+   "par": "P49",
+   "desliza_primero": "OA",
+   "razon": "Mensaje confuso; el otro tiene riesgo de caerse."
+  },
+  {
+   "par": "P50",
+   "desliza_primero": "XM",
+   "razon": "Explicación técnica del freno; el otro es más misterioso."
+  },
+  {
+   "par": "P51",
+   "desliza_primero": "BQ",
+   "razon": "Veleta aburre más."
+  },
+  {
+   "par": "P52",
+   "desliza_primero": "CA",
+   "razon": "Veleta, poco gancho."
+  },
+  {
+   "par": "P53",
+   "desliza_primero": "NI",
+   "razon": "Gira sola simple frente a nadie la maneja."
+  },
+  {
+   "par": "P54",
+   "desliza_primero": "PN",
+   "razon": "Botones y pregunta, menos misterio que una grúa girando sola."
+  },
+  {
+   "par": "P55",
+   "desliza_primero": "HO",
+   "razon": "Mensaje confuso de la quieta."
+  },
+  {
+   "par": "P56",
+   "desliza_primero": "LO",
+   "razon": "Más técnico; nadie arriba me intriga más."
+  },
+  {
+   "par": "P57",
+   "desliza_primero": "ML",
+   "razon": "Explicación del freno, menos fuerte que el a propósito."
+  },
+  {
+   "par": "P58",
+   "desliza_primero": "AY",
+   "razon": "Candado abstracto; el otro muestra riesgo de caída."
+  },
+  {
+   "par": "P59",
+   "desliza_primero": "OG",
+   "razon": "Grúa sola frente a tu ventana es más cercano."
+  },
+  {
+   "par": "P60",
+   "desliza_primero": "MX",
+   "razon": "Veleta de entrada."
+  },
+  {
+   "par": "P61",
+   "desliza_primero": "QW",
+   "razon": "Más técnico que la grúa girando sola frente a tu ventana."
+  },
+  {
+   "par": "P62",
+   "desliza_primero": "FP",
+   "razon": "Explicación del freno, menos inmediata que gira sola."
+  },
+  {
+   "par": "P63",
+   "desliza_primero": "WJ",
+   "razon": "Veleta de techo, poco gancho."
+  },
+  {
+   "par": "P64",
+   "desliza_primero": "LC",
+   "razon": "Mensaje confuso de la quieta."
+  },
+  {
+   "par": "P65",
+   "desliza_primero": "JU",
+   "razon": "La pregunta con botones tiene menos tensión que el riesgo de caerse."
+  },
+  {
+   "par": "P66",
+   "desliza_primero": "FR",
+   "razon": "Explicación del freno, menos tensión que se podría caer."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:55",
+  "sha256_crudo": "b170c57b253bccb8ee4ebc201280bdbc17adcdb371e88253740cc9a77b9bc5c1"
+ }
+}

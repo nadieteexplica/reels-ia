@@ -1,0 +1,338 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "OD",
+   "razon": "Una veleta de techo no me dice nada y la grúa recién aparece a los 1,8 s."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "CD",
+   "razon": "Un candado y un texto técnico me interesan menos que una grúa girando sola de noche."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "JH",
+   "razon": "Un candado en un anillo me da menos intriga que una grúa que gira sola y se puede caer."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "QG",
+   "razon": "Es más plano que el 'nadie la maneja', que tiene algo que se rompe."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "FQ",
+   "razon": "Dos grúas lado a lado con una frase explicativa es lo más aburrido del par."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "SC",
+   "razon": "Es parecido al otro, pero el marco de ventana tapa menos y el gancho llega más tarde."
+  },
+  {
+   "par": "P7",
+   "desliza_primero": "UQ",
+   "razon": "Arranca con una veleta cualquiera y sólo con la etiqueta VELETA."
+  },
+  {
+   "par": "P8",
+   "desliza_primero": "NQ",
+   "razon": "Una veleta de techo y una silueta en sombra no enganchan, y la sorpresa llega tarde."
+  },
+  {
+   "par": "P9",
+   "desliza_primero": "BH",
+   "razon": "Dos grúas con una X roja se ve como una lección, no como algo raro."
+  },
+  {
+   "par": "P10",
+   "desliza_primero": "MC",
+   "razon": "Dos botones y una pregunta me piden pensar, y la otra ya muestra una grúa girando sola."
+  },
+  {
+   "par": "P11",
+   "desliza_primero": "JI",
+   "razon": "El candado y la frase del freno suenan técnicos frente a una ventana de noche."
+  },
+  {
+   "par": "P12",
+   "desliza_primero": "VB",
+   "razon": "Empieza quieto y calmado, así que lo deslizo antes de que pase algo."
+  },
+  {
+   "par": "P13",
+   "desliza_primero": "JP",
+   "razon": "La otra tiene una grúa que gira sola, se congela y se pone roja, lo que da más tensión."
+  },
+  {
+   "par": "P14",
+   "desliza_primero": "ZQ",
+   "razon": "Es lo más plano del par, sin pregunta ni acción rara."
+  },
+  {
+   "par": "P15",
+   "desliza_primero": "RE",
+   "razon": "Una pregunta con botones pesa menos que una grúa que gira sola de noche."
+  },
+  {
+   "par": "P16",
+   "desliza_primero": "II",
+   "razon": "Un candado oro y una frase explicada no me atrapan frente a una grúa que gira sola."
+  },
+  {
+   "par": "P17",
+   "desliza_primero": "NZ",
+   "razon": "Veleta de techo con silueta oculta, lento y sin gancho."
+  },
+  {
+   "par": "P18",
+   "desliza_primero": "SS",
+   "razon": "Un candado abstracto me atrapa menos que una grúa girando afuera de mi ventana."
+  },
+  {
+   "par": "P19",
+   "desliza_primero": "WS",
+   "razon": "Arranca con la grúa quieta y tranquila, y yo ya estaría pasando."
+  },
+  {
+   "par": "P20",
+   "desliza_primero": "AM",
+   "razon": "La veleta con silueta oculta se demora en mostrar la grúa."
+  },
+  {
+   "par": "P21",
+   "desliza_primero": "DJ",
+   "razon": "Dos grúas lado a lado y una frase didáctica, sin tensión."
+  },
+  {
+   "par": "P22",
+   "desliza_primero": "RB",
+   "razon": "Dos grúas con una X roja es menos misterioso que la grúa sola frente a la ventana."
+  },
+  {
+   "par": "P23",
+   "desliza_primero": "OU",
+   "razon": "Un candado técnico no atrapa tanto como 'nadie la maneja'."
+  },
+  {
+   "par": "P24",
+   "desliza_primero": "XP",
+   "razon": "Es más calmado y explicativo que el de la X roja y el temblor."
+  },
+  {
+   "par": "P25",
+   "desliza_primero": "OW",
+   "razon": "El candado y la frase del freno suenan técnicos, y el otro tiene un misterio claro."
+  },
+  {
+   "par": "P26",
+   "desliza_primero": "LM",
+   "razon": "Una afirmación simple pesa menos que una pregunta directa para mí."
+  },
+  {
+   "par": "P27",
+   "desliza_primero": "DO",
+   "razon": "La X roja con una grúa quieta es algo que ya se ve venir."
+  },
+  {
+   "par": "P28",
+   "desliza_primero": "VR",
+   "razon": "Veleta de techo, nada urgente en pantalla."
+  },
+  {
+   "par": "P29",
+   "desliza_primero": "FA",
+   "razon": "Una veleta con etiqueta es un arranque sin tensión."
+  },
+  {
+   "par": "P30",
+   "desliza_primero": "RC",
+   "razon": "Arranca quieto, y el otro ya tiene movimiento desde el primer cuadro."
+  },
+  {
+   "par": "P31",
+   "desliza_primero": "RG",
+   "razon": "Es menos directo que 'nadie la maneja' con la cabina vacía."
+  },
+  {
+   "par": "P32",
+   "desliza_primero": "HI",
+   "razon": "Una veleta y una silueta en sombra, lento."
+  },
+  {
+   "par": "P33",
+   "desliza_primero": "HB",
+   "razon": "Una veleta de techo no engancha, y el otro tiene un movimiento raro con ✗ rojo."
+  },
+  {
+   "par": "P34",
+   "desliza_primero": "FS",
+   "razon": "Empieza quieto y tranquilo, y yo ya me fui."
+  },
+  {
+   "par": "P35",
+   "desliza_primero": "DE",
+   "razon": "El otro tiene una frase más intrigante con 'nadie la maneja'."
+  },
+  {
+   "par": "P36",
+   "desliza_primero": "MN",
+   "razon": "Dos grúas lado a lado con una explicación, sin gancho."
+  },
+  {
+   "par": "P37",
+   "desliza_primero": "JD",
+   "razon": "Veleta de techo con revelación tardía."
+  },
+  {
+   "par": "P38",
+   "desliza_primero": "OQ",
+   "razon": "Es el más plano de los dos, sin nada que se congele o se ponga rojo."
+  },
+  {
+   "par": "P39",
+   "desliza_primero": "WO",
+   "razon": "Una veleta con etiqueta VELETA no me dice nada."
+  },
+  {
+   "par": "P40",
+   "desliza_primero": "KB",
+   "razon": "Empieza quieto, así que lo paso."
+  },
+  {
+   "par": "P41",
+   "desliza_primero": "WD",
+   "razon": "Una veleta de techo con revelación tardía."
+  },
+  {
+   "par": "P42",
+   "desliza_primero": "VU",
+   "razon": "El candado y la frase suenan técnicos frente a una pregunta con botones."
+  },
+  {
+   "par": "P43",
+   "desliza_primero": "TS",
+   "razon": "Dos grúas lado a lado sin gancho claro frente a una pregunta directa."
+  },
+  {
+   "par": "P44",
+   "desliza_primero": "AL",
+   "razon": "El candado con la frase 'para que no se caiga' es más largo y menos atrapante."
+  },
+  {
+   "par": "P45",
+   "desliza_primero": "BU",
+   "razon": "Dos grúas con una explicación, sin tensión frente a 'nadie la maneja'."
+  },
+  {
+   "par": "P46",
+   "desliza_primero": "RV",
+   "razon": "Dos grúas con una X roja es menos fuerte que una grúa que se congela y se pone roja."
+  },
+  {
+   "par": "P47",
+   "desliza_primero": "AP",
+   "razon": "Una veleta de techo no me dice nada."
+  },
+  {
+   "par": "P48",
+   "desliza_primero": "YU",
+   "razon": "Una veleta y una silueta oculta son lentas frente al candado que se abre con un clic."
+  },
+  {
+   "par": "P49",
+   "desliza_primero": "CR",
+   "razon": "Un candado abstracto me atrapa menos que una pregunta con grúa moviéndose."
+  },
+  {
+   "par": "P50",
+   "desliza_primero": "JV",
+   "razon": "Empieza con la grúa quieta y tranquila."
+  },
+  {
+   "par": "P51",
+   "desliza_primero": "WF",
+   "razon": "Dos grúas con una explicación pesan menos que el candado que se abre y acelera el giro."
+  },
+  {
+   "par": "P52",
+   "desliza_primero": "LJ",
+   "razon": "Arranca con la grúa quieta, y el otro ya tiene una pluma barriendo."
+  },
+  {
+   "par": "P53",
+   "desliza_primero": "VO",
+   "razon": "Dos grúas con una frase explicativa es lo más plano."
+  },
+  {
+   "par": "P54",
+   "desliza_primero": "AT",
+   "razon": "Es un aviso general, y el otro tiene la grúa girando de noche."
+  },
+  {
+   "par": "P55",
+   "desliza_primero": "NV",
+   "razon": "Empieza quieto, así que lo deslizo."
+  },
+  {
+   "par": "P56",
+   "desliza_primero": "YH",
+   "razon": "Una veleta con etiqueta, sin tensión."
+  },
+  {
+   "par": "P57",
+   "desliza_primero": "VI",
+   "razon": "Una veleta de techo no me engancha."
+  },
+  {
+   "par": "P58",
+   "desliza_primero": "HO",
+   "razon": "Una veleta y una silueta en sombra, y recién a 1,8 s pasa algo."
+  },
+  {
+   "par": "P59",
+   "desliza_primero": "PK",
+   "razon": "Dos grúas con una X roja son menos intrigantes que el candado que se abre con un clic."
+  },
+  {
+   "par": "P60",
+   "desliza_primero": "UX",
+   "razon": "Una veleta con etiqueta no engancha."
+  },
+  {
+   "par": "P61",
+   "desliza_primero": "TZ",
+   "razon": "Empieza quieto y calmado."
+  },
+  {
+   "par": "P62",
+   "desliza_primero": "FR",
+   "razon": "Una veleta con etiqueta VELETA es lo más aburrido del par."
+  },
+  {
+   "par": "P63",
+   "desliza_primero": "AE",
+   "razon": "Empieza con la grúa quieta, y el otro ya tiene movimiento y la frase de 'nadie la maneja'."
+  },
+  {
+   "par": "P64",
+   "desliza_primero": "BC",
+   "razon": "Una veleta con etiqueta no me dice nada."
+  },
+  {
+   "par": "P65",
+   "desliza_primero": "CK",
+   "razon": "Dos grúas con una X roja es menos atractivo que los botones con pregunta."
+  },
+  {
+   "par": "P66",
+   "desliza_primero": "GC",
+   "razon": "Un candado con una frase explicativa es menos atrapante que una grúa girando sola frente a la ventana."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:55",
+  "sha256_crudo": "5adf0c124f406a9c2212509dd403e7e2ccccb0cea494f11309ddbd3e4a5640cd"
+ }
+}

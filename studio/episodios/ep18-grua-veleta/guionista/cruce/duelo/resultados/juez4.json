@@ -1,0 +1,38 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "LG",
+   "razon": "Es más genérico, sin el gancho personal de 'mientras duermes' ni la almohada."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "YY",
+   "razon": "Sin el giro 'a propósito' se siente más plano y menos intrigante."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "FE",
+   "razon": "El mensaje de que se podría caer es más confuso y menos intrigante que la frase 'a propósito'."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "BX",
+   "razon": "Le falta el gancho personal de la almohada y 'mientras duermes' que sí tiene WB."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "AM",
+   "razon": "La amenaza de que se caiga se siente lejana y menos personal que lo de la almohada y dormir."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "JT",
+   "razon": "'Si no gira, se puede caer' es menos misterioso que 'nadie la está manejando'."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:56",
+  "sha256_crudo": "bedddd995c0c29daf51f460cf43b827c4cf408c10316fd0c77252ea8f8ae62c0"
+ }
+}

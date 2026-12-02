@@ -1,0 +1,23 @@
+{
+ "gana": {
+  "A1": 4,
+  "X1": 0,
+  "X2": 9,
+  "X3": 11
+ },
+ "juega": {
+  "A1": 12,
+  "X1": 12,
+  "X2": 12,
+  "X3": 12
+ },
+ "decisiones": {
+  "A1 vs X1": "A1",
+  "A1 vs X2": "X2",
+  "A1 vs X3": "X3",
+  "X1 vs X2": "X2",
+  "X1 vs X3": "X3",
+  "X2 vs X3": "empate"
+ },
+ "contra_anclas": {}
+}

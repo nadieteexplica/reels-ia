@@ -1,0 +1,120 @@
+{
+ "candidatos": [
+  {
+   "id": "A1",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Marco de ventana oscuro en los bordes. Detrás, grúa torre de cerca: torre ~85 % del alto, pluma en diagonal girando. Luz roja en la punta. Viento en líneas oro. Cabina: HUD VACÍA.",
+   "0_3s": "La pluma barre el cuadro desde el primer cuadro, empujada por las líneas oro. En 'sola' se marca la cabina vacía. En 'nadie' la pluma frena y gira al otro lado.",
+   "texto_pantalla_0_3s": "NADIE LA ESTÁ MANEJANDO",
+   "voz_0_3s": "La grúa frente a tu ventana gira sola de noche. Nadie la maneja.",
+   "resto": "La dejaron así a propósito. Te toca dejarla sola, y viene viento. Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que haces lo contrario: le sueltas el freno. Pero ahora gira, ¿hacia dónde? El viento empuja más al brazo largo y lo deja atrás. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él. Pero un cartel colgado agarra viento y la puede trabar. Sin saberlo, acabas de inventar la veleta más grande de tu barrio. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "A2",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Grúa torre de cerca, ~85 % del alto, la pluma girando sola. Luz roja en la punta, líneas de viento oro. Abajo, el freno de giro abierto con etiqueta HUD: FRENO SUELTO.",
+   "0_3s": "La pluma barre el cuadro empujada por el viento. En 'no girara' se congela, el freno se cierra y la pluma se pone roja y se curva; vuelve a girar en 'caer'.",
+   "texto_pantalla_0_3s": "QUIETA, SE PUEDE CAER",
+   "voz_0_3s": "Esta grúa gira sola de noche. Si no girara, se podría caer.",
+   "resto": "Te toca dejarla sola, y viene viento. Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que haces lo contrario: le sueltas el freno. Pero ahora gira, ¿hacia dónde? El viento empuja más al brazo largo y lo deja atrás. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él. Pero un cartel colgado agarra viento y la puede trabar. Sin saberlo, acabas de inventar la veleta más grande de tu barrio. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "A3",
+   "dur_s": 48,
+   "apertura": "normal→escala",
+   "cuadro0": "Fondo carbón. Veleta de metal de un techo, ~55 % del cuadro, con volumen: flecha y cola, girando con líneas de viento oro. Etiqueta HUD: VELETA.",
+   "0_3s": "La veleta gira con el viento. En 'grúa' corte: detrás crece una grúa torre de noche, ~85 % del alto, que gira igual que la veleta, al mismo tiempo. Luz roja en la punta.",
+   "texto_pantalla_0_3s": "ESTO TAMBIÉN ES UNA VELETA",
+   "voz_0_3s": "Esto es una veleta. Y esto también: la grúa de tu barrio.",
+   "resto": "De noche gira sola y nadie la maneja: la dejaron así a propósito. Te toca dejarla sola, y viene viento. Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que le sueltas el freno. Pero ¿hacia dónde gira? El viento empuja más al brazo largo y lo deja atrás, como la cola de la veleta. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él. Pero un cartel colgado agarra viento y la puede trabar. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "A4",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Grúa torre de cerca, ~85 % del alto, pluma meciéndose con el viento oro. Dos botones HUD grandes al pie de la torre: FRENAR y SOLTAR, con un cursor entre los dos.",
+   "0_3s": "El viento oro empuja la pluma desde el primer cuadro y la luz roja de la punta se mece. En 'frenas' se ilumina FRENAR; en 'sueltas', SOLTAR; '?' sobre la cabina vacía.",
+   "texto_pantalla_0_3s": "¿LA FRENAS O LA SUELTAS?",
+   "voz_0_3s": "Te vas a casa y viene viento. ¿Frenas esta grúa o la sueltas?",
+   "resto": "Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que haces lo contrario: le sueltas el freno. Pero ahora gira, ¿hacia dónde? El viento empuja más al brazo largo y lo deja atrás. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él: por eso la grúa frente a tu ventana gira sola de noche. Pero un cartel colgado agarra viento y la puede trabar. Sin saberlo, acabas de inventar la veleta más grande de tu barrio. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "B1",
+   "dur_s": 47,
+   "cuadro0": "Fondo carbón, de noche. Marco de una ventana en primer plano, a los bordes. Afuera, una grúa torre (~85 % del alto) con la pluma ya girando en diagonal por el cuadro; cabina apagada; lucecita oro en la punta.",
+   "0_3s": "La pluma barre de izquierda a derecha y se acorta al girar hacia la cámara. En 1,5 s, etiqueta HUD CABINA: VACÍA con línea guía a la cabina oscura.",
+   "texto_pantalla_0_3s": "GIRA SOLA",
+   "voz_0_3s": "La grúa frente a tu ventana gira sola de noche.",
+   "resto": "Nadie la maneja: la dejaron suelta a propósito. ¿Por qué? Parece que se va a caer. Es al revés. Al irse, el operador le suelta el freno de giro. Y la parte de arriba queda libre, como una veleta. El viento empuja más el brazo largo, como la cola de la veleta. Así el viento la ve de punta, y empuja mucho menos. Por eso la ves dar vueltas: va siguiendo al viento. Pero trabada, el viento le pega de costado a todo el brazo. Puede doblarse el brazo, o caer entera. Y ha pasado: grúas que se cayeron con el freno puesto. Por eso no se le cuelgan carteles sin permiso: podría dejar de girar. Con viento, la grúa que preocupa es la que no gira. Mándaselo a quien vive frente a una obra."
+  },
+  {
+   "id": "B2",
+   "dur_s": 46,
+   "cuadro0": "Fondo carbón. Dos grúas torre lado a lado (~70 % del alto cada una) bajo el mismo viento, marcado con líneas oro. La izquierda ya girando; la derecha quieta, con la pluma de costado al viento.",
+   "0_3s": "Las líneas de viento pasan; la izquierda gira y queda de punta. La derecha no se mueve y el viento le pega a toda la pluma. A los 2 s, HUD TRABADA.",
+   "texto_pantalla_0_3s": "LA QUIETA ES EL PROBLEMA",
+   "voz_0_3s": "Con viento, la grúa que gira está bien. La quieta, no.",
+   "resto": "Y la que gira no tiene a nadie arriba: la dejaron suelta a propósito. ¿Por qué? Desde tu ventana parece que se va a caer. Es al revés. Al irse, el operador le suelta el freno de giro, y la parte de arriba queda libre, como una veleta. El viento empuja más el brazo largo, como la cola de la veleta, y la ve de punta: empuja mucho menos. Por eso la ves dar vueltas de noche. Pero trabada, el viento le pega de costado a todo el brazo: puede doblarse, o caer entera. Y ha pasado: grúas que se cayeron con el freno puesto. Por eso no se le cuelgan carteles sin permiso: podría dejar de girar. Si la de tu ventana gira sola, déjala girar. Mándaselo a quien vive frente a una obra."
+  },
+  {
+   "id": "B3",
+   "dur_s": 47,
+   "cuadro0": "Fondo carbón, de noche. Desde una ventana: grúa torre (~75 % del alto), quieta, cabina apagada, lucecita oro en la punta. Cuadro tranquilo en el primer medio segundo.",
+   "0_3s": "A los 0,5 s la pluma empieza a girar sola; a los 2 s pasa barriendo cerca de la ventana y llena el ancho del cuadro. HUD CABINA: VACÍA con línea guía.",
+   "texto_pantalla_0_3s": "NADIE ARRIBA",
+   "voz_0_3s": "No hay nadie arriba de esta grúa. Y se está moviendo.",
+   "resto": "Gira sola frente a tu ventana, y la dejaron así a propósito. ¿Por qué? Parece que se va a caer. Es al revés. Al irse, el operador le suelta el freno de giro. Y la parte de arriba queda libre, como una veleta. El viento empuja más el brazo largo, como la cola de la veleta. Así el viento la ve de punta, y empuja mucho menos. Por eso la ves dar vueltas. Pero trabada, el viento le pega de costado a todo el brazo. Puede doblarse el brazo, o caer entera. Y ha pasado: grúas que se cayeron con el freno puesto. Por eso no se le cuelgan carteles sin permiso: podría dejar de girar. Con viento, la grúa que preocupa es la que no gira. Mándaselo a quien vive frente a una obra."
+  },
+  {
+   "id": "B4",
+   "dur_s": 46,
+   "cuadro0": "Fondo carbón. Grúa torre (~80 % del alto) en contrapicado, pluma ya girando. En la unión entre torre y pluma, un candado oro abierto con etiqueta HUD FRENO: SUELTO.",
+   "0_3s": "El candado oro se abre con un clic y la pluma acelera el giro; las líneas de viento oro la empujan. A los 2 s, la grúa entera gira contra el cielo oscuro.",
+   "texto_pantalla_0_3s": "SIN FRENO, A PROPÓSITO",
+   "voz_0_3s": "A esta grúa le sueltan el freno para que no se caiga.",
+   "resto": "Es la grúa frente a tu ventana: de noche nadie la maneja y gira sola. Parece que se va a caer. Es al revés. Al irse, el operador le suelta el freno de giro, y la parte de arriba queda libre, como una veleta. El viento empuja más el brazo largo, como la cola de la veleta. Así el viento la ve de punta, y empuja mucho menos. Por eso la ves dar vueltas. Pero trabada, el viento le pega de costado a todo el brazo. Puede doblarse el brazo, o caer entera. Y ha pasado: grúas que se cayeron con el freno puesto. Por eso no se le cuelgan carteles sin permiso: podría dejar de girar. Con viento, la grúa que preocupa es la que no gira. Mándaselo a quien vive frente a una obra."
+  },
+  {
+   "id": "C1",
+   "dur_s": 46,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón. Marco de ventana oscuro en los bordes (~15 % del cuadro). Detrás, grúa torre de cerca: la pluma cruza todo el ancho, la grúa ocupa ~75 % del alto, ya girando. Luz roja en la punta. Cabina vacía.",
+   "0_3s": "La pluma barre de izquierda a derecha frente a la ventana; líneas de viento oro empujan. En 'sola' aparece etiqueta HUD junto a la cabina vacía: SIN OPERADOR.",
+   "texto_pantalla_0_3s": "GIRA SOLA DE NOCHE",
+   "voz_0_3s": "Hay una grúa girando sola frente a tu ventana.",
+   "resto": "No está rota: le soltaron el freno a propósito. ¿Por qué le soltarías el freno a algo tan grande? Porque el viento empuja más el brazo largo que el corto. Y lo gira hasta dejarlo atrás, como la cola de una veleta. Si el viento cambia, vuelve a girar. Así el viento la ve de punta: su cara más chica. Mucha menos fuerza sobre la grúa. Por eso no le puedes colgar cualquier cartel: podría dejar de girar. Y aquí viene lo bueno. Trabada, el viento le pega de costado a todo el brazo. Se le puede doblar el brazo, o caer la grúa entera. Y ha pasado: en Inglaterra investigaron grúas que se cayeron así. Con viento, la que debería asustarte es la grúa quieta. Mándaselo a quien vive frente a una obra."
+  },
+  {
+   "id": "C2",
+   "dur_s": 46,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón. Parte alta de una grúa torre en contrapicado, ~70 % del cuadro, girando. En el anillo de giro, un candado HUD oro abierto con etiqueta: FRENO SUELTO.",
+   "0_3s": "La pluma gira sobre la cámara; el candado oro se abre del todo con un clic. En 'a propósito' la etiqueta cambia a: A PROPÓSITO ✓.",
+   "texto_pantalla_0_3s": "FRENO SUELTO A PROPÓSITO",
+   "voz_0_3s": "A esta grúa le soltaron el freno a propósito.",
+   "resto": "Por eso de noche gira sola frente a tu ventana. ¿Por qué le soltarías el freno a algo tan grande? Porque el viento empuja más el brazo largo que el corto. Y lo gira hasta dejarlo atrás, como la cola de una veleta. Si el viento cambia, vuelve a girar. Así el viento la ve de punta: su cara más chica. Mucha menos fuerza sobre la grúa. Por eso no le puedes colgar cualquier cartel: podría dejar de girar. Y aquí viene lo bueno. Trabada, el viento le pega de costado a todo el brazo. Se le puede doblar el brazo, o caer la grúa entera. Y ha pasado: en Inglaterra investigaron grúas que se cayeron así. Con viento, la que debería asustarte es la grúa quieta. Mándaselo a quien vive frente a una obra."
+  },
+  {
+   "id": "C3",
+   "dur_s": 46,
+   "apertura": "normal→escala",
+   "cuadro0": "Fondo carbón. Veleta de techo de metal con volumen, ~45 % del cuadro, al centro, girando con líneas de viento oro. Detrás, en sombra, una silueta alta y recta.",
+   "0_3s": "La veleta gira y se acomoda. A los 1,8 s la silueta de atrás se ilumina: es una grúa torre (~80 % del alto) que hace el mismo giro, en el mismo sentido.",
+   "texto_pantalla_0_3s": "LA MISMA VELETA, GIGANTE",
+   "voz_0_3s": "La veleta de tu techo gira con el viento. Esta grúa, también.",
+   "resto": "Por eso de noche gira sola frente a tu ventana: le soltaron el freno a propósito. ¿Por qué le soltarías el freno a algo tan grande? Porque el viento empuja más el brazo largo que el corto, y lo gira hasta dejarlo atrás, como la cola de la veleta. Así el viento la ve de punta: su cara más chica. Mucha menos fuerza sobre la grúa. Por eso no le puedes colgar cualquier cartel: podría dejar de girar. Y aquí viene lo bueno. Trabada, el viento le pega de costado a todo el brazo. Se le puede doblar el brazo, o caer la grúa entera. Y ha pasado: en Inglaterra investigaron grúas que se cayeron así. Con viento, la que debería asustarte es la grúa quieta. Mándaselo a quien vive frente a una obra."
+  },
+  {
+   "id": "C4",
+   "dur_s": 46,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón. Dos grúas torre, cada una ~70 % del alto. Líneas de viento oro de costado. La izquierda gira con el viento; la derecha está quieta, la pluma vibra. Sobre la quieta, ✗ rojo.",
+   "0_3s": "La de la izquierda sigue girando suave. A la derecha, el viento choca contra toda la pluma y la hace temblar. En 'preocúpate' la etiqueta HUD sobre ella dice: QUIETA.",
+   "texto_pantalla_0_3s": "QUIETA CON VIENTO = MALO",
+   "voz_0_3s": "Si una grúa no se mueve con viento, preocúpate.",
+   "resto": "La que gira sola frente a tu ventana no está rota: le soltaron el freno a propósito. ¿Por qué le soltarías el freno a algo tan grande? Porque el viento empuja más el brazo largo que el corto. Y lo gira hasta dejarlo atrás, como la cola de una veleta. Así el viento la ve de punta: su cara más chica. Mucha menos fuerza sobre la grúa. Por eso no le puedes colgar cualquier cartel: podría dejar de girar. Y aquí viene lo bueno. Trabada, el viento le pega de costado a todo el brazo. Se le puede doblar el brazo, o caer la grúa entera. Y ha pasado: en Inglaterra investigaron grúas que se cayeron así. Con viento, la que debería asustarte es la grúa quieta. Mándaselo a quien vive frente a una obra."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "HK",
+   "razon": "Lo de 'si no girara se podría caer' suena a explicación técnica y menos intrigante que 'nadie la maneja'."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "WW",
+   "razon": "Es la versión más genérica; la de la almohada y 'mientras duermes' es más personal y me engancha más."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "ZQ",
+   "razon": "La frase del 'se podría caer' es más floja que la de la almohada, que es más cercana y misteriosa."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "FG",
+   "razon": "'Si no gira, se puede caer' me da menos curiosidad que 'nadie la maneja... a propósito', que deja una pregunta abierta."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "EY",
+   "razon": "'Nadie la está manejando' es más simple; 'a propósito' agrega un giro que me hace querer saber más."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "OK",
+   "razon": "Es la versión sin el toque personal; la de la almohada y 'mientras duermes' se siente más cercana y me deja más tiempo."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:56",
+  "sha256_crudo": "5c909c116a873d2c40390d3134b1d464e99fc5ee03f53866fb7586d30adef621"
+ }
+}

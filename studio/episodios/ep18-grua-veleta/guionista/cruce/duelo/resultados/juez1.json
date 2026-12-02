@@ -1,0 +1,38 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "VK",
+   "razon": "Lo de 'si no girara se podría caer' suena a explicación técnica, y 'mientras duermes... nadie la maneja' da más curiosidad."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "KE",
+   "razon": "Es una escena genérica de grúa. La otra me mete en mi propia cama, así que me engancha más."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "UN",
+   "razon": "'Si no girara, se podría caer' da menos intriga que 'nadie la maneja'."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "RT",
+   "razon": "La advertencia de que se puede caer es floja. 'Nadie la maneja, y es a propósito' tiene gancho y un giro."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "NC",
+   "razon": "Es la versión impersonal. La otra habla de mi almohada y de mientras duermo, y eso engancha más."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "YH",
+   "razon": "'Nadie la maneja' a secas no promete nada. 'Y es a propósito' me deja con ganas de saber por qué."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:56",
+  "sha256_crudo": "d4798fb6b984fca09686bc739f0c75108e5f308d284cf4aa803fe63bdcd748ca"
+ }
+}

@@ -1,0 +1,2667 @@
+{
+ "items": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "C1",
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "jueces": {
+  "juez1": {
+   "P1": {
+    "codigos": {
+     "KR": "B3",
+     "GX": "C2"
+    },
+    "orden": [
+     "B3",
+     "C2"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "TK": "A4",
+     "ZZ": "B3"
+    },
+    "orden": [
+     "A4",
+     "B3"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "ON": "C1",
+     "WF": "C4"
+    },
+    "orden": [
+     "C1",
+     "C4"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "QX": "B1",
+     "RT": "C4"
+    },
+    "orden": [
+     "B1",
+     "C4"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "UR": "B3",
+     "SL": "C4"
+    },
+    "orden": [
+     "B3",
+     "C4"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "CD": "A3",
+     "DB": "C1"
+    },
+    "orden": [
+     "A3",
+     "C1"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "ER": "A4",
+     "VA": "C4"
+    },
+    "orden": [
+     "A4",
+     "C4"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "ZS": "A3",
+     "AK": "B2"
+    },
+    "orden": [
+     "A3",
+     "B2"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "GU": "A1",
+     "GI": "C1"
+    },
+    "orden": [
+     "A1",
+     "C1"
+    ]
+   },
+   "P10": {
+    "codigos": {
+     "ZW": "A1",
+     "EI": "A4"
+    },
+    "orden": [
+     "A1",
+     "A4"
+    ]
+   },
+   "P11": {
+    "codigos": {
+     "LB": "B3",
+     "KM": "B4"
+    },
+    "orden": [
+     "B3",
+     "B4"
+    ]
+   },
+   "P12": {
+    "codigos": {
+     "YO": "A3",
+     "RO": "A4"
+    },
+    "orden": [
+     "A3",
+     "A4"
+    ]
+   },
+   "P13": {
+    "codigos": {
+     "VB": "A1",
+     "KQ": "B3"
+    },
+    "orden": [
+     "A1",
+     "B3"
+    ]
+   },
+   "P14": {
+    "codigos": {
+     "XP": "A4",
+     "KT": "B1"
+    },
+    "orden": [
+     "A4",
+     "B1"
+    ]
+   },
+   "P15": {
+    "codigos": {
+     "TF": "A4",
+     "RP": "C3"
+    },
+    "orden": [
+     "A4",
+     "C3"
+    ]
+   },
+   "P16": {
+    "codigos": {
+     "CF": "A1",
+     "MD": "C2"
+    },
+    "orden": [
+     "A1",
+     "C2"
+    ]
+   },
+   "P17": {
+    "codigos": {
+     "GP": "C2",
+     "DM": "C4"
+    },
+    "orden": [
+     "C2",
+     "C4"
+    ]
+   },
+   "P18": {
+    "codigos": {
+     "KN": "B2",
+     "AM": "B3"
+    },
+    "orden": [
+     "B2",
+     "B3"
+    ]
+   },
+   "P19": {
+    "codigos": {
+     "SR": "B1",
+     "FI": "B3"
+    },
+    "orden": [
+     "B1",
+     "B3"
+    ]
+   },
+   "P20": {
+    "codigos": {
+     "GQ": "A3",
+     "XG": "C2"
+    },
+    "orden": [
+     "A3",
+     "C2"
+    ]
+   },
+   "P21": {
+    "codigos": {
+     "ET": "A1",
+     "AJ": "C4"
+    },
+    "orden": [
+     "A1",
+     "C4"
+    ]
+   },
+   "P22": {
+    "codigos": {
+     "TW": "A2",
+     "XF": "A3"
+    },
+    "orden": [
+     "A2",
+     "A3"
+    ]
+   },
+   "P23": {
+    "codigos": {
+     "HQ": "A3",
+     "XR": "C3"
+    },
+    "orden": [
+     "A3",
+     "C3"
+    ]
+   },
+   "P24": {
+    "codigos": {
+     "NQ": "B1",
+     "LD": "C1"
+    },
+    "orden": [
+     "B1",
+     "C1"
+    ]
+   },
+   "P25": {
+    "codigos": {
+     "HE": "C2",
+     "FG": "C3"
+    },
+    "orden": [
+     "C2",
+     "C3"
+    ]
+   },
+   "P26": {
+    "codigos": {
+     "OY": "A3",
+     "VG": "C4"
+    },
+    "orden": [
+     "A3",
+     "C4"
+    ]
+   },
+   "P27": {
+    "codigos": {
+     "JW": "A1",
+     "OR": "A3"
+    },
+    "orden": [
+     "A1",
+     "A3"
+    ]
+   },
+   "P28": {
+    "codigos": {
+     "JC": "B2",
+     "ZO": "C4"
+    },
+    "orden": [
+     "B2",
+     "C4"
+    ]
+   },
+   "P29": {
+    "codigos": {
+     "YZ": "A1",
+     "DV": "B2"
+    },
+    "orden": [
+     "A1",
+     "B2"
+    ]
+   },
+   "P30": {
+    "codigos": {
+     "EA": "C1",
+     "WY": "C3"
+    },
+    "orden": [
+     "C1",
+     "C3"
+    ]
+   },
+   "P31": {
+    "codigos": {
+     "LQ": "A1",
+     "DH": "A2"
+    },
+    "orden": [
+     "A1",
+     "A2"
+    ]
+   },
+   "P32": {
+    "codigos": {
+     "JQ": "A2",
+     "AX": "C3"
+    },
+    "orden": [
+     "A2",
+     "C3"
+    ]
+   },
+   "P33": {
+    "codigos": {
+     "ZG": "A2",
+     "WI": "B1"
+    },
+    "orden": [
+     "A2",
+     "B1"
+    ]
+   },
+   "P34": {
+    "codigos": {
+     "IV": "B1",
+     "RL": "C3"
+    },
+    "orden": [
+     "B1",
+     "C3"
+    ]
+   },
+   "P35": {
+    "codigos": {
+     "MT": "B4",
+     "QG": "C4"
+    },
+    "orden": [
+     "B4",
+     "C4"
+    ]
+   },
+   "P36": {
+    "codigos": {
+     "SK": "B2",
+     "WD": "C1"
+    },
+    "orden": [
+     "B2",
+     "C1"
+    ]
+   },
+   "P37": {
+    "codigos": {
+     "SQ": "A3",
+     "EO": "B3"
+    },
+    "orden": [
+     "A3",
+     "B3"
+    ]
+   },
+   "P38": {
+    "codigos": {
+     "OO": "A2",
+     "VV": "C4"
+    },
+    "orden": [
+     "A2",
+     "C4"
+    ]
+   },
+   "P39": {
+    "codigos": {
+     "UW": "B3",
+     "HZ": "C3"
+    },
+    "orden": [
+     "B3",
+     "C3"
+    ]
+   },
+   "P40": {
+    "codigos": {
+     "HW": "A3",
+     "IZ": "B1"
+    },
+    "orden": [
+     "A3",
+     "B1"
+    ]
+   },
+   "P41": {
+    "codigos": {
+     "LA": "A4",
+     "TR": "C2"
+    },
+    "orden": [
+     "A4",
+     "C2"
+    ]
+   },
+   "P42": {
+    "codigos": {
+     "AD": "B2",
+     "NO": "C2"
+    },
+    "orden": [
+     "B2",
+     "C2"
+    ]
+   },
+   "P43": {
+    "codigos": {
+     "NA": "B1",
+     "QV": "C2"
+    },
+    "orden": [
+     "B1",
+     "C2"
+    ]
+   },
+   "P44": {
+    "codigos": {
+     "BZ": "A4",
+     "PZ": "B2"
+    },
+    "orden": [
+     "A4",
+     "B2"
+    ]
+   },
+   "P45": {
+    "codigos": {
+     "VC": "B3",
+     "YT": "C1"
+    },
+    "orden": [
+     "B3",
+     "C1"
+    ]
+   },
+   "P46": {
+    "codigos": {
+     "VM": "A4",
+     "DE": "B4"
+    },
+    "orden": [
+     "A4",
+     "B4"
+    ]
+   },
+   "P47": {
+    "codigos": {
+     "VI": "C3",
+     "HG": "C4"
+    },
+    "orden": [
+     "C3",
+     "C4"
+    ]
+   },
+   "P48": {
+    "codigos": {
+     "DU": "C1",
+     "CO": "C2"
+    },
+    "orden": [
+     "C1",
+     "C2"
+    ]
+   },
+   "P49": {
+    "codigos": {
+     "KH": "A2",
+     "OA": "B2"
+    },
+    "orden": [
+     "A2",
+     "B2"
+    ]
+   },
+   "P50": {
+    "codigos": {
+     "DX": "A1",
+     "XM": "B4"
+    },
+    "orden": [
+     "A1",
+     "B4"
+    ]
+   },
+   "P51": {
+    "codigos": {
+     "CR": "B2",
+     "BQ": "C3"
+    },
+    "orden": [
+     "B2",
+     "C3"
+    ]
+   },
+   "P52": {
+    "codigos": {
+     "VT": "B4",
+     "CA": "C3"
+    },
+    "orden": [
+     "B4",
+     "C3"
+    ]
+   },
+   "P53": {
+    "codigos": {
+     "YC": "A1",
+     "NI": "B1"
+    },
+    "orden": [
+     "A1",
+     "B1"
+    ]
+   },
+   "P54": {
+    "codigos": {
+     "PN": "A4",
+     "UQ": "C1"
+    },
+    "orden": [
+     "A4",
+     "C1"
+    ]
+   },
+   "P55": {
+    "codigos": {
+     "HO": "B2",
+     "IC": "B4"
+    },
+    "orden": [
+     "B2",
+     "B4"
+    ]
+   },
+   "P56": {
+    "codigos": {
+     "LO": "A2",
+     "ZJ": "B3"
+    },
+    "orden": [
+     "A2",
+     "B3"
+    ]
+   },
+   "P57": {
+    "codigos": {
+     "ML": "B4",
+     "SD": "C2"
+    },
+    "orden": [
+     "B4",
+     "C2"
+    ]
+   },
+   "P58": {
+    "codigos": {
+     "XW": "A2",
+     "AY": "C2"
+    },
+    "orden": [
+     "A2",
+     "C2"
+    ]
+   },
+   "P59": {
+    "codigos": {
+     "OG": "B4",
+     "OV": "C1"
+    },
+    "orden": [
+     "B4",
+     "C1"
+    ]
+   },
+   "P60": {
+    "codigos": {
+     "MX": "A3",
+     "QF": "B4"
+    },
+    "orden": [
+     "A3",
+     "B4"
+    ]
+   },
+   "P61": {
+    "codigos": {
+     "QW": "A2",
+     "IA": "C1"
+    },
+    "orden": [
+     "A2",
+     "C1"
+    ]
+   },
+   "P62": {
+    "codigos": {
+     "AG": "B1",
+     "FP": "B4"
+    },
+    "orden": [
+     "B1",
+     "B4"
+    ]
+   },
+   "P63": {
+    "codigos": {
+     "RI": "A1",
+     "WJ": "C3"
+    },
+    "orden": [
+     "A1",
+     "C3"
+    ]
+   },
+   "P64": {
+    "codigos": {
+     "LN": "B1",
+     "LC": "B2"
+    },
+    "orden": [
+     "B1",
+     "B2"
+    ]
+   },
+   "P65": {
+    "codigos": {
+     "LJ": "A2",
+     "JU": "A4"
+    },
+    "orden": [
+     "A2",
+     "A4"
+    ]
+   },
+   "P66": {
+    "codigos": {
+     "XA": "A2",
+     "FR": "B4"
+    },
+    "orden": [
+     "A2",
+     "B4"
+    ]
+   }
+  },
+  "juez2": {
+   "P1": {
+    "codigos": {
+     "OD": "C3",
+     "YK": "B1"
+    },
+    "orden": [
+     "C3",
+     "B1"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "CD": "C2",
+     "TR": "C1"
+    },
+    "orden": [
+     "C2",
+     "C1"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "JH": "C2",
+     "JU": "A2"
+    },
+    "orden": [
+     "C2",
+     "A2"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "QG": "B1",
+     "CI": "A1"
+    },
+    "orden": [
+     "B1",
+     "A1"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "ZK": "C2",
+     "FQ": "B2"
+    },
+    "orden": [
+     "C2",
+     "B2"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "SC": "C1",
+     "KW": "B1"
+    },
+    "orden": [
+     "C1",
+     "B1"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "JO": "B1",
+     "UQ": "A3"
+    },
+    "orden": [
+     "B1",
+     "A3"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "NQ": "C3",
+     "LW": "A1"
+    },
+    "orden": [
+     "C3",
+     "A1"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "BH": "C4",
+     "LQ": "B1"
+    },
+    "orden": [
+     "C4",
+     "B1"
+    ]
+   },
+   "P10": {
+    "codigos": {
+     "MC": "A4",
+     "XG": "A2"
+    },
+    "orden": [
+     "A4",
+     "A2"
+    ]
+   },
+   "P11": {
+    "codigos": {
+     "JI": "B4",
+     "GQ": "B1"
+    },
+    "orden": [
+     "B4",
+     "B1"
+    ]
+   },
+   "P12": {
+    "codigos": {
+     "HZ": "C4",
+     "VB": "B3"
+    },
+    "orden": [
+     "C4",
+     "B3"
+    ]
+   },
+   "P13": {
+    "codigos": {
+     "JP": "C1",
+     "UY": "A2"
+    },
+    "orden": [
+     "C1",
+     "A2"
+    ]
+   },
+   "P14": {
+    "codigos": {
+     "ZQ": "B1",
+     "WQ": "A4"
+    },
+    "orden": [
+     "B1",
+     "A4"
+    ]
+   },
+   "P15": {
+    "codigos": {
+     "RE": "A4",
+     "HK": "A1"
+    },
+    "orden": [
+     "A4",
+     "A1"
+    ]
+   },
+   "P16": {
+    "codigos": {
+     "II": "B4",
+     "RW": "A2"
+    },
+    "orden": [
+     "B4",
+     "A2"
+    ]
+   },
+   "P17": {
+    "codigos": {
+     "NZ": "C3",
+     "OT": "B2"
+    },
+    "orden": [
+     "C3",
+     "B2"
+    ]
+   },
+   "P18": {
+    "codigos": {
+     "SS": "C2",
+     "FY": "B1"
+    },
+    "orden": [
+     "C2",
+     "B1"
+    ]
+   },
+   "P19": {
+    "codigos": {
+     "WS": "B3",
+     "OV": "A4"
+    },
+    "orden": [
+     "B3",
+     "A4"
+    ]
+   },
+   "P20": {
+    "codigos": {
+     "AM": "C3",
+     "WJ": "A3"
+    },
+    "orden": [
+     "C3",
+     "A3"
+    ]
+   },
+   "P21": {
+    "codigos": {
+     "DJ": "B2",
+     "GO": "A2"
+    },
+    "orden": [
+     "B2",
+     "A2"
+    ]
+   },
+   "P22": {
+    "codigos": {
+     "RB": "C4",
+     "IW": "C1"
+    },
+    "orden": [
+     "C4",
+     "C1"
+    ]
+   },
+   "P23": {
+    "codigos": {
+     "OU": "C2",
+     "GT": "A1"
+    },
+    "orden": [
+     "C2",
+     "A1"
+    ]
+   },
+   "P24": {
+    "codigos": {
+     "JE": "C4",
+     "XP": "B2"
+    },
+    "orden": [
+     "C4",
+     "B2"
+    ]
+   },
+   "P25": {
+    "codigos": {
+     "OW": "B4",
+     "KA": "A1"
+    },
+    "orden": [
+     "B4",
+     "A1"
+    ]
+   },
+   "P26": {
+    "codigos": {
+     "LM": "C1",
+     "WY": "A4"
+    },
+    "orden": [
+     "C1",
+     "A4"
+    ]
+   },
+   "P27": {
+    "codigos": {
+     "DO": "C4",
+     "KD": "B4"
+    },
+    "orden": [
+     "C4",
+     "B4"
+    ]
+   },
+   "P28": {
+    "codigos": {
+     "VR": "C3",
+     "JM": "A4"
+    },
+    "orden": [
+     "C3",
+     "A4"
+    ]
+   },
+   "P29": {
+    "codigos": {
+     "GN": "C4",
+     "FA": "A3"
+    },
+    "orden": [
+     "C4",
+     "A3"
+    ]
+   },
+   "P30": {
+    "codigos": {
+     "RC": "B3",
+     "YR": "B1"
+    },
+    "orden": [
+     "B3",
+     "B1"
+    ]
+   },
+   "P31": {
+    "codigos": {
+     "RG": "A2",
+     "DC": "A1"
+    },
+    "orden": [
+     "A2",
+     "A1"
+    ]
+   },
+   "P32": {
+    "codigos": {
+     "HI": "C3",
+     "EY": "C1"
+    },
+    "orden": [
+     "C3",
+     "C1"
+    ]
+   },
+   "P33": {
+    "codigos": {
+     "ZN": "C4",
+     "HB": "C3"
+    },
+    "orden": [
+     "C4",
+     "C3"
+    ]
+   },
+   "P34": {
+    "codigos": {
+     "OG": "B4",
+     "FS": "B3"
+    },
+    "orden": [
+     "B4",
+     "B3"
+    ]
+   },
+   "P35": {
+    "codigos": {
+     "DE": "C1",
+     "MX": "A1"
+    },
+    "orden": [
+     "C1",
+     "A1"
+    ]
+   },
+   "P36": {
+    "codigos": {
+     "NX": "C1",
+     "MN": "B2"
+    },
+    "orden": [
+     "C1",
+     "B2"
+    ]
+   },
+   "P37": {
+    "codigos": {
+     "JD": "C3",
+     "IP": "B4"
+    },
+    "orden": [
+     "C3",
+     "B4"
+    ]
+   },
+   "P38": {
+    "codigos": {
+     "OQ": "B1",
+     "PT": "A2"
+    },
+    "orden": [
+     "B1",
+     "A2"
+    ]
+   },
+   "P39": {
+    "codigos": {
+     "SM": "C2",
+     "WO": "A3"
+    },
+    "orden": [
+     "C2",
+     "A3"
+    ]
+   },
+   "P40": {
+    "codigos": {
+     "KB": "B3",
+     "XW": "B2"
+    },
+    "orden": [
+     "B3",
+     "B2"
+    ]
+   },
+   "P41": {
+    "codigos": {
+     "WD": "C3",
+     "QH": "A2"
+    },
+    "orden": [
+     "C3",
+     "A2"
+    ]
+   },
+   "P42": {
+    "codigos": {
+     "VU": "B4",
+     "AG": "A4"
+    },
+    "orden": [
+     "B4",
+     "A4"
+    ]
+   },
+   "P43": {
+    "codigos": {
+     "TS": "B2",
+     "ET": "A4"
+    },
+    "orden": [
+     "B2",
+     "A4"
+    ]
+   },
+   "P44": {
+    "codigos": {
+     "RQ": "C2",
+     "AL": "B4"
+    },
+    "orden": [
+     "C2",
+     "B4"
+    ]
+   },
+   "P45": {
+    "codigos": {
+     "BU": "B2",
+     "VF": "A1"
+    },
+    "orden": [
+     "B2",
+     "A1"
+    ]
+   },
+   "P46": {
+    "codigos": {
+     "RV": "C4",
+     "ZS": "A2"
+    },
+    "orden": [
+     "C4",
+     "A2"
+    ]
+   },
+   "P47": {
+    "codigos": {
+     "UT": "A4",
+     "AP": "A3"
+    },
+    "orden": [
+     "A4",
+     "A3"
+    ]
+   },
+   "P48": {
+    "codigos": {
+     "YU": "C3",
+     "DI": "C2"
+    },
+    "orden": [
+     "C3",
+     "C2"
+    ]
+   },
+   "P49": {
+    "codigos": {
+     "CR": "C2",
+     "RN": "A4"
+    },
+    "orden": [
+     "C2",
+     "A4"
+    ]
+   },
+   "P50": {
+    "codigos": {
+     "QB": "C2",
+     "JV": "B3"
+    },
+    "orden": [
+     "C2",
+     "B3"
+    ]
+   },
+   "P51": {
+    "codigos": {
+     "KO": "B4",
+     "WF": "B2"
+    },
+    "orden": [
+     "B4",
+     "B2"
+    ]
+   },
+   "P52": {
+    "codigos": {
+     "TY": "C1",
+     "LJ": "B3"
+    },
+    "orden": [
+     "C1",
+     "B3"
+    ]
+   },
+   "P53": {
+    "codigos": {
+     "VO": "B2",
+     "PN": "B1"
+    },
+    "orden": [
+     "B2",
+     "B1"
+    ]
+   },
+   "P54": {
+    "codigos": {
+     "AT": "C4",
+     "BR": "A1"
+    },
+    "orden": [
+     "C4",
+     "A1"
+    ]
+   },
+   "P55": {
+    "codigos": {
+     "NV": "B3",
+     "WR": "A3"
+    },
+    "orden": [
+     "B3",
+     "A3"
+    ]
+   },
+   "P56": {
+    "codigos": {
+     "YH": "A3",
+     "OF": "A2"
+    },
+    "orden": [
+     "A3",
+     "A2"
+    ]
+   },
+   "P57": {
+    "codigos": {
+     "VI": "A3",
+     "HS": "A1"
+    },
+    "orden": [
+     "A3",
+     "A1"
+    ]
+   },
+   "P58": {
+    "codigos": {
+     "HO": "C3",
+     "NI": "B3"
+    },
+    "orden": [
+     "C3",
+     "B3"
+    ]
+   },
+   "P59": {
+    "codigos": {
+     "PK": "C4",
+     "QK": "C2"
+    },
+    "orden": [
+     "C4",
+     "C2"
+    ]
+   },
+   "P60": {
+    "codigos": {
+     "FJ": "B2",
+     "UX": "A3"
+    },
+    "orden": [
+     "B2",
+     "A3"
+    ]
+   },
+   "P61": {
+    "codigos": {
+     "TZ": "B3",
+     "YF": "A2"
+    },
+    "orden": [
+     "B3",
+     "A2"
+    ]
+   },
+   "P62": {
+    "codigos": {
+     "GF": "C1",
+     "FR": "A3"
+    },
+    "orden": [
+     "C1",
+     "A3"
+    ]
+   },
+   "P63": {
+    "codigos": {
+     "AE": "B3",
+     "PX": "A1"
+    },
+    "orden": [
+     "B3",
+     "A1"
+    ]
+   },
+   "P64": {
+    "codigos": {
+     "XZ": "B4",
+     "BC": "A3"
+    },
+    "orden": [
+     "B4",
+     "A3"
+    ]
+   },
+   "P65": {
+    "codigos": {
+     "CK": "C4",
+     "KV": "A4"
+    },
+    "orden": [
+     "C4",
+     "A4"
+    ]
+   },
+   "P66": {
+    "codigos": {
+     "LK": "C1",
+     "GC": "B4"
+    },
+    "orden": [
+     "C1",
+     "B4"
+    ]
+   }
+  },
+  "juez3": {
+   "P1": {
+    "codigos": {
+     "GC": "B2",
+     "VS": "C4"
+    },
+    "orden": [
+     "B2",
+     "C4"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "BH": "B3",
+     "KX": "C2"
+    },
+    "orden": [
+     "B3",
+     "C2"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "BE": "B3",
+     "TW": "C3"
+    },
+    "orden": [
+     "B3",
+     "C3"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "WK": "B2",
+     "GU": "B4"
+    },
+    "orden": [
+     "B2",
+     "B4"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "IH": "B4",
+     "CY": "C3"
+    },
+    "orden": [
+     "B4",
+     "C3"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "JK": "A2",
+     "PZ": "C4"
+    },
+    "orden": [
+     "A2",
+     "C4"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "XY": "A4",
+     "MP": "C2"
+    },
+    "orden": [
+     "A4",
+     "C2"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "EF": "B3",
+     "EL": "B4"
+    },
+    "orden": [
+     "B3",
+     "B4"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "AN": "A2",
+     "JD": "B2"
+    },
+    "orden": [
+     "A2",
+     "B2"
+    ]
+   },
+   "P10": {
+    "codigos": {
+     "HE": "A2",
+     "PH": "C2"
+    },
+    "orden": [
+     "A2",
+     "C2"
+    ]
+   },
+   "P11": {
+    "codigos": {
+     "ZB": "B2",
+     "FR": "C2"
+    },
+    "orden": [
+     "B2",
+     "C2"
+    ]
+   },
+   "P12": {
+    "codigos": {
+     "ZF": "A1",
+     "GP": "C1"
+    },
+    "orden": [
+     "A1",
+     "C1"
+    ]
+   },
+   "P13": {
+    "codigos": {
+     "DG": "C3",
+     "IE": "C4"
+    },
+    "orden": [
+     "C3",
+     "C4"
+    ]
+   },
+   "P14": {
+    "codigos": {
+     "IT": "A3",
+     "UE": "B2"
+    },
+    "orden": [
+     "A3",
+     "B2"
+    ]
+   },
+   "P15": {
+    "codigos": {
+     "LR": "B1",
+     "KG": "C2"
+    },
+    "orden": [
+     "B1",
+     "C2"
+    ]
+   },
+   "P16": {
+    "codigos": {
+     "TE": "A4",
+     "XL": "B1"
+    },
+    "orden": [
+     "A4",
+     "B1"
+    ]
+   },
+   "P17": {
+    "codigos": {
+     "MF": "A1",
+     "ST": "C4"
+    },
+    "orden": [
+     "A1",
+     "C4"
+    ]
+   },
+   "P18": {
+    "codigos": {
+     "YF": "A1",
+     "PM": "B1"
+    },
+    "orden": [
+     "A1",
+     "B1"
+    ]
+   },
+   "P19": {
+    "codigos": {
+     "AX": "A2",
+     "IL": "B1"
+    },
+    "orden": [
+     "A2",
+     "B1"
+    ]
+   },
+   "P20": {
+    "codigos": {
+     "YD": "A1",
+     "OG": "C3"
+    },
+    "orden": [
+     "A1",
+     "C3"
+    ]
+   },
+   "P21": {
+    "codigos": {
+     "DI": "A4",
+     "YE": "C4"
+    },
+    "orden": [
+     "A4",
+     "C4"
+    ]
+   },
+   "P22": {
+    "codigos": {
+     "AS": "A2",
+     "IC": "B4"
+    },
+    "orden": [
+     "A2",
+     "B4"
+    ]
+   },
+   "P23": {
+    "codigos": {
+     "PI": "B1",
+     "UG": "B3"
+    },
+    "orden": [
+     "B1",
+     "B3"
+    ]
+   },
+   "P24": {
+    "codigos": {
+     "BR": "A3",
+     "XO": "B1"
+    },
+    "orden": [
+     "A3",
+     "B1"
+    ]
+   },
+   "P25": {
+    "codigos": {
+     "GE": "A3",
+     "BS": "A4"
+    },
+    "orden": [
+     "A3",
+     "A4"
+    ]
+   },
+   "P26": {
+    "codigos": {
+     "AG": "A4",
+     "WX": "B2"
+    },
+    "orden": [
+     "A4",
+     "B2"
+    ]
+   },
+   "P27": {
+    "codigos": {
+     "MJ": "B1",
+     "VK": "B4"
+    },
+    "orden": [
+     "B1",
+     "B4"
+    ]
+   },
+   "P28": {
+    "codigos": {
+     "HR": "B1",
+     "KY": "B2"
+    },
+    "orden": [
+     "B1",
+     "B2"
+    ]
+   },
+   "P29": {
+    "codigos": {
+     "XQ": "A3",
+     "GF": "B4"
+    },
+    "orden": [
+     "A3",
+     "B4"
+    ]
+   },
+   "P30": {
+    "codigos": {
+     "WF": "A1",
+     "VU": "B4"
+    },
+    "orden": [
+     "A1",
+     "B4"
+    ]
+   },
+   "P31": {
+    "codigos": {
+     "JY": "A3",
+     "WT": "C1"
+    },
+    "orden": [
+     "A3",
+     "C1"
+    ]
+   },
+   "P32": {
+    "codigos": {
+     "IB": "B1",
+     "SY": "C3"
+    },
+    "orden": [
+     "B1",
+     "C3"
+    ]
+   },
+   "P33": {
+    "codigos": {
+     "UM": "A1",
+     "QA": "A4"
+    },
+    "orden": [
+     "A1",
+     "A4"
+    ]
+   },
+   "P34": {
+    "codigos": {
+     "FK": "B1",
+     "BI": "C4"
+    },
+    "orden": [
+     "B1",
+     "C4"
+    ]
+   },
+   "P35": {
+    "codigos": {
+     "AQ": "C1",
+     "RT": "C3"
+    },
+    "orden": [
+     "C1",
+     "C3"
+    ]
+   },
+   "P36": {
+    "codigos": {
+     "KO": "B2",
+     "WH": "C3"
+    },
+    "orden": [
+     "B2",
+     "C3"
+    ]
+   },
+   "P37": {
+    "codigos": {
+     "FL": "A4",
+     "NU": "B3"
+    },
+    "orden": [
+     "A4",
+     "B3"
+    ]
+   },
+   "P38": {
+    "codigos": {
+     "EV": "B4",
+     "XM": "C2"
+    },
+    "orden": [
+     "B4",
+     "C2"
+    ]
+   },
+   "P39": {
+    "codigos": {
+     "TP": "A3",
+     "QS": "C2"
+    },
+    "orden": [
+     "A3",
+     "C2"
+    ]
+   },
+   "P40": {
+    "codigos": {
+     "GD": "A3",
+     "FZ": "B3"
+    },
+    "orden": [
+     "A3",
+     "B3"
+    ]
+   },
+   "P41": {
+    "codigos": {
+     "OA": "A2",
+     "IU": "A3"
+    },
+    "orden": [
+     "A2",
+     "A3"
+    ]
+   },
+   "P42": {
+    "codigos": {
+     "OD": "B2",
+     "HN": "B3"
+    },
+    "orden": [
+     "B2",
+     "B3"
+    ]
+   },
+   "P43": {
+    "codigos": {
+     "VZ": "A4",
+     "RH": "B4"
+    },
+    "orden": [
+     "A4",
+     "B4"
+    ]
+   },
+   "P44": {
+    "codigos": {
+     "UD": "A1",
+     "GZ": "B3"
+    },
+    "orden": [
+     "A1",
+     "B3"
+    ]
+   },
+   "P45": {
+    "codigos": {
+     "UA": "C1",
+     "LN": "C4"
+    },
+    "orden": [
+     "C1",
+     "C4"
+    ]
+   },
+   "P46": {
+    "codigos": {
+     "GG": "A2",
+     "XD": "C1"
+    },
+    "orden": [
+     "A2",
+     "C1"
+    ]
+   },
+   "P47": {
+    "codigos": {
+     "UJ": "B4",
+     "IG": "C1"
+    },
+    "orden": [
+     "B4",
+     "C1"
+    ]
+   },
+   "P48": {
+    "codigos": {
+     "UC": "A1",
+     "RU": "A3"
+    },
+    "orden": [
+     "A1",
+     "A3"
+    ]
+   },
+   "P49": {
+    "codigos": {
+     "NE": "C1",
+     "SR": "C2"
+    },
+    "orden": [
+     "C1",
+     "C2"
+    ]
+   },
+   "P50": {
+    "codigos": {
+     "CT": "A1",
+     "VR": "C2"
+    },
+    "orden": [
+     "A1",
+     "C2"
+    ]
+   },
+   "P51": {
+    "codigos": {
+     "JC": "C2",
+     "CI": "C4"
+    },
+    "orden": [
+     "C2",
+     "C4"
+    ]
+   },
+   "P52": {
+    "codigos": {
+     "SD": "C2",
+     "HT": "C3"
+    },
+    "orden": [
+     "C2",
+     "C3"
+    ]
+   },
+   "P53": {
+    "codigos": {
+     "BD": "A2",
+     "HV": "B3"
+    },
+    "orden": [
+     "A2",
+     "B3"
+    ]
+   },
+   "P54": {
+    "codigos": {
+     "FH": "B1",
+     "WE": "C1"
+    },
+    "orden": [
+     "B1",
+     "C1"
+    ]
+   },
+   "P55": {
+    "codigos": {
+     "AP": "A1",
+     "UL": "A2"
+    },
+    "orden": [
+     "A1",
+     "A2"
+    ]
+   },
+   "P56": {
+    "codigos": {
+     "CF": "A4",
+     "DB": "C1"
+    },
+    "orden": [
+     "A4",
+     "C1"
+    ]
+   },
+   "P57": {
+    "codigos": {
+     "YR": "B2",
+     "QQ": "C1"
+    },
+    "orden": [
+     "B2",
+     "C1"
+    ]
+   },
+   "P58": {
+    "codigos": {
+     "DE": "A3",
+     "YS": "C3"
+    },
+    "orden": [
+     "A3",
+     "C3"
+    ]
+   },
+   "P59": {
+    "codigos": {
+     "BT": "B4",
+     "XH": "C4"
+    },
+    "orden": [
+     "B4",
+     "C4"
+    ]
+   },
+   "P60": {
+    "codigos": {
+     "WW": "A2",
+     "SE": "C3"
+    },
+    "orden": [
+     "A2",
+     "C3"
+    ]
+   },
+   "P61": {
+    "codigos": {
+     "CM": "A2",
+     "GI": "A4"
+    },
+    "orden": [
+     "A2",
+     "A4"
+    ]
+   },
+   "P62": {
+    "codigos": {
+     "XW": "A3",
+     "AC": "C4"
+    },
+    "orden": [
+     "A3",
+     "C4"
+    ]
+   },
+   "P63": {
+    "codigos": {
+     "YX": "B3",
+     "NQ": "C1"
+    },
+    "orden": [
+     "B3",
+     "C1"
+    ]
+   },
+   "P64": {
+    "codigos": {
+     "YL": "A4",
+     "UU": "C3"
+    },
+    "orden": [
+     "A4",
+     "C3"
+    ]
+   },
+   "P65": {
+    "codigos": {
+     "DO": "B3",
+     "FJ": "C4"
+    },
+    "orden": [
+     "B3",
+     "C4"
+    ]
+   },
+   "P66": {
+    "codigos": {
+     "DM": "A1",
+     "EM": "B2"
+    },
+    "orden": [
+     "A1",
+     "B2"
+    ]
+   }
+  },
+  "juez4": {
+   "P1": {
+    "codigos": {
+     "XK": "B3",
+     "UQ": "B2"
+    },
+    "orden": [
+     "B3",
+     "B2"
+    ]
+   },
+   "P2": {
+    "codigos": {
+     "FP": "C4",
+     "ZN": "C2"
+    },
+    "orden": [
+     "C4",
+     "C2"
+    ]
+   },
+   "P3": {
+    "codigos": {
+     "MV": "C2",
+     "WJ": "A4"
+    },
+    "orden": [
+     "C2",
+     "A4"
+    ]
+   },
+   "P4": {
+    "codigos": {
+     "PE": "B4",
+     "CX": "A2"
+    },
+    "orden": [
+     "B4",
+     "A2"
+    ]
+   },
+   "P5": {
+    "codigos": {
+     "YX": "C4",
+     "NC": "A1"
+    },
+    "orden": [
+     "C4",
+     "A1"
+    ]
+   },
+   "P6": {
+    "codigos": {
+     "VT": "C4",
+     "RM": "C3"
+    },
+    "orden": [
+     "C4",
+     "C3"
+    ]
+   },
+   "P7": {
+    "codigos": {
+     "JG": "C1",
+     "FZ": "A3"
+    },
+    "orden": [
+     "C1",
+     "A3"
+    ]
+   },
+   "P8": {
+    "codigos": {
+     "SJ": "C4",
+     "VM": "B2"
+    },
+    "orden": [
+     "C4",
+     "B2"
+    ]
+   },
+   "P9": {
+    "codigos": {
+     "WH": "C4",
+     "PO": "A3"
+    },
+    "orden": [
+     "C4",
+     "A3"
+    ]
+   },
+   "P10": {
+    "codigos": {
+     "AP": "B3",
+     "FL": "B1"
+    },
+    "orden": [
+     "B3",
+     "B1"
+    ]
+   },
+   "P11": {
+    "codigos": {
+     "EZ": "A4",
+     "ST": "A1"
+    },
+    "orden": [
+     "A4",
+     "A1"
+    ]
+   },
+   "P12": {
+    "codigos": {
+     "WI": "C2",
+     "WM": "B2"
+    },
+    "orden": [
+     "C2",
+     "B2"
+    ]
+   },
+   "P13": {
+    "codigos": {
+     "SH": "B4",
+     "NE": "B3"
+    },
+    "orden": [
+     "B4",
+     "B3"
+    ]
+   },
+   "P14": {
+    "codigos": {
+     "BH": "B3",
+     "BQ": "A2"
+    },
+    "orden": [
+     "B3",
+     "A2"
+    ]
+   },
+   "P15": {
+    "codigos": {
+     "TL": "A4",
+     "CI": "A2"
+    },
+    "orden": [
+     "A4",
+     "A2"
+    ]
+   },
+   "P16": {
+    "codigos": {
+     "UH": "C3",
+     "HF": "B4"
+    },
+    "orden": [
+     "C3",
+     "B4"
+    ]
+   },
+   "P17": {
+    "codigos": {
+     "QS": "B4",
+     "WS": "A4"
+    },
+    "orden": [
+     "B4",
+     "A4"
+    ]
+   },
+   "P18": {
+    "codigos": {
+     "DA": "B4",
+     "VO": "B1"
+    },
+    "orden": [
+     "B4",
+     "B1"
+    ]
+   },
+   "P19": {
+    "codigos": {
+     "DF": "C2",
+     "XN": "C1"
+    },
+    "orden": [
+     "C2",
+     "C1"
+    ]
+   },
+   "P20": {
+    "codigos": {
+     "VW": "C3",
+     "JJ": "A2"
+    },
+    "orden": [
+     "C3",
+     "A2"
+    ]
+   },
+   "P21": {
+    "codigos": {
+     "JY": "B2",
+     "LN": "B1"
+    },
+    "orden": [
+     "B2",
+     "B1"
+    ]
+   },
+   "P22": {
+    "codigos": {
+     "DH": "C3",
+     "CE": "A3"
+    },
+    "orden": [
+     "C3",
+     "A3"
+    ]
+   },
+   "P23": {
+    "codigos": {
+     "HL": "C1",
+     "IJ": "B4"
+    },
+    "orden": [
+     "C1",
+     "B4"
+    ]
+   },
+   "P24": {
+    "codigos": {
+     "BE": "C4",
+     "SN": "B3"
+    },
+    "orden": [
+     "C4",
+     "B3"
+    ]
+   },
+   "P25": {
+    "codigos": {
+     "UV": "C1",
+     "RG": "A1"
+    },
+    "orden": [
+     "C1",
+     "A1"
+    ]
+   },
+   "P26": {
+    "codigos": {
+     "CN": "A3",
+     "BI": "A2"
+    },
+    "orden": [
+     "A3",
+     "A2"
+    ]
+   },
+   "P27": {
+    "codigos": {
+     "FC": "C1",
+     "DL": "A4"
+    },
+    "orden": [
+     "C1",
+     "A4"
+    ]
+   },
+   "P28": {
+    "codigos": {
+     "NZ": "B1",
+     "ZB": "A1"
+    },
+    "orden": [
+     "B1",
+     "A1"
+    ]
+   },
+   "P29": {
+    "codigos": {
+     "RR": "B4",
+     "JH": "A1"
+    },
+    "orden": [
+     "B4",
+     "A1"
+    ]
+   },
+   "P30": {
+    "codigos": {
+     "DI": "C3",
+     "WY": "C1"
+    },
+    "orden": [
+     "C3",
+     "C1"
+    ]
+   },
+   "P31": {
+    "codigos": {
+     "RO": "C1",
+     "SK": "B3"
+    },
+    "orden": [
+     "C1",
+     "B3"
+    ]
+   },
+   "P32": {
+    "codigos": {
+     "JW": "C3",
+     "FV": "B2"
+    },
+    "orden": [
+     "C3",
+     "B2"
+    ]
+   },
+   "P33": {
+    "codigos": {
+     "QU": "C1",
+     "FW": "B2"
+    },
+    "orden": [
+     "C1",
+     "B2"
+    ]
+   },
+   "P34": {
+    "codigos": {
+     "XO": "C4",
+     "GV": "B4"
+    },
+    "orden": [
+     "C4",
+     "B4"
+    ]
+   },
+   "P35": {
+    "codigos": {
+     "NA": "C2",
+     "HM": "B3"
+    },
+    "orden": [
+     "C2",
+     "B3"
+    ]
+   },
+   "P36": {
+    "codigos": {
+     "GJ": "B3",
+     "CP": "A1"
+    },
+    "orden": [
+     "B3",
+     "A1"
+    ]
+   },
+   "P37": {
+    "codigos": {
+     "WD": "C3",
+     "LK": "B1"
+    },
+    "orden": [
+     "C3",
+     "B1"
+    ]
+   },
+   "P38": {
+    "codigos": {
+     "OV": "C2",
+     "YT": "B4"
+    },
+    "orden": [
+     "C2",
+     "B4"
+    ]
+   },
+   "P39": {
+    "codigos": {
+     "WA": "C4",
+     "VS": "B1"
+    },
+    "orden": [
+     "C4",
+     "B1"
+    ]
+   },
+   "P40": {
+    "codigos": {
+     "WF": "C2",
+     "VA": "B1"
+    },
+    "orden": [
+     "C2",
+     "B1"
+    ]
+   },
+   "P41": {
+    "codigos": {
+     "ZL": "C3",
+     "KA": "A4"
+    },
+    "orden": [
+     "C3",
+     "A4"
+    ]
+   },
+   "P42": {
+    "codigos": {
+     "AE": "B2",
+     "AV": "A4"
+    },
+    "orden": [
+     "B2",
+     "A4"
+    ]
+   },
+   "P43": {
+    "codigos": {
+     "EI": "B2",
+     "LC": "A2"
+    },
+    "orden": [
+     "B2",
+     "A2"
+    ]
+   },
+   "P44": {
+    "codigos": {
+     "BB": "C1",
+     "KM": "B1"
+    },
+    "orden": [
+     "C1",
+     "B1"
+    ]
+   },
+   "P45": {
+    "codigos": {
+     "MW": "B2",
+     "PV": "A3"
+    },
+    "orden": [
+     "B2",
+     "A3"
+    ]
+   },
+   "P46": {
+    "codigos": {
+     "QP": "C4",
+     "DR": "A4"
+    },
+    "orden": [
+     "C4",
+     "A4"
+    ]
+   },
+   "P47": {
+    "codigos": {
+     "TK": "B3",
+     "AD": "A3"
+    },
+    "orden": [
+     "B3",
+     "A3"
+    ]
+   },
+   "P48": {
+    "codigos": {
+     "SC": "C1",
+     "QA": "A2"
+    },
+    "orden": [
+     "C1",
+     "A2"
+    ]
+   },
+   "P49": {
+    "codigos": {
+     "JZ": "A2",
+     "UM": "A1"
+    },
+    "orden": [
+     "A2",
+     "A1"
+    ]
+   },
+   "P50": {
+    "codigos": {
+     "ZP": "B1",
+     "ZI": "A4"
+    },
+    "orden": [
+     "B1",
+     "A4"
+    ]
+   },
+   "P51": {
+    "codigos": {
+     "DT": "B2",
+     "QM": "A1"
+    },
+    "orden": [
+     "B2",
+     "A1"
+    ]
+   },
+   "P52": {
+    "codigos": {
+     "LX": "B1",
+     "AR": "A2"
+    },
+    "orden": [
+     "B1",
+     "A2"
+    ]
+   },
+   "P53": {
+    "codigos": {
+     "GU": "A4",
+     "KK": "A3"
+    },
+    "orden": [
+     "A4",
+     "A3"
+    ]
+   },
+   "P54": {
+    "codigos": {
+     "AX": "B3",
+     "YL": "A4"
+    },
+    "orden": [
+     "B3",
+     "A4"
+    ]
+   },
+   "P55": {
+    "codigos": {
+     "SR": "C4",
+     "DM": "A2"
+    },
+    "orden": [
+     "C4",
+     "A2"
+    ]
+   },
+   "P56": {
+    "codigos": {
+     "UB": "C3",
+     "WK": "C2"
+    },
+    "orden": [
+     "C3",
+     "C2"
+    ]
+   },
+   "P57": {
+    "codigos": {
+     "OB": "C2",
+     "XS": "A1"
+    },
+    "orden": [
+     "C2",
+     "A1"
+    ]
+   },
+   "P58": {
+    "codigos": {
+     "TB": "A3",
+     "TN": "A1"
+    },
+    "orden": [
+     "A3",
+     "A1"
+    ]
+   },
+   "P59": {
+    "codigos": {
+     "TI": "C2",
+     "CT": "A2"
+    },
+    "orden": [
+     "C2",
+     "A2"
+    ]
+   },
+   "P60": {
+    "codigos": {
+     "MO": "B4",
+     "RC": "B2"
+    },
+    "orden": [
+     "B4",
+     "B2"
+    ]
+   },
+   "P61": {
+    "codigos": {
+     "KQ": "C3",
+     "UX": "B3"
+    },
+    "orden": [
+     "C3",
+     "B3"
+    ]
+   },
+   "P62": {
+    "codigos": {
+     "QV": "C2",
+     "QX": "A3"
+    },
+    "orden": [
+     "C2",
+     "A3"
+    ]
+   },
+   "P63": {
+    "codigos": {
+     "JC": "C4",
+     "TE": "C1"
+    },
+    "orden": [
+     "C4",
+     "C1"
+    ]
+   },
+   "P64": {
+    "codigos": {
+     "FA": "B4",
+     "NL": "A3"
+    },
+    "orden": [
+     "B4",
+     "A3"
+    ]
+   },
+   "P65": {
+    "codigos": {
+     "ZK": "C3",
+     "SX": "A1"
+    },
+    "orden": [
+     "C3",
+     "A1"
+    ]
+   },
+   "P66": {
+    "codigos": {
+     "YS": "B1",
+     "ZJ": "A3"
+    },
+    "orden": [
+     "B1",
+     "A3"
+    ]
+   }
+  }
+ },
+ "anclas": null
+}

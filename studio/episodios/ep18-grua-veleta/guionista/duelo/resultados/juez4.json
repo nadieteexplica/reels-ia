@@ -1,0 +1,338 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "UQ",
+   "razon": "Dos grúas y una frase confusa, no sé qué mirar."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "ZN",
+   "razon": "Un candado y 'freno suelto' me suena técnico y poco urgente."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "MV",
+   "razon": "Candado y texto técnico; el otro me pregunta algo."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "PE",
+   "razon": "El otro tiene la grúa girando sola de noche, más inquietante."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "YX",
+   "razon": "Dos grúas con un mensaje obvio; el otro intriga más con 'nadie la maneja'."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "RM",
+   "razon": "Una veleta es aburrida y la grúa recién aparece al final."
+  },
+  {
+   "par": "P7",
+   "desliza_primero": "FZ",
+   "razon": "Arranca con una veleta cualquiera."
+  },
+  {
+   "par": "P8",
+   "desliza_primero": "VM",
+   "razon": "Frase confusa; el otro dice claro qué hacer."
+  },
+  {
+   "par": "P9",
+   "desliza_primero": "PO",
+   "razon": "Empieza con una veleta, poco gancho."
+  },
+  {
+   "par": "P10",
+   "desliza_primero": "AP",
+   "razon": "Parte quieta y tranquila los primeros segundos."
+  },
+  {
+   "par": "P11",
+   "desliza_primero": "EZ",
+   "razon": "El otro tiene 'nadie la maneja', más misterio."
+  },
+  {
+   "par": "P12",
+   "desliza_primero": "WM",
+   "razon": "Dos grúas y frase rara, cuesta entender."
+  },
+  {
+   "par": "P13",
+   "desliza_primero": "NE",
+   "razon": "Empieza quieto, no pasa nada al inicio."
+  },
+  {
+   "par": "P14",
+   "desliza_primero": "BH",
+   "razon": "Cuadro quieto al principio."
+  },
+  {
+   "par": "P15",
+   "desliza_primero": "TL",
+   "razon": "El otro tiene la grúa girando sola con más tensión."
+  },
+  {
+   "par": "P16",
+   "desliza_primero": "UH",
+   "razon": "Veleta de techo, nada impactante al inicio."
+  },
+  {
+   "par": "P17",
+   "desliza_primero": "QS",
+   "razon": "Candado técnico; la pregunta del otro me involucra."
+  },
+  {
+   "par": "P18",
+   "desliza_primero": "VO",
+   "razon": "Sin urgencia, lo mismo ya visto; el otro tiene la grúa acelerando."
+  },
+  {
+   "par": "P19",
+   "desliza_primero": "DF",
+   "razon": "Candado y texto técnico, me interesa menos."
+  },
+  {
+   "par": "P20",
+   "desliza_primero": "VW",
+   "razon": "Veleta suave contra grúa girando sola de noche."
+  },
+  {
+   "par": "P21",
+   "desliza_primero": "JY",
+   "razon": "Dos grúas y un mensaje que no entiendo."
+  },
+  {
+   "par": "P22",
+   "desliza_primero": "CE",
+   "razon": "Veleta con etiqueta, el más aburrido."
+  },
+  {
+   "par": "P23",
+   "desliza_primero": "IJ",
+   "razon": "Candado técnico, menos enganche."
+  },
+  {
+   "par": "P24",
+   "desliza_primero": "SN",
+   "razon": "Arranca quieto."
+  },
+  {
+   "par": "P25",
+   "desliza_primero": "UV",
+   "razon": "El otro suma 'nadie la maneja' y se siente más raro."
+  },
+  {
+   "par": "P26",
+   "desliza_primero": "CN",
+   "razon": "Veleta de entrada, poco gancho."
+  },
+  {
+   "par": "P27",
+   "desliza_primero": "DL",
+   "razon": "Botones y pregunta, más trabajo mental que el otro."
+  },
+  {
+   "par": "P28",
+   "desliza_primero": "NZ",
+   "razon": "El otro agrega 'nadie la maneja' y más tensión."
+  },
+  {
+   "par": "P29",
+   "desliza_primero": "RR",
+   "razon": "Candado técnico frente a un misterio más directo."
+  },
+  {
+   "par": "P30",
+   "desliza_primero": "DI",
+   "razon": "Veleta con silueta, arranca lento."
+  },
+  {
+   "par": "P31",
+   "desliza_primero": "SK",
+   "razon": "Cuadro quieto al principio."
+  },
+  {
+   "par": "P32",
+   "desliza_primero": "FV",
+   "razon": "Dos grúas y frase confusa."
+  },
+  {
+   "par": "P33",
+   "desliza_primero": "FW",
+   "razon": "Dos grúas y frase confusa; el otro es más directo."
+  },
+  {
+   "par": "P34",
+   "desliza_primero": "XO",
+   "razon": "Mensaje obvio y plano; el otro promete algo."
+  },
+  {
+   "par": "P35",
+   "desliza_primero": "HM",
+   "razon": "Quieto al inicio."
+  },
+  {
+   "par": "P36",
+   "desliza_primero": "GJ",
+   "razon": "Quieto al inicio."
+  },
+  {
+   "par": "P37",
+   "desliza_primero": "WD",
+   "razon": "Veleta aburrida, la grúa aparece tarde."
+  },
+  {
+   "par": "P38",
+   "desliza_primero": "OV",
+   "razon": "Candado y texto técnico, menos gancho."
+  },
+  {
+   "par": "P39",
+   "desliza_primero": "WA",
+   "razon": "Dos grúas, mensaje plano."
+  },
+  {
+   "par": "P40",
+   "desliza_primero": "WF",
+   "razon": "Candado técnico, menos intriga."
+  },
+  {
+   "par": "P41",
+   "desliza_primero": "ZL",
+   "razon": "Veleta, poco gancho."
+  },
+  {
+   "par": "P42",
+   "desliza_primero": "AE",
+   "razon": "Dos grúas y frase confusa; el otro me pregunta algo."
+  },
+  {
+   "par": "P43",
+   "desliza_primero": "EI",
+   "razon": "Dos grúas y mensaje poco claro."
+  },
+  {
+   "par": "P44",
+   "desliza_primero": "KM",
+   "razon": "Más suave; el otro dice sin operador."
+  },
+  {
+   "par": "P45",
+   "desliza_primero": "PV",
+   "razon": "Veleta de entrada."
+  },
+  {
+   "par": "P46",
+   "desliza_primero": "QP",
+   "razon": "Dos grúas, mensaje plano; el otro es una pregunta."
+  },
+  {
+   "par": "P47",
+   "desliza_primero": "AD",
+   "razon": "Veleta, el más aburrido."
+  },
+  {
+   "par": "P48",
+   "desliza_primero": "SC",
+   "razon": "El otro da más miedo con 'se puede caer'."
+  },
+  {
+   "par": "P49",
+   "desliza_primero": "JZ",
+   "razon": "El otro suena a misterio con 'nadie la maneja'."
+  },
+  {
+   "par": "P50",
+   "desliza_primero": "ZP",
+   "razon": "Una grúa girando sola, menos tensión que la pregunta."
+  },
+  {
+   "par": "P51",
+   "desliza_primero": "DT",
+   "razon": "Dos grúas con frase confusa."
+  },
+  {
+   "par": "P52",
+   "desliza_primero": "LX",
+   "razon": "El otro da más miedo con 'se podría caer'."
+  },
+  {
+   "par": "P53",
+   "desliza_primero": "KK",
+   "razon": "Veleta aburrida."
+  },
+  {
+   "par": "P54",
+   "desliza_primero": "AX",
+   "razon": "Parte quieto."
+  },
+  {
+   "par": "P55",
+   "desliza_primero": "SR",
+   "razon": "Dos grúas con mensaje obvio."
+  },
+  {
+   "par": "P56",
+   "desliza_primero": "UB",
+   "razon": "Veleta de techo, lento."
+  },
+  {
+   "par": "P57",
+   "desliza_primero": "OB",
+   "razon": "Candado técnico."
+  },
+  {
+   "par": "P58",
+   "desliza_primero": "TB",
+   "razon": "Veleta."
+  },
+  {
+   "par": "P59",
+   "desliza_primero": "TI",
+   "razon": "Candado técnico, menos intriga."
+  },
+  {
+   "par": "P60",
+   "desliza_primero": "RC",
+   "razon": "Dos grúas y frase confusa."
+  },
+  {
+   "par": "P61",
+   "desliza_primero": "KQ",
+   "razon": "Veleta y silueta, arranca lento."
+  },
+  {
+   "par": "P62",
+   "desliza_primero": "QX",
+   "razon": "Veleta, el más aburrido."
+  },
+  {
+   "par": "P63",
+   "desliza_primero": "JC",
+   "razon": "Dos grúas, mensaje plano."
+  },
+  {
+   "par": "P64",
+   "desliza_primero": "NL",
+   "razon": "Veleta."
+  },
+  {
+   "par": "P65",
+   "desliza_primero": "ZK",
+   "razon": "Veleta; el otro tiene misterio."
+  },
+  {
+   "par": "P66",
+   "desliza_primero": "ZJ",
+   "razon": "Veleta de entrada."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:55",
+  "sha256_crudo": "d40185b8cd7a0b17773731d96bcbf0a6b5f704b56ca5a4e99932eaa8bbdc2103"
+ }
+}

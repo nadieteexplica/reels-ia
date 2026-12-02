@@ -1,0 +1,60 @@
+{
+ "gana": {
+  "X2": 13,
+  "X3": 16,
+  "v-martinete": 0,
+  "v-monedero": 1,
+  "v-touchscreen": 0,
+  "v-gruas": 0,
+  "v-porton-super": 0,
+  "v-ascensor": 3,
+  "v-arrocera": 0,
+  "v-buceo": 0,
+  "v-ojos": 3
+ },
+ "juega": {
+  "X2": 18,
+  "X3": 18,
+  "v-martinete": 4,
+  "v-monedero": 4,
+  "v-touchscreen": 4,
+  "v-gruas": 4,
+  "v-porton-super": 4,
+  "v-ascensor": 4,
+  "v-arrocera": 4,
+  "v-buceo": 4,
+  "v-ojos": 4
+ },
+ "decisiones": {
+  "X2 vs v-arrocera": "X2",
+  "X2 vs v-ascensor": "v-ascensor",
+  "X2 vs v-buceo": "X2",
+  "X2 vs v-gruas": "X2",
+  "X2 vs v-martinete": "X2",
+  "X2 vs v-monedero": "empate",
+  "X2 vs v-ojos": "v-ojos",
+  "X2 vs v-porton-super": "X2",
+  "X2 vs v-touchscreen": "X2",
+  "X3 vs v-arrocera": "X3",
+  "X3 vs v-ascensor": "empate",
+  "X3 vs v-buceo": "X3",
+  "X3 vs v-gruas": "X3",
+  "X3 vs v-martinete": "X3",
+  "X3 vs v-monedero": "X3",
+  "X3 vs v-ojos": "empate",
+  "X3 vs v-porton-super": "X3",
+  "X3 vs v-touchscreen": "X3"
+ },
+ "contra_anclas": {
+  "X2": {
+   "vence": 6,
+   "empata": 1,
+   "pierde": 2
+  },
+  "X3": {
+   "vence": 7,
+   "empata": 2,
+   "pierde": 0
+  }
+ }
+}

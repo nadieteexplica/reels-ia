@@ -1,0 +1,45 @@
+{
+ "_que_es": "Ep. 18, guionista A (inventaste X). 4 ganchos para el mismo guion; el 'resto' es el guion en una línea. Apertura: A1, A2 y A4 'raro'; A3 'normal→escala' (el Ep. 17 abrió 'raro'; ROTACION pide alternar).",
+ "candidatos": [
+  {
+   "id": "A1",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Marco de ventana oscuro en los bordes. Detrás, grúa torre de cerca: torre ~85 % del alto, pluma en diagonal girando. Luz roja en la punta. Viento en líneas oro. Cabina: HUD VACÍA.",
+   "0_3s": "La pluma barre el cuadro desde el primer cuadro, empujada por las líneas oro. En 'sola' se marca la cabina vacía. En 'nadie' la pluma frena y gira al otro lado.",
+   "texto_pantalla_0_3s": "NADIE LA ESTÁ MANEJANDO",
+   "voz_0_3s": "La grúa frente a tu ventana gira sola de noche. Nadie la maneja.",
+   "resto": "La dejaron así a propósito. Te toca dejarla sola, y viene viento. Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que haces lo contrario: le sueltas el freno. Pero ahora gira, ¿hacia dónde? El viento empuja más al brazo largo y lo deja atrás. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él. Pero un cartel colgado agarra viento y la puede trabar. Sin saberlo, acabas de inventar la veleta más grande de tu barrio. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "A2",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Grúa torre de cerca, ~85 % del alto, la pluma girando sola. Luz roja en la punta, líneas de viento oro. Abajo, el freno de giro abierto con etiqueta HUD: FRENO SUELTO.",
+   "0_3s": "La pluma barre el cuadro empujada por el viento. En 'no girara' se congela, el freno se cierra y la pluma se pone roja y se curva; vuelve a girar en 'caer'.",
+   "texto_pantalla_0_3s": "QUIETA, SE PUEDE CAER",
+   "voz_0_3s": "Esta grúa gira sola de noche. Si no girara, se podría caer.",
+   "resto": "Te toca dejarla sola, y viene viento. Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que haces lo contrario: le sueltas el freno. Pero ahora gira, ¿hacia dónde? El viento empuja más al brazo largo y lo deja atrás. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él. Pero un cartel colgado agarra viento y la puede trabar. Sin saberlo, acabas de inventar la veleta más grande de tu barrio. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "A3",
+   "dur_s": 48,
+   "apertura": "normal→escala",
+   "cuadro0": "Fondo carbón. Veleta de metal de un techo, ~55 % del cuadro, con volumen: flecha y cola, girando con líneas de viento oro. Etiqueta HUD: VELETA.",
+   "0_3s": "La veleta gira con el viento. En 'grúa' corte: detrás crece una grúa torre de noche, ~85 % del alto, que gira igual que la veleta, al mismo tiempo. Luz roja en la punta.",
+   "texto_pantalla_0_3s": "ESTO TAMBIÉN ES UNA VELETA",
+   "voz_0_3s": "Esto es una veleta. Y esto también: la grúa de tu barrio.",
+   "resto": "De noche gira sola y nadie la maneja: la dejaron así a propósito. Te toca dejarla sola, y viene viento. Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que le sueltas el freno. Pero ¿hacia dónde gira? El viento empuja más al brazo largo y lo deja atrás, como la cola de la veleta. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él. Pero un cartel colgado agarra viento y la puede trabar. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  },
+  {
+   "id": "A4",
+   "dur_s": 48,
+   "apertura": "raro",
+   "cuadro0": "Fondo carbón, de noche. Grúa torre de cerca, ~85 % del alto, pluma meciéndose con el viento oro. Dos botones HUD grandes al pie de la torre: FRENAR y SOLTAR, con un cursor entre los dos.",
+   "0_3s": "El viento oro empuja la pluma desde el primer cuadro y la luz roja de la punta se mece. En 'frenas' se ilumina FRENAR; en 'sueltas', SOLTAR; '?' sobre la cabina vacía.",
+   "texto_pantalla_0_3s": "¿LA FRENAS O LA SUELTAS?",
+   "voz_0_3s": "Te vas a casa y viene viento. ¿Frenas esta grúa o la sueltas?",
+   "resto": "Lo obvio: frenarla bien. Pero el viento le pega de costado a toda la pluma: más de lo que aguanta, se puede doblar o caer entera. Y ha pasado de verdad. Así que haces lo contrario: le sueltas el freno. Pero ahora gira, ¿hacia dónde? El viento empuja más al brazo largo y lo deja atrás. Así el viento la ve de punta y empuja mucho menos. Si cambia el viento, gira con él: por eso la grúa frente a tu ventana gira sola de noche. Pero un cartel colgado agarra viento y la puede trabar. Sin saberlo, acabas de inventar la veleta más grande de tu barrio. Así dejan las grúas torre cuando se va el operador. Con viento, la grúa que asusta es la que no gira. Mándaselo al que vive frente a una obra."
+  }
+ ]
+}

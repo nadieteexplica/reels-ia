@@ -1,0 +1,53 @@
+{
+ "pares": [
+  {
+   "par": "P1",
+   "desliza_primero": "FH",
+   "razon": "Empieza con el típico '¿Sabías que' y una ilustración genérica; la grúa que gira sola intriga más."
+  },
+  {
+   "par": "P2",
+   "desliza_primero": "FY",
+   "razon": "Una arrocera que no cuenta minutos es aburrido y no me da ninguna razón para quedarme."
+  },
+  {
+   "par": "P3",
+   "desliza_primero": "AC",
+   "razon": "Una grúa de noche no me toca de cerca, y el ojo en blanco al dormir es raro y personal."
+  },
+  {
+   "par": "P4",
+   "desliza_primero": "RF",
+   "razon": "El cable cortado con chispas y el golpe metálico llaman más la atención que una grúa quieta."
+  },
+  {
+   "par": "P5",
+   "desliza_primero": "TJ",
+   "razon": "Es una explicación técnica de la pantalla con solo subtítulos, y la grúa misteriosa engancha más."
+  },
+  {
+   "par": "P6",
+   "desliza_primero": "NI",
+   "razon": "Un render plano de portones de súper con voz tranquila me parece más genérico que la grúa fantasma."
+  },
+  {
+   "par": "P7",
+   "desliza_primero": "SR",
+   "razon": "Una cuerda con un balde y 'Así empezó la grúa' no tiene gancho ni misterio."
+  },
+  {
+   "par": "P8",
+   "desliza_primero": "GU",
+   "razon": "La máquina expendedora entra por la ranura y suena música rítmica, así que es más dinámica que la grúa."
+  },
+  {
+   "par": "P9",
+   "desliza_primero": "IK",
+   "razon": "'Esto es un clavo' es obvio y aburrido, no hay nada que me haga querer saber más."
+  }
+ ],
+ "_registro": {
+  "guardado": "2026-12-02 16:57",
+  "sha256_crudo": "00ae36f8f2cc8f0c35441e6f29fe5cd9f7053beabd1389a05b4bc8fc2c175ad2"
+ }
+}
