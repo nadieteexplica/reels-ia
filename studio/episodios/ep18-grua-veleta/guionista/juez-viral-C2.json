@@ -1,0 +1,41 @@
+{
+ "guion": "/private/tmp/claude-501/-Users-tomas-Desktop-Proyecto-reels-ia/5bd96d4a-fc2c-45e7-adcc-b6abca51aae9/scratchpad/ciega-C2.md",
+ "comparado_con": "ojos-al-dormir",
+ "gancho": {
+  "veredicto": "GANA",
+  "por_que": "Le gana por poco: la pluma ya barre en el cuadro 0, la píldora NADIE LA ESTÁ MANEJANDO está desde el s 0 y la cabina vacía se marca en 'sola' (~2 s), mientras que en ojos-al-dormir lo raro recién aparece en el s 3. La pregunta (¿quién la mueve?) queda abierta y el público cree que puede contestarla ('el viento', 'se soltó'). El punto débil es el mismo de la ficha: la primera sílaba ('Mientras duermes') no es el gancho, que recién llega en 'gira sola', ~1,5 s después."
+ },
+ "medio": {
+  "veredicto": "GANA",
+  "por_que": "Hay un dato nuevo cada ~3–4 s: 4,2 freno suelto, 10,0 brazo largo, 13,5 detrás de la torre, 16,4 veleta, 19,3 sólo la punta, 23,5 cartel, 26,1 bandera, 27,7 dejaría de girar, 31,7 de costado, 35,2 se dobla o se cae, 38,7 ha pasado. Ojos-al-dormir trae uno cada ~8–10 s. La cadena va con conectores de causa (porque / así / por eso / entonces) y el re-gancho del 60 % (29,0 s, '¿Y si el freno se queda puesto?') tiene contenido, mientras que la ficha usa la fórmula vacía de 'lo bueno viene ahora'. Los tramos más largos sin dato nuevo son 7,1–10,0 s (2,9 s, una pregunta) y 29,0–31,7 s (2,7 s, re-gancho + respiro): ninguno pasa de ~4 s.",
+  "segundos_sin_novedad": []
+ },
+ "final": {
+  "veredicto": "GANA",
+  "por_que": "El remate de 42,6 s ('Con viento, la que debería asustarte es la grúa quieta') da vuelta el gancho y es la frase más fuerte del guion. En 45,8–48,4 s el último cuadro es el cuadro 0, y además el audio empalma ('…frente a una obra' → 'Mientras duermes, la grúa frente a tu ventana…'). La ficha de ojos-al-dormir no tiene ni remate aparte ni loop visible y sólo iguala en el CTA ligado.",
+  "cta_ligado_al_contenido": true
+ },
+ "frases_debiles": [
+  {
+   "segundo": "7,1",
+   "frase": "¿Por qué soltarle el freno a algo tan grande?",
+   "arreglo": "Son 2,9 s sin dato, que repiten 'soltarle el freno' de la frase anterior. Hay que dejarla en un golpe de ~1 s ('¿A propósito?' o '¿Por qué?') y entrar antes al 'Porque el viento…'."
+  },
+  {
+   "segundo": "16,4",
+   "frase": "Como una veleta, cada vez que cambia el viento.",
+   "arreglo": "Sin verbo principal, de oído suena a frase colgada. Hay que darle un verbo que diga la acción ('Y gira como una veleta cada vez que cambia el viento'), y la imagen de la veleta tiene que entrar justo en 'veleta'."
+  },
+  {
+   "segundo": "38,7",
+   "frase": "Y ha pasado: en el Reino Unido investigaron grúas que se cayeron así.",
+   "arreglo": "El verbo que pesa es burocrático ('investigaron') y la prueba se pierde en la mitad de la frase. Hay que dejar en la voz sólo lo que asusta ('Y ha pasado: grúas en el suelo por un freno puesto', siempre que lo respalde la ficha de fuentes) y pasar 'INVESTIGADO EN EL REINO UNIDO' sólo a la pantalla."
+  }
+ ],
+ "pasa": true,
+ "nota_copia_ciega": "La copia ciega no es ciega: trae notas de autor (cambios contra la v1b, fuentes HSE/INSST, 'Criterios que rompo', re-ganchos anotados). Juzgué sólo la voz y lo que se ve, pero conviene revisar copia_ciega.py para que deje fuera esas secciones.",
+ "_registro": {
+  "guardado": "2026-12-02 17:05",
+  "sha256_crudo": "a909df439523758179016f92ebc5a7164a5fe9353c4095779a4496fa834c69fc"
+ }
+}

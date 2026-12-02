@@ -102,7 +102,7 @@ def _tono(direccion, luz=(-0.6, -0.5, 0.62)):
 
 def grua(L, cam3, X0=0.0, Y0=0.0, giro=0.0, H=42.0, pluma=50.0, contra=16.0, carro=10.0, gancho=4.0,
          brillo_freno=0.0, brillo_pluma=0.0, luz_roja=True, t=0.0, alpha=1.0, cam=True, detalle=1.0,
-         anillo_energia=0.0):
+         anillo_energia=0.0, doblez=0.0, rojo=0.0, vibra=0.0, cabina_vacia=0.0):
     """Grúa torre de pluma horizontal (como las de las obras). giro en radianes: 0 = la pluma apunta a la derecha
     (de costado a la cámara), π/2 = se aleja de la cámara. Devuelve puntos útiles en pantalla:
     {'punta', 'cabina', 'anillo', 'contrapeso', 'mastil_pie', 'gancho'}."""
@@ -181,8 +181,9 @@ def grua(L, cam3, X0=0.0, Y0=0.0, giro=0.0, H=42.0, pluma=50.0, contra=16.0, car
         _barra(L, cam3, _v(_v(top, n, lado * cw), (0, 0, 1.2)), cabeza, 0.28, _tono((0, 0, 1)), alpha, cam)
         _barra(L, cam3, _v(_v(_v(top, n, lado * cw), (0, 0, 1.2)), d, 2.2), cabeza, 0.2, _tono((0, 0, 1)), alpha, cam)
     _barra(L, cam3, cabeza, _v(_v(top, d, -contra + 1.5), (0, 0, 1.4)), 0.12, ACERO_S, alpha, cam)
-    _barra(L, cam3, cabeza, _v(_v(top, d, pluma * 0.62), (0, 0, zr - H + 1.6)), 0.12, ACERO_S, alpha, cam)
-    _barra(L, cam3, cabeza, _v(_v(top, d, pluma * 0.30), (0, 0, zr - H + 1.6)), 0.12, ACERO_S, alpha, cam)
+    _cae = lambda u: -doblez * (u / pluma) ** 2 + vibra * (u / pluma) * math.sin(t * 23.0)
+    _barra(L, cam3, cabeza, _v(_v(top, d, pluma * 0.62), (0, 0, zr - H + 1.6 + _cae(pluma * 0.62))), 0.12, ACERO_S, alpha, cam)
+    _barra(L, cam3, cabeza, _v(_v(top, d, pluma * 0.30), (0, 0, zr - H + 1.6 + _cae(pluma * 0.30))), 0.12, ACERO_S, alpha, cam)
     # ---- pluma: celosía triangular (2 cordones abajo, 1 arriba)
     hp, wp = 1.7, 0.85
     col_c = _tono(d)
@@ -190,19 +191,26 @@ def grua(L, cam3, X0=0.0, Y0=0.0, giro=0.0, H=42.0, pluma=50.0, contra=16.0, car
     b0 = _v(top, (0, 0, zr - H))
     cordones = [(-wp, 0), (wp, 0), (0, hp)]
     tramos = max(4, int(pluma / (2.5 if detalle > 0.5 else 5)))
+    def cae(u):                       # la pluma se dobla hacia abajo (doblez = metros que baja la punta) y vibra
+        k = u / pluma
+        return -doblez * k * k + vibra * k * math.sin(t * 23.0)
+
+    col_c = K.mezcla(col_c, ROJO, rojo * 0.85)
+    col_d = K.mezcla(col_d, ROJO, rojo * 0.7)
     for k in range(tramos):
         u0, u1 = pluma * k / tramos, pluma * (k + 1) / tramos
-        P = [[_v(_v(_v(b0, d, u), n, a), (0, 0, z)) for a, z in cordones] for u in (u0, u1)]
+        P = [[_v(_v(_v(b0, d, u), n, a), (0, 0, z + cae(u))) for a, z in cordones] for u in (u0, u1)]
         # diagonales en las 3 caras
         for i, j in ((0, 2), (1, 2), (0, 1)):
             _barra(L, cam3, P[0][i], P[1][j], 0.08, col_d, alpha, cam)
             _barra(L, cam3, P[0][i], P[0][j], 0.08, col_d, alpha * 0.8, cam)
     for a, z in cordones:
         p0 = _v(_v(b0, n, a), (0, 0, z))
-        _barra(L, cam3, p0, _v(p0, d, pluma), 0.22, col_c, alpha, cam)
+        pts = [cam3.pr(*_v(_v(p0, d, u), (0, 0, cae(u)))) for u in np.linspace(0, pluma, 9)]
+        K.linea(L, pts, col_c, _ancho(cam3, p0, 0.22), alpha=alpha, cam=cam, puntas=False)
         if brillo_pluma > 0:
-            _barra_e(L, cam3, p0, _v(p0, d, pluma), 0.22, brillo_pluma * alpha, cam)
-    punta = cam3.pr(*_v(b0, d, pluma))
+            K.linea(L, pts, capa="energia", ancho=_ancho(cam3, p0, 0.22), alpha=brillo_pluma * alpha, cam=cam, puntas=False)
+    punta = cam3.pr(*_v(_v(b0, d, pluma), (0, 0, cae(pluma))))
     # ---- cabina (al lado de la torre, bajo la pluma)
     cab0 = _v(_v(_v(top, n, cw + 0.2), d, 0.4), (0, 0, -0.6))
     cab = []
@@ -215,9 +223,11 @@ def grua(L, cam3, X0=0.0, Y0=0.0, giro=0.0, H=42.0, pluma=50.0, contra=16.0, car
     vid = [cam3.pr(*_v(_v(cab0, d, 2.4), (0, 0, z))) for z in (0.9, 2.2)] + \
           [cam3.pr(*_v(_v(_v(cab0, d, 2.4), n, 1.8), (0, 0, z))) for z in (2.2, 0.9)]
     K.poligono(L, vid, (40, 56, 72), alpha=alpha, cam=cam)
+    if cabina_vacia > 0:                              # vidrio iluminado por dentro: se ve que no hay nadie
+        K.poligono(L, vid, (150, 170, 186), alpha=0.55 * cabina_vacia * alpha, cam=cam)
     pcab = cam3.pr(*_v(cab0, (0, 0, 1.2)))
     # ---- carro + gancho (subido: posición fuera de servicio)
-    pc = _v(b0, d, carro)
+    pc = _v(_v(b0, d, carro), (0, 0, cae(carro)))
     pc_s = cam3.pr(*pc)
     car = [cam3.pr(*_v(_v(pc, d, a), n, b)) for a, b in ((-0.8, -0.9), (0.8, -0.9), (0.8, 0.9), (-0.8, 0.9))]
     K.poligono(L, car, (90, 96, 108), alpha=alpha, cam=cam)
@@ -243,7 +253,7 @@ def grua(L, cam3, X0=0.0, Y0=0.0, giro=0.0, H=42.0, pluma=50.0, contra=16.0, car
         K.circulo(L, pf[0], pf[1], max(6, cam3.escala(*top) * 0.6), capa="energia", alpha=brillo_freno * alpha, cam=cam)
     return {"punta": punta, "cabina": pcab, "anillo": cam3.pr(*_v(top, (0, 0, 0.4))), "contrapeso": pcp,
             "mastil_pie": cam3.pr(*pie), "gancho": pg_s, "cabeza": cam3.pr(*cabeza), "carro": pc_s,
-            "mitad_pluma": cam3.pr(*_v(b0, d, pluma * 0.55))}
+            "mitad_pluma": cam3.pr(*_v(_v(b0, d, pluma * 0.55), (0, 0, cae(pluma * 0.55)))), "vidrio": vid}
 
 
 # ================================================================================================== viento
@@ -334,3 +344,236 @@ def check(L, cx, cy, tam, p, alpha=1.0):
             tot.append(b)
             acc += l_
         K.linea(L, tot, col, w, alpha=alpha, cam=False)
+
+
+# ================================================================================================== primer plano
+MADERA = [(0.0, (46, 32, 24)), (0.4, (82, 58, 40)), (0.7, (66, 46, 32)), (1.0, (38, 26, 20))]
+SABANA = [(0.0, (120, 124, 136)), (0.5, (168, 172, 182)), (1.0, (112, 116, 128))]
+
+
+def ventana(L, x0=40, y0=330, x1=1040, y1=1560, alpha=1.0, medio=None):
+    """Marco de ventana oscuro en primer plano (sin cámara), con travesaño y cortina a la izquierda. Se dibuja
+    ENCIMA del exterior: el marco tapa los bordes."""
+    m = 46
+    oscuro = (14, 15, 20)
+    for caja in ((0, 0, K.ANCHO, y0), (0, y1, K.ANCHO, K.ALTO), (0, 0, x0, K.ALTO), (x1, 0, K.ANCHO, K.ALTO)):
+        a, b, c, d = caja
+        K.poligono(L, [(a, b), (c, b), (c, d), (a, d)], (10, 11, 15), alpha=alpha, cam=False)
+    for (a, b, c, d) in ((x0, y0, x1, y0 + m), (x0, y1 - m, x1, y1), (x0, y0, x0 + m, y1), (x1 - m, y0, x1, y1),
+                         ((medio or (x0 + x1) / 2) - m / 2, y0, (medio or (x0 + x1) / 2) + m / 2, y1)):
+        K.relleno_gradiente(L, [(a, b), (c, b), (c, d), (a, d)], MADERA, (a, b), (c, b), alpha=alpha, cam=False)
+    K.linea(L, [(x0 + m, y0 + m), (x1 - m, y0 + m)], (120, 96, 70), 2, alpha=0.5 * alpha, cam=False)
+    # cortina (pliegues) a la izquierda
+    for i in range(5):
+        xa = x0 - 30 + i * 34
+        K.relleno_gradiente(L, [(xa, y0 - 20), (xa + 40, y0 - 20), (xa + 30, y1 + 30), (xa - 10, y1 + 30)],
+                            [(0, (30, 34, 52)), (0.5, (52, 58, 84)), (1, (26, 30, 46))], (xa, 0), (xa + 40, 0),
+                            alpha=alpha, cam=False)
+
+
+def almohada(L, cx=540, cy=1760, w=860, h=300, alpha=1.0, respira=0.0):
+    """Almohada y borde de la cama abajo, en primer plano (sin cámara): 'mientras duermes'. Rectángulo inflado
+    (bordes que se abomban), degradado de arriba abajo, pliegue y sombra."""
+    K.relleno_gradiente(L, [(0, cy - 20), (K.ANCHO, cy - 20), (K.ANCHO, K.ALTO), (0, K.ALTO)],
+                        [(0, (44, 50, 72)), (0.4, (34, 38, 56)), (1, (20, 22, 34))], (0, cy - 20), (0, K.ALTO),
+                        alpha=alpha, cam=False)
+    pts = []
+    n = 18
+    x0, x1, y0, y1 = cx - w / 2, cx + w / 2, cy - h / 2 + respira, cy + h / 2
+    for i in range(n + 1):                      # borde de arriba abombado
+        u = i / n
+        pts.append((x0 + (x1 - x0) * u, y0 - 26 * math.sin(math.pi * u)))
+    for i in range(n + 1):                      # lado derecho
+        u = i / n
+        pts.append((x1 + 20 * math.sin(math.pi * u), y0 + (y1 - y0) * u))
+    for i in range(n + 1):
+        u = i / n
+        pts.append((x1 - (x1 - x0) * u, y1 + 14 * math.sin(math.pi * u)))
+    for i in range(n + 1):
+        u = i / n
+        pts.append((x0 - 20 * math.sin(math.pi * u), y1 - (y1 - y0) * u))
+    K.sombra_contacto(L, cx, y1 + 10, w * 0.55, 40, 0.6 * alpha, cam=False)
+    K.relleno_gradiente(L, pts, [(0, (214, 216, 224)), (0.35, (186, 190, 202)), (1, (104, 108, 124))],
+                        (cx, y0 - 26), (cx, y1 + 14), alpha=alpha, cam=False)
+    K.linea(L, pts[:n + 1], (236, 238, 244), 3, alpha=0.6 * alpha, cam=False)
+    K.linea(L, [(cx - w * 0.3, y0 + h * 0.35), (cx - w * 0.05, y0 + h * 0.45), (cx + w * 0.2, y0 + h * 0.38)],
+            (120, 124, 140), 4, alpha=0.7 * alpha, cam=False)
+
+
+# ================================================================================================== vista desde arriba
+def grua_planta(L, cx, cy, esc, giro, alpha=1.0, pluma=50.0, contra=16.0, rojo=0.0, cam=True, brillo_pluma=0.0,
+                ancho=2.6):
+    """La grúa vista desde arriba (planta): torre cuadrada al centro, pluma larga (giro en rad, 0 = a la derecha),
+    contrapluma corta con el contrapeso. esc = px por metro; ancho = ancho de la pluma en m (exagerado para el
+    celular). La pluma es una banda de acero con celosía, sombra y brillo."""
+    c, s = math.cos(giro), math.sin(giro)
+
+    def P(u, v):
+        return (cx + (u * c - v * s) * esc, cy + (u * s + v * c) * esc)
+    w = ancho / 2
+    sx, sy = 10, 16                                   # sombra proyectada sobre el suelo (luz arriba a la izquierda)
+    banda = [P(0, -w), P(pluma, -w * 0.55), P(pluma, w * 0.55), P(0, w)]
+    contra_b = [P(0, -w), P(-contra, -w), P(-contra, w), P(0, w)]
+    for pol in (banda, contra_b):
+        K.poligono(L, [(x + sx, y + sy) for x, y in pol], (0, 0, 0), alpha=0.35 * alpha, cam=cam)
+    col = K.mezcla(ACERO_C, ROJO, rojo * 0.85)
+    stops = [(0, K.mezcla(col, (40, 44, 54), 0.55)), (0.35, col), (0.6, K.mezcla(col, (255, 255, 255), 0.2)),
+             (1, K.mezcla(col, (40, 44, 54), 0.6))]
+    for pol in (banda, contra_b):
+        K.relleno_gradiente(L, pol, stops, P(0, -w), P(0, w), alpha=alpha, cam=cam)
+    # celosía (diagonales oscuras) encima
+    osc = K.mezcla(col, (30, 32, 40), 0.65)
+    paso = 2.5
+    for k in range(int(pluma / paso)):
+        u0, u1 = k * paso, (k + 1) * paso
+        a0, a1 = w * (1 - 0.45 * u0 / pluma), w * (1 - 0.45 * u1 / pluma)
+        K.linea(L, [P(u0, -a0 * 0.8), P(u1, a1 * 0.8)], osc, max(2, esc * 0.14), alpha=alpha, cam=cam)
+    for k in range(int(contra / paso)):
+        u0 = -k * paso
+        K.linea(L, [P(u0, -w * 0.8), P(u0 - paso, w * 0.8)], osc, max(2, esc * 0.14), alpha=alpha, cam=cam)
+    for v in (-1, 1):
+        K.linea(L, [P(0, v * w), P(pluma, v * w * 0.55)], K.mezcla(col, (20, 22, 30), 0.5), max(2, esc * 0.12),
+                alpha=alpha, cam=cam)
+    caja = [P(-contra + 0.2, -w * 1.2), P(-contra + 4.2, -w * 1.2), P(-contra + 4.2, w * 1.2), P(-contra + 0.2, w * 1.2)]
+    K.poligono(L, [(x + sx, y + sy) for x, y in caja], (0, 0, 0), alpha=0.4 * alpha, cam=cam)
+    K.relleno_gradiente(L, caja, CONCRETO, caja[0], caja[2], alpha=alpha, cam=cam)
+    K.linea(L, caja + [caja[0]], (60, 62, 70), max(2, esc * 0.1), alpha=alpha, cam=cam)
+    K.circulo(L, cx, cy, 2.2 * esc, (50, 54, 64), alpha=alpha, cam=cam)
+    K.linea(L, K.elipse_pts(cx, cy, 2.2 * esc, 2.2 * esc, n=28), (170, 176, 188), max(2, esc * 0.16), alpha=alpha, cam=cam)
+    K.circulo(L, cx, cy, 0.7 * esc, (200, 204, 212), alpha=alpha, cam=cam)
+    pp = P(pluma, 0)
+    K.circulo(L, pp[0], pp[1], max(4, esc * 0.4), (255, 70, 60), alpha=alpha, cam=cam)
+    if brillo_pluma > 0:
+        K.linea(L, banda + [banda[0]], capa="energia", ancho=max(3, esc * 0.18), alpha=brillo_pluma * alpha, cam=cam)
+    return {"punta": pp, "contrapeso": P(-contra + 2.2, 0), "centro": (cx, cy), "lado": P(pluma * 0.5, w),
+            "banda": banda}
+
+
+# ================================================================================================== utilidades de escena
+class CamInclinada:
+    """Envuelve una Cam3D e inclina el mundo alrededor del pie de la grúa (ang en rad, + = cae hacia +X):
+    'caer la grúa entera' sin reescribir la grúa."""
+
+    def __init__(self, cam3, pivote=(0.0, 0.0, 0.0), ang=0.0, eje="y"):
+        self.c, self.p, self.a, self.eje = cam3, pivote, ang, eje
+        self.F, self.cx, self.cy = cam3.F, cam3.cx, cam3.cy
+
+    def _rot(self, X, Y, Z):
+        px, py, pz = self.p
+        x, z = X - px, Z - pz
+        ca, sa = math.cos(self.a), math.sin(self.a)
+        return (px + x * ca + z * sa, Y, pz - x * sa + z * ca)
+
+    def pr(self, X, Y, Z):
+        return self.c.pr(*self._rot(X, Y, Z))
+
+    def escala(self, X, Y, Z):
+        return self.c.escala(*self._rot(X, Y, Z))
+
+    def horizonte(self):
+        return self.c.horizonte()
+
+
+def candado(L, cx, cy, tam, abierto, alpha=1.0, rojo=0.0, cam=False):
+    """Candado (el freno de giro): cuerpo oro con brillo, arco que sube y gira al abrirse (abierto∈[0,1]).
+    rojo>0 lo tiñe de peligro (freno puesto)."""
+    if alpha <= 0.003:
+        return
+    a = K.ease_estado(K.clamp(abierto))
+    w, h = tam, tam * 0.78
+    # arco
+    sube = tam * 0.28 * a
+    gira = a * 0.0
+    arco = K.elipse_pts(cx, cy - h * 0.5 - sube, w * 0.32, w * 0.42, 180, 360, n=24)
+    base_d = (cx + w * 0.32, cy - h * 0.5 - sube)
+    arco = arco + [(base_d[0], base_d[1] + tam * 0.18 * (1 - a))]
+    col_arco = K.mezcla((196, 200, 210), ROJO, rojo)
+    K.linea(L, [(cx - w * 0.32, cy - h * 0.45)] + arco, (20, 22, 30), tam * 0.16, alpha=alpha, cam=cam)
+    K.linea(L, [(cx - w * 0.32, cy - h * 0.45)] + arco, col_arco, tam * 0.1, alpha=alpha, cam=cam)
+    cuerpo = [(cx - w / 2, cy - h / 2), (cx + w / 2, cy - h / 2), (cx + w / 2, cy + h / 2), (cx - w / 2, cy + h / 2)]
+    if rojo > 0.5:
+        K.relleno_gradiente(L, cuerpo, [(0, (120, 30, 34)), (0.4, (229, 72, 77)), (1, (110, 26, 30))],
+                            cuerpo[0], cuerpo[1], alpha=alpha, cam=cam)
+    else:
+        K.poligono(L, cuerpo, capa="energia", alpha=alpha, cam=cam)
+    K.circulo(L, cx, cy - h * 0.05, tam * 0.09, (30, 24, 16), alpha=alpha, cam=cam)
+    K.poligono(L, [(cx - tam * 0.035, cy), (cx + tam * 0.035, cy), (cx + tam * 0.05, cy + h * 0.25),
+                   (cx - tam * 0.05, cy + h * 0.25)], (30, 24, 16), alpha=alpha, cam=cam)
+
+
+def barra_fuerza(L, x, y, alto, valor, t_txt="FUERZA DEL VIENTO", alpha=1.0, rojo=None):
+    """Barra vertical HUD (sin cámara) que se llena hasta 'valor'∈[0,1]; roja si valor > 0.75 o rojo=True."""
+    if alpha <= 0.003:
+        return
+    ancho = 70
+    K.poligono(L, [(x, y - alto), (x + ancho, y - alto), (x + ancho, y), (x, y)], (16, 18, 24), alpha=0.85 * alpha, cam=False)
+    K.linea(L, [(x, y - alto), (x + ancho, y - alto), (x + ancho, y), (x, y), (x, y - alto)], (150, 156, 168), 3,
+            alpha=alpha, cam=False)
+    v = K.clamp(valor)
+    es_rojo = (v > 0.75) if rojo is None else rojo
+    lleno = [(x + 8, y - 8 - (alto - 16) * v), (x + ancho - 8, y - 8 - (alto - 16) * v), (x + ancho - 8, y - 8), (x + 8, y - 8)]
+    if es_rojo:
+        K.poligono(L, lleno, ROJO, alpha=alpha, cam=False)
+    else:
+        K.poligono(L, lleno, capa="energia", alpha=alpha, cam=False)
+    for i, ln in enumerate(t_txt.split()):
+        K.texto(L, x + ancho / 2, y + 56 + i * 50, ln, 44, TINTA, "black", anchor="ms", alpha=alpha, trazo=6)
+
+
+def cartel_en(L, cam3, p0, p1, alto, alpha=1.0, texto_="ARRIENDO", cam=True):
+    """Cartel (lona) colgado entre dos puntos 3D, que baja 'alto' metros: más superficie al viento."""
+    if alpha <= 0.003:
+        return
+    a, b = cam3.pr(*p0), cam3.pr(*p1)
+    c_, d_ = cam3.pr(p1[0], p1[1], p1[2] - alto), cam3.pr(p0[0], p0[1], p0[2] - alto)
+    K.relleno_gradiente(L, [a, b, c_, d_], [(0, (40, 70, 140)), (1, (24, 44, 96))], a, d_, alpha=alpha, cam=cam)
+    K.linea(L, [a, b, c_, d_, a], (200, 210, 230), 2, alpha=alpha, cam=cam)
+    cx, cy = (a[0] + c_[0]) / 2, (a[1] + c_[1]) / 2
+    tam = max(14, abs(c_[1] - a[1]) * 0.35)
+    K.texto(L, cx, cy + tam * 0.35, texto_, tam, (236, 240, 248), "black", anchor="ms", alpha=alpha, cam=cam)
+
+
+def bandera(L, x, y, tam, t, alpha=1.0, cam=True):
+    """Bandera que flamea (asta + paño ondulado) en (x, y) de pantalla = punta del asta abajo."""
+    if alpha <= 0.003:
+        return
+    K.linea(L, [(x, y), (x, y - tam * 1.4)], (190, 196, 206), max(2, tam * 0.05), alpha=alpha, cam=cam)
+    pts_a, pts_b = [], []
+    for i in range(9):
+        u = i / 8
+        ola = math.sin(u * 5 - t * 9) * tam * 0.08 * u
+        pts_a.append((x + u * tam, y - tam * 1.4 + ola))
+        pts_b.append((x + u * tam, y - tam * 0.85 + ola))
+    K.poligono(L, pts_a + pts_b[::-1], (229, 72, 77), alpha=alpha, cam=cam)
+
+
+def ficha_incidente(L, x, y, w, h, t, t0, titulo, sello="FRENO SIN SOLTAR", icono="pluma", alpha=1.0):
+    """Ficha HUD de un incidente (sin cámara): entra desde abajo, ícono de grúa (pluma doblada o grúa caída) y
+    sello rojo que golpea 0,35 s después."""
+    if t < t0 or alpha <= 0.003:
+        return
+    p = K.ease_entrada(K.tramo(t, t0, 0.35))
+    yy = y + (1 - p) * 120
+    a = alpha * min(1, p * 1.6)
+    caja = [(x, yy), (x + w, yy), (x + w, yy + h), (x, yy + h)]
+    K.poligono(L, caja, (22, 24, 32), alpha=0.92 * a, cam=False)
+    K.linea(L, caja + [caja[0]], ORO, 3, alpha=a, cam=False)
+    K.texto(L, x + 26, yy + 64, titulo, 40, TINTA, "black", alpha=a, trazo=4)
+    # ícono: torre + pluma (doblada o caída)
+    bx, by = x + w * 0.5, yy + h - 40
+    col = (200, 204, 214)
+    if icono == "pluma":
+        K.linea(L, [(bx - 60, by), (bx - 60, by - 170)], col, 8, alpha=a, cam=False)
+        K.linea(L, [(bx - 120, by - 170), (bx - 60, by - 170), (bx + 20, by - 150), (bx + 70, by - 90)], col, 7, alpha=a,
+                cam=False)
+    else:
+        K.linea(L, [(bx - 120, by), (bx + 60, by - 40)], col, 8, alpha=a, cam=False)
+        K.linea(L, [(bx + 10, by - 70), (bx + 120, by - 20)], col, 7, alpha=a, cam=False)
+    if t >= t0 + 0.35:
+        k = K.ease_aterriza(K.tramo(t, t0 + 0.35, 0.25))
+        sx, sy = x + w * 0.5, yy + h * 0.62
+        sz = 38 * (1.6 - 0.6 * k)
+        ancho_s = K.medir(sello, sz) + 30
+        K.poligono(L, [(sx - ancho_s / 2, sy - sz * 0.9), (sx + ancho_s / 2, sy - sz * 0.9), (sx + ancho_s / 2, sy + sz * 0.45),
+                       (sx - ancho_s / 2, sy + sz * 0.45)], (229, 72, 77), alpha=a * 0.9 * min(1, k * 2), cam=False)
+        K.texto(L, sx, sy + sz * 0.2, sello, sz, (255, 255, 255), "black", anchor="ms", alpha=a * min(1, k * 2), cam=False)
