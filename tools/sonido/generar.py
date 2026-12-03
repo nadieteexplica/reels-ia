@@ -615,6 +615,28 @@ def estatica_tv(rng):
     return st
 
 
+
+@sonido("viento-noche", "ambience", ["viento", "noche", "rafaga", "afuera", "cama de fondo", "grua"],
+        "viento de noche (8 s, loop): ruido rosa con banda que sube y baja en ráfagas lentas", 1102)
+def viento_noche(rng):
+    d = 8.0
+    t = tiempo(d)
+    n = len(t)
+    lr = []
+    for k in range(2):
+        x = ruido_rosa(n, rng)
+        # ráfagas: la banda sube y baja lento (barrido de 250→900→350 Hz) y el volumen respira
+        frecs = 380 + 260 * np.sin(2 * np.pi * t / d * 2 + k * 0.7) + 120 * np.sin(2 * np.pi * t / d * 5 + 1.3)
+        y = barrido(x, frecs, "bp", q=0.9)
+        y = filtro(y, "lp", 2200)
+        amp = 0.65 + 0.35 * np.sin(2 * np.pi * t / d * 3 + k) ** 2
+        lr.append(y * amp)
+    st = np.stack(lr, axis=1)
+    f = int(0.4 * SR)                     # bordes suaves para que el loop no haga clic
+    st[:f] *= np.linspace(0, 1, f)[:, None]
+    st[-f:] *= np.linspace(1, 0, f)[:, None]
+    return st
+
 # ------------------------------------------------------------------ normalización y salida
 
 

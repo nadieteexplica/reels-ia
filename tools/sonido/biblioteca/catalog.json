@@ -708,6 +708,27 @@
       "fuente": "sintetizado por tools/sonido/generar.py",
       "licencia": "CC0 1.0 — propio",
       "usado_en": []
+    },
+    {
+      "id": "viento-noche",
+      "archivo": "viento-noche.wav",
+      "categoria": "ambience",
+      "tags": [
+        "viento",
+        "noche",
+        "rafaga",
+        "afuera",
+        "cama de fondo",
+        "grua"
+      ],
+      "descripcion": "viento de noche (8 s, loop): ruido rosa con banda que sube y baja en ráfagas lentas",
+      "canales": 2,
+      "duracion_s": 8.0,
+      "peak_dbfs": -6.78,
+      "loudness_lufs": -20.0,
+      "fuente": "sintetizado por tools/sonido/generar.py",
+      "licencia": "CC0 1.0 — propio",
+      "usado_en": []
     }
   ]
 }

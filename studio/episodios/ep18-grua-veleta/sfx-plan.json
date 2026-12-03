@@ -1,0 +1,356 @@
+{
+ "_nota": "Ep. 18: voz + efectos + viento de noche de fondo, sin música (como el beat v5). Golpes héroe en los huecos de la voz.",
+ "voz": "studio/episodios/ep18-grua-veleta/voz.wav",
+ "musica": null,
+ "catalogo": "tools/sonido/biblioteca/catalog.json",
+ "salida": "studio/episodios/ep18-grua-veleta/mezcla.wav",
+ "words": "studio/episodios/ep18-grua-veleta/words.json",
+ "duracion_s": 45.3,
+ "ducking": true,
+ "eventos": [
+  {
+   "en_s": 0.0,
+   "sfx": "viento-noche",
+   "gain_db": -9,
+   "cue": "viento de noche de fondo (cama)",
+   "opcional": true
+  },
+  {
+   "en_s": 7.6,
+   "sfx": "viento-noche",
+   "gain_db": -9,
+   "cue": "viento de noche de fondo (cama)",
+   "opcional": true
+  },
+  {
+   "en_s": 15.2,
+   "sfx": "viento-noche",
+   "gain_db": -9,
+   "cue": "viento de noche de fondo (cama)",
+   "opcional": true
+  },
+  {
+   "en_s": 22.8,
+   "sfx": "viento-noche",
+   "gain_db": -9,
+   "cue": "viento de noche de fondo (cama)",
+   "opcional": true
+  },
+  {
+   "en_s": 30.4,
+   "sfx": "viento-noche",
+   "gain_db": -9,
+   "cue": "viento de noche de fondo (cama)",
+   "opcional": true
+  },
+  {
+   "en_s": 38.0,
+   "sfx": "viento-noche",
+   "gain_db": -9,
+   "cue": "viento de noche de fondo (cama)",
+   "opcional": true
+  },
+  {
+   "en_s": 0.0,
+   "sfx": "whoosh-suave",
+   "gain_db": -6,
+   "cue": "cuadro 0: la pluma barre la ventana",
+   "opcional": true
+  },
+  {
+   "en_s": 3.26,
+   "sfx": "click-ui",
+   "gain_db": -3,
+   "cue": "'sola': se ilumina la cabina vacía",
+   "opcional": true
+  },
+  {
+   "en_s": 4.02,
+   "sfx": "click-mecanico",
+   "gain_db": -3,
+   "cue": "'Nadie': la pluma frena y vuelve",
+   "opcional": true
+  },
+  {
+   "en_s": 5.24,
+   "sfx": "whoosh-suave",
+   "gain_db": -5,
+   "cue": "corte a la corona",
+   "opcional": true
+  },
+  {
+   "en_s": 5.65,
+   "sfx": "pop-agudo",
+   "gain_db": -4,
+   "cue": "'rota': aparece ¿ROTA?",
+   "opcional": true
+  },
+  {
+   "en_s": 6.51,
+   "sfx": "click-ui",
+   "gain_db": -3,
+   "cue": "'soltaron': ✗ sobre ¿ROTA?",
+   "opcional": true
+  },
+  {
+   "en_s": 7.1,
+   "sfx": "click-mecanico",
+   "gain_db": 3,
+   "cue": "'freno': el candado del freno se abre (apoyo: lo carga la imagen)",
+   "opcional": true
+  },
+  {
+   "en_s": 7.55,
+   "sfx": "ding",
+   "gain_db": -4,
+   "cue": "'propósito': ✓ A PROPÓSITO",
+   "opcional": true
+  },
+  {
+   "en_s": 8.42,
+   "sfx": "swoosh-sube",
+   "gain_db": -4,
+   "cue": "'¿Por qué?': flecha de giro",
+   "opcional": true
+  },
+  {
+   "en_s": 9.15,
+   "sfx": "whoosh-suave",
+   "gain_db": -5,
+   "cue": "corte: la grúa desde abajo",
+   "opcional": true
+  },
+  {
+   "en_s": 10.76,
+   "sfx": "whoosh-rapido",
+   "gain_db": -3,
+   "cue": "'largo': flechas grandes empujan la pluma",
+   "opcional": true
+  },
+  {
+   "en_s": 11.4,
+   "sfx": "pop-agudo",
+   "gain_db": -6,
+   "cue": "'corto': flechas chicas en la contrapluma",
+   "opcional": true
+  },
+  {
+   "en_s": 12.1,
+   "sfx": "whoosh-suave",
+   "gain_db": -5,
+   "cue": "corte: vista desde arriba",
+   "opcional": true
+  },
+  {
+   "en_s": 12.38,
+   "sfx": "whoosh-suave",
+   "gain_db": -3,
+   "cue": "'lleva': la pluma gira con el viento",
+   "opcional": true
+  },
+  {
+   "en_s": 13.34,
+   "sfx": "thud-suave",
+   "gain_db": -2,
+   "cue": "'detrás': la pluma queda detrás de la torre",
+   "opcional": true
+  },
+  {
+   "en_s": 15.41,
+   "sfx": "reveal-brillo",
+   "gain_db": -3,
+   "cue": "'veleta': entra la veleta",
+   "opcional": true
+  },
+  {
+   "en_s": 16.77,
+   "sfx": "swoosh-sube",
+   "gain_db": -3,
+   "cue": "'cambia': el viento gira y las dos giran",
+   "opcional": true
+  },
+  {
+   "en_s": 19.34,
+   "sfx": "pop",
+   "gain_db": -3,
+   "cue": "'punta': corchete SÓLO VE LA PUNTA",
+   "opcional": true
+  },
+  {
+   "en_s": 20.48,
+   "sfx": "swoosh-baja",
+   "gain_db": -3,
+   "cue": "'menos': la barra de fuerza baja",
+   "opcional": true
+  },
+  {
+   "en_s": 21.18,
+   "sfx": "whoosh-suave",
+   "gain_db": -5,
+   "cue": "corte: la grúa con el cartel",
+   "opcional": true
+  },
+  {
+   "en_s": 22.93,
+   "sfx": "papel",
+   "gain_db": -2,
+   "cue": "'cartel': cae la lona",
+   "opcional": true
+  },
+  {
+   "en_s": 23.28,
+   "sfx": "buzz-error",
+   "gain_db": -4,
+   "cue": "✗ sobre el cartel",
+   "opcional": true
+  },
+  {
+   "en_s": 24.4,
+   "sfx": "whoosh-rapido",
+   "gain_db": -6,
+   "cue": "'bandera': sube la bandera",
+   "opcional": true
+  },
+  {
+   "en_s": 24.76,
+   "sfx": "buzz-error",
+   "gain_db": -4,
+   "cue": "'arriba': ✗ sobre la bandera",
+   "opcional": true
+  },
+  {
+   "en_s": 25.81,
+   "sfx": "thud-metal",
+   "gain_db": 3,
+   "cue": "'dejar': la grúa se traba en seco (TRABADA) (apoyo)",
+   "opcional": true
+  },
+  {
+   "en_s": 26.93,
+   "sfx": "whoosh-suave",
+   "gain_db": -5,
+   "cue": "corte: la corona otra vez",
+   "opcional": true
+  },
+  {
+   "en_s": 27.39,
+   "sfx": "click-mecanico",
+   "gain_db": -1,
+   "cue": "'freno': el candado se cierra",
+   "opcional": true
+  },
+  {
+   "en_s": 28.42,
+   "sfx": "buzz-error",
+   "gain_db": 0,
+   "cue": "hueco tras 'puesto?': el candado se pone rojo, FRENO PUESTO",
+   "opcional": false
+  },
+  {
+   "en_s": 28.79,
+   "sfx": "whoosh-rapido",
+   "gain_db": -4,
+   "cue": "corte: desde arriba, viento de costado",
+   "opcional": true
+  },
+  {
+   "en_s": 29.81,
+   "sfx": "whoosh-rapido",
+   "gain_db": -2,
+   "cue": "'pega': flechas pegan a lo largo del brazo",
+   "opcional": true
+  },
+  {
+   "en_s": 30.15,
+   "sfx": "thud-suave",
+   "gain_db": -2,
+   "cue": "'costado': la pluma se pone roja",
+   "opcional": true
+  },
+  {
+   "en_s": 32.92,
+   "sfx": "riser-1s",
+   "gain_db": -3,
+   "cue": "antes de 'doblar': tensión",
+   "opcional": true,
+   "alinear": "fin"
+  },
+  {
+   "en_s": 32.92,
+   "sfx": "thud-metal",
+   "gain_db": 1,
+   "cue": "hueco tras 'brazo,': la pluma termina de doblarse",
+   "opcional": false
+  },
+  {
+   "en_s": 34.42,
+   "sfx": "impacto-pesado",
+   "gain_db": 2,
+   "cue": "'entera' (hueco): la grúa se inclina, ✗ SE CAE ENTERA",
+   "opcional": false
+  },
+  {
+   "en_s": 34.74,
+   "sfx": "whoosh-suave",
+   "gain_db": -5,
+   "cue": "corte: las fichas",
+   "opcional": true
+  },
+  {
+   "en_s": 35.56,
+   "sfx": "thud-suave",
+   "gain_db": -3,
+   "cue": "sello FRENO SIN SOLTAR 1",
+   "opcional": true
+  },
+  {
+   "en_s": 37.13,
+   "sfx": "thud-suave",
+   "gain_db": -3,
+   "cue": "sello 2",
+   "opcional": true
+  },
+  {
+   "en_s": 38.05,
+   "sfx": "thud-suave",
+   "gain_db": -3,
+   "cue": "sello 3",
+   "opcional": true
+  },
+  {
+   "en_s": 38.76,
+   "sfx": "whoosh-suave",
+   "gain_db": -5,
+   "cue": "corte: dos grúas",
+   "opcional": true
+  },
+  {
+   "en_s": 38.97,
+   "sfx": "ding",
+   "gain_db": -5,
+   "cue": "'viento': ✓ GIRA",
+   "opcional": true
+  },
+  {
+   "en_s": 42.06,
+   "sfx": "buzz-error",
+   "gain_db": 0,
+   "cue": "hueco tras 'quieta.': ✗ QUIETA (remate)",
+   "opcional": false
+  },
+  {
+   "en_s": 42.54,
+   "sfx": "whoosh-suave",
+   "gain_db": -4,
+   "cue": "corte: vuelve la ventana (loop)",
+   "opcional": true
+  },
+  {
+   "en_s": 44.31,
+   "sfx": "pop-agudo",
+   "gain_db": -5,
+   "cue": "'obra': vuelve la píldora del cuadro 0",
+   "opcional": true
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+# Qué dice la voz en cada segundo
+
+-  0 s: Mientras duermes,
+-  1 s: la grúa
+-  2 s: frente a tu ventana gira
+-  3 s: sola.
+-  4 s: Nadie la maneja.
+-  5 s: No está rota:
+-  6 s: le soltaron el
+-  7 s: freno a propósito.
+-  8 s: ¿Por qué?
+-  9 s: Porque el viento empuja
+- 10 s: más el brazo largo
+- 11 s: que el corto.
+- 12 s: Y lo lleva hasta dejarlo
+- 13 s: detrás de la torre.
+- 14 s: Y gira como
+- 15 s: una veleta,
+- 16 s: cada vez que cambia
+- 17 s: el viento. Así
+- 18 s: el viento sólo le
+- 19 s: ve la punta y la empuja
+- 20 s: mucho menos.
+- 21 s: Por eso no le puedes
+- 22 s: colgar cualquier cartel.
+- 23 s: Ni siquiera
+- 24 s: una bandera arriba.
+- 25 s: Podría dejar
+- 26 s: de girar. ¿Y
+- 27 s: si el freno se queda puesto?
+- 28 s: Entonces
+- 29 s: el viento le pega de
+- 30 s: costado a todo el brazo.
+- 31 s: Se le puede
+- 32 s: doblar el brazo,
+- 33 s: o caer la grúa entera.
+- 34 s: Y ha
+- 35 s: pasado: hay
+- 36 s: grúas que se doblaron
+- 37 s: o se cayeron
+- 38 s: así. Con viento,
+- 39 s: la que debería
+- 40 s: asustarte es
+- 41 s: la grúa quieta.
+- 42 s: Mándaselo
+- 43 s: a quien vive frente a
+- 44 s: una obra.

@@ -1,0 +1,38 @@
+{
+ "aprobado": true,
+ "bloqueantes": [],
+ "sugerencias": [
+  {
+   "segundo": "43-45",
+   "sugerencia": "El subtítulo 'MÁNDASELO / A' deja la 'A' sola en la segunda línea y se ve como un error. Mejor partirlo en 'MÁNDASELO' y 'A QUIEN VIVE'. Además, el recuadro 'NADIE LA MANEJA' desaparece en 43-44 y vuelve de golpe en 45. Conviene dejarlo fijo en toda la escena de la ventana (42-45) para que el loop empalme sin que aparezca de repente."
+  },
+  {
+   "segundo": "18-21",
+   "sugerencia": "'SÓLO VE LA PUNTA' marca el extremo del contrapeso, el de arriba, que es el lado del viento, y no la punta del brazo con la luz roja. Además, la barra 'FUERZA DEL VIENTO' no se mueve desde el segundo 14, aunque la voz dice 'mucho menos'. Entre 18-19 y 20-21 la imagen queda casi quieta unos 2 s. Hay que hacer que la barra suba cuando el brazo queda atravesado y baje al alinearse, o que baje justo en 'mucho menos', y que la marca apunte a la cara frontal del brazo. Las rayas verticales del viento parecen lluvia."
+  },
+  {
+   "segundo": "24-26",
+   "sugerencia": "Al alejar la cámara, el cartel 'SE ARRIENDA' queda en unos 5 px y no se lee. 'TRABADA' (26s) flota a la derecha sin decir qué está trabado y queda justo en el borde de la zona de 160 px. Conviene mantener el cartel grande y unir 'TRABADA' con el anillo de giro mediante una línea guía o un candado."
+  },
+  {
+   "segundo": "36-38",
+   "sugerencia": "Las tarjetas 'PLUMA DOBLADA / PLUMA CAÍDA / GRÚA VOLCADA' son pictogramas de líneas genéricos, se tapan un poco entre sí y se mezclan con la grúa del fondo. 'PLUMA CAÍDA' aparece cuando la voz dice 'se doblaron', y 'FRENO SIN SOLTAR' sale tarde en la segunda tarjeta y nunca en la tercera. Hay que usar siluetas de grúa reales, que cada tarjeta entre con su verbo y que no se monten."
+  },
+  {
+   "segundo": "0 y 5",
+   "sugerencia": "El cuadro 0 se entiende (grúa en la ventana de noche y 'NADIE LA MANEJA'), pero en una imagen quieta no se nota el giro y el subtítulo 'MIENTRAS' no aporta nada solo. Sirve agregar una flecha curva de giro sobre la punta de la torre desde el cuadro 0. En el segundo 5, el subtítulo 'NADIE LA MANEJA' repite el recuadro de abajo; hay que dejar uno solo. En 8-9s, la torre pasa por encima del texto 'A PROPÓSITO'."
+  }
+ ],
+ "notas": {
+  "cuadro0": 8,
+  "legibilidad": 8,
+  "sincronia": 8,
+  "una_idea": 8,
+  "subtitulos": 7,
+  "loop": 9
+ },
+ "_registro": {
+  "guardado": "2026-12-03 09:14",
+  "sha256_crudo": "2b50604d4fe2fba21dcdf8b2fd3b8b5ad3cb7cd6276c6e789a40918dc6518c07"
+ }
+}

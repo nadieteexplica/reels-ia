@@ -559,19 +559,24 @@ def ficha_incidente(L, x, y, w, h, t, t0, titulo, sello="FRENO SIN SOLTAR", icon
     K.poligono(L, caja, (22, 24, 32), alpha=0.92 * a, cam=False)
     K.linea(L, caja + [caja[0]], ORO, 3, alpha=a, cam=False)
     K.texto(L, x + 26, yy + 64, titulo, 40, TINTA, "black", alpha=a, trazo=4)
-    # ícono: torre + pluma (doblada o caída)
-    bx, by = x + w * 0.5, yy + h - 40
-    col = (200, 204, 214)
+    # ícono: la misma grúa en silueta gruesa (torre + pluma doblada / caída / volcada)
+    bx, by = x + w * 0.42, yy + h - 78
+    col = (214, 218, 226)
     if icono == "pluma":
-        K.linea(L, [(bx - 60, by), (bx - 60, by - 170)], col, 8, alpha=a, cam=False)
-        K.linea(L, [(bx - 120, by - 170), (bx - 60, by - 170), (bx + 20, by - 150), (bx + 70, by - 90)], col, 7, alpha=a,
-                cam=False)
+        K.linea(L, [(bx - 40, by), (bx - 40, by - 140)], col, 16, alpha=a, cam=False)
+        K.linea(L, [(bx - 120, by - 140), (bx - 40, by - 140), (bx + 60, by - 120), (bx + 120, by - 50)], col, 13,
+                alpha=a, cam=False)
+    elif icono == "caida":
+        K.linea(L, [(bx - 40, by), (bx - 40, by - 140)], col, 16, alpha=a, cam=False)
+        K.linea(L, [(bx - 120, by - 140), (bx - 40, by - 140), (bx - 10, by - 105), (bx + 30, by)], col, 13,
+                alpha=a, cam=False)
     else:
-        K.linea(L, [(bx - 120, by), (bx + 60, by - 40)], col, 8, alpha=a, cam=False)
-        K.linea(L, [(bx + 10, by - 70), (bx + 120, by - 20)], col, 7, alpha=a, cam=False)
+        K.linea(L, [(bx - 140, by), (bx + 60, by - 50)], col, 16, alpha=a, cam=False)
+        K.linea(L, [(bx + 20, by - 80), (bx + 150, by - 20)], col, 13, alpha=a, cam=False)
+    K.linea(L, [(x + 20, by + 8), (x + w - 20, by + 8)], (90, 94, 104), 4, alpha=a, cam=False)
     if t >= t0 + 0.35:
         k = K.ease_aterriza(K.tramo(t, t0 + 0.35, 0.25))
-        sx, sy = x + w * 0.5, yy + h * 0.62
+        sx, sy = x + w * 0.5, yy + h - 34
         sz = 38 * (1.6 - 0.6 * k)
         ancho_s = K.medir(sello, sz) + 30
         K.poligono(L, [(sx - ancho_s / 2, sy - sz * 0.9), (sx + ancho_s / 2, sy - sz * 0.9), (sx + ancho_s / 2, sy + sz * 0.45),

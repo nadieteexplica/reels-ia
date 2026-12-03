@@ -1,0 +1,839 @@
+{
+  "plan": "/Users/tomas/Desktop/Proyecto/reels-ia/studio/episodios/ep18-grua-veleta/sfx-plan.json",
+  "salida": "/Users/tomas/Desktop/Proyecto/reels-ia/studio/episodios/ep18-grua-veleta/mezcla.wav",
+  "ref": null,
+  "words": "/Users/tomas/Desktop/Proyecto/reels-ia/studio/episodios/ep18-grua-veleta/words.json",
+  "duracion_s": 45.3,
+  "loudness_lufs": -14.1,
+  "true_peak_dbtp": -1.5,
+  "musica_bajo_voz_db": null,
+  "umbral_db": 4.0,
+  "ventana_s": 0.3,
+  "eventos": [
+    {
+      "n": 1,
+      "t": 0.0,
+      "sfx": "viento-noche",
+      "palabra": null,
+      "gain_db": -9,
+      "opcional": true,
+      "delta_db": 29.6,
+      "estado": "ok",
+      "avisos": [
+        "a 0.00 s del #7"
+      ],
+      "ventana": [
+        0.0,
+        0.3
+      ],
+      "cue": "viento de noche de fondo (cama)"
+    },
+    {
+      "n": 7,
+      "t": 0.0,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -6,
+      "opcional": true,
+      "delta_db": 29.6,
+      "estado": "ok",
+      "avisos": [
+        "a 0.00 s del #1"
+      ],
+      "ventana": [
+        0.0,
+        0.3
+      ],
+      "cue": "cuadro 0: la pluma barre la ventana"
+    },
+    {
+      "n": 8,
+      "t": 3.26,
+      "sfx": "click-ui",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 0.9,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        3.26,
+        3.56
+      ],
+      "cue": "'sola': se ilumina la cabina vacía"
+    },
+    {
+      "n": 9,
+      "t": 4.02,
+      "sfx": "click-mecanico",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 0.4,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        4.02,
+        4.32
+      ],
+      "cue": "'Nadie': la pluma frena y vuelve"
+    },
+    {
+      "n": 10,
+      "t": 5.24,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 0.3,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        5.24,
+        5.54
+      ],
+      "cue": "corte a la corona"
+    },
+    {
+      "n": 11,
+      "t": 5.65,
+      "sfx": "pop-agudo",
+      "palabra": null,
+      "gain_db": -4,
+      "opcional": true,
+      "delta_db": 2.4,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        5.65,
+        5.95
+      ],
+      "cue": "'rota': aparece ¿ROTA?"
+    },
+    {
+      "n": 12,
+      "t": 6.51,
+      "sfx": "click-ui",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 0.4,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        6.51,
+        6.81
+      ],
+      "cue": "'soltaron': ✗ sobre ¿ROTA?"
+    },
+    {
+      "n": 13,
+      "t": 7.1,
+      "sfx": "click-mecanico",
+      "palabra": null,
+      "gain_db": 3,
+      "opcional": true,
+      "delta_db": 1.2,
+      "estado": "opcional",
+      "avisos": [
+        "tapa 'el'"
+      ],
+      "ventana": [
+        7.1,
+        7.4
+      ],
+      "cue": "'freno': el candado del freno se abre (apoyo: lo carga la imagen)"
+    },
+    {
+      "n": 14,
+      "t": 7.55,
+      "sfx": "ding",
+      "palabra": null,
+      "gain_db": -4,
+      "opcional": true,
+      "delta_db": 3.7,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.05 s del #2",
+        "tapa 'propósito.'"
+      ],
+      "ventana": [
+        7.55,
+        7.85
+      ],
+      "cue": "'propósito': ✓ A PROPÓSITO"
+    },
+    {
+      "n": 2,
+      "t": 7.6,
+      "sfx": "viento-noche",
+      "palabra": null,
+      "gain_db": -9,
+      "opcional": true,
+      "delta_db": 4.0,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.05 s del #14"
+      ],
+      "ventana": [
+        7.6,
+        7.9
+      ],
+      "cue": "viento de noche de fondo (cama)"
+    },
+    {
+      "n": 15,
+      "t": 8.42,
+      "sfx": "swoosh-sube",
+      "palabra": null,
+      "gain_db": -4,
+      "opcional": true,
+      "delta_db": 0.7,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        8.42,
+        8.72
+      ],
+      "cue": "'¿Por qué?': flecha de giro"
+    },
+    {
+      "n": 16,
+      "t": 9.15,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 0.6,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        9.15,
+        9.45
+      ],
+      "cue": "corte: la grúa desde abajo"
+    },
+    {
+      "n": 17,
+      "t": 10.76,
+      "sfx": "whoosh-rapido",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 0.7,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        10.76,
+        11.06
+      ],
+      "cue": "'largo': flechas grandes empujan la pluma"
+    },
+    {
+      "n": 18,
+      "t": 11.4,
+      "sfx": "pop-agudo",
+      "palabra": null,
+      "gain_db": -6,
+      "opcional": true,
+      "delta_db": 1.4,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        11.4,
+        11.7
+      ],
+      "cue": "'corto': flechas chicas en la contrapluma"
+    },
+    {
+      "n": 19,
+      "t": 12.1,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 0.3,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        12.1,
+        12.4
+      ],
+      "cue": "corte: vista desde arriba"
+    },
+    {
+      "n": 20,
+      "t": 12.38,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 1.1,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        12.38,
+        12.68
+      ],
+      "cue": "'lleva': la pluma gira con el viento"
+    },
+    {
+      "n": 21,
+      "t": 13.34,
+      "sfx": "thud-suave",
+      "palabra": null,
+      "gain_db": -2,
+      "opcional": true,
+      "delta_db": 3.3,
+      "estado": "opcional",
+      "avisos": [
+        "tapa 'detrás'"
+      ],
+      "ventana": [
+        13.34,
+        13.64
+      ],
+      "cue": "'detrás': la pluma queda detrás de la torre"
+    },
+    {
+      "n": 3,
+      "t": 15.2,
+      "sfx": "viento-noche",
+      "palabra": null,
+      "gain_db": -9,
+      "opcional": true,
+      "delta_db": 0.3,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.21 s del #22"
+      ],
+      "ventana": [
+        15.2,
+        15.5
+      ],
+      "cue": "viento de noche de fondo (cama)"
+    },
+    {
+      "n": 22,
+      "t": 15.41,
+      "sfx": "reveal-brillo",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 1.0,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.21 s del #3"
+      ],
+      "ventana": [
+        15.41,
+        15.71
+      ],
+      "cue": "'veleta': entra la veleta"
+    },
+    {
+      "n": 23,
+      "t": 16.77,
+      "sfx": "swoosh-sube",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 0.2,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        16.77,
+        17.07
+      ],
+      "cue": "'cambia': el viento gira y las dos giran"
+    },
+    {
+      "n": 24,
+      "t": 19.34,
+      "sfx": "pop",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 0.9,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        19.34,
+        19.64
+      ],
+      "cue": "'punta': corchete SÓLO VE LA PUNTA"
+    },
+    {
+      "n": 25,
+      "t": 20.48,
+      "sfx": "swoosh-baja",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 1.2,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        20.48,
+        20.78
+      ],
+      "cue": "'menos': la barra de fuerza baja"
+    },
+    {
+      "n": 26,
+      "t": 21.18,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 0.3,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        21.18,
+        21.48
+      ],
+      "cue": "corte: la grúa con el cartel"
+    },
+    {
+      "n": 4,
+      "t": 22.8,
+      "sfx": "viento-noche",
+      "palabra": null,
+      "gain_db": -9,
+      "opcional": true,
+      "delta_db": 0.2,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.13 s del #27"
+      ],
+      "ventana": [
+        22.8,
+        23.1
+      ],
+      "cue": "viento de noche de fondo (cama)"
+    },
+    {
+      "n": 27,
+      "t": 22.93,
+      "sfx": "papel",
+      "palabra": null,
+      "gain_db": -2,
+      "opcional": true,
+      "delta_db": 2.0,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.13 s del #4"
+      ],
+      "ventana": [
+        22.93,
+        23.23
+      ],
+      "cue": "'cartel': cae la lona"
+    },
+    {
+      "n": 28,
+      "t": 23.28,
+      "sfx": "buzz-error",
+      "palabra": null,
+      "gain_db": -4,
+      "opcional": true,
+      "delta_db": 10.2,
+      "estado": "ok",
+      "avisos": [
+        "tapa 'cartel.'"
+      ],
+      "ventana": [
+        23.28,
+        23.58
+      ],
+      "cue": "✗ sobre el cartel"
+    },
+    {
+      "n": 29,
+      "t": 24.4,
+      "sfx": "whoosh-rapido",
+      "palabra": null,
+      "gain_db": -6,
+      "opcional": true,
+      "delta_db": 0.4,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        24.4,
+        24.7
+      ],
+      "cue": "'bandera': sube la bandera"
+    },
+    {
+      "n": 30,
+      "t": 24.76,
+      "sfx": "buzz-error",
+      "palabra": null,
+      "gain_db": -4,
+      "opcional": true,
+      "delta_db": 1.1,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        24.76,
+        25.06
+      ],
+      "cue": "'arriba': ✗ sobre la bandera"
+    },
+    {
+      "n": 31,
+      "t": 25.81,
+      "sfx": "thud-metal",
+      "palabra": null,
+      "gain_db": 3,
+      "opcional": true,
+      "delta_db": 5.3,
+      "estado": "ok",
+      "avisos": [
+        "tapa 'dejar'"
+      ],
+      "ventana": [
+        25.81,
+        26.11
+      ],
+      "cue": "'dejar': la grúa se traba en seco (TRABADA) (apoyo)"
+    },
+    {
+      "n": 32,
+      "t": 26.93,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 0.5,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        26.93,
+        27.23
+      ],
+      "cue": "corte: la corona otra vez"
+    },
+    {
+      "n": 33,
+      "t": 27.39,
+      "sfx": "click-mecanico",
+      "palabra": null,
+      "gain_db": -1,
+      "opcional": true,
+      "delta_db": 0.8,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        27.39,
+        27.69
+      ],
+      "cue": "'freno': el candado se cierra"
+    },
+    {
+      "n": 34,
+      "t": 28.42,
+      "sfx": "buzz-error",
+      "palabra": null,
+      "gain_db": 0,
+      "opcional": false,
+      "delta_db": 18.2,
+      "estado": "ok",
+      "avisos": [],
+      "ventana": [
+        28.42,
+        28.72
+      ],
+      "cue": "hueco tras 'puesto?': el candado se pone rojo, FRENO PUESTO"
+    },
+    {
+      "n": 35,
+      "t": 28.79,
+      "sfx": "whoosh-rapido",
+      "palabra": null,
+      "gain_db": -4,
+      "opcional": true,
+      "delta_db": 0.6,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        28.79,
+        29.09
+      ],
+      "cue": "corte: desde arriba, viento de costado"
+    },
+    {
+      "n": 36,
+      "t": 29.81,
+      "sfx": "whoosh-rapido",
+      "palabra": null,
+      "gain_db": -2,
+      "opcional": true,
+      "delta_db": 0.8,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        29.81,
+        30.11
+      ],
+      "cue": "'pega': flechas pegan a lo largo del brazo"
+    },
+    {
+      "n": 37,
+      "t": 30.15,
+      "sfx": "thud-suave",
+      "palabra": null,
+      "gain_db": -2,
+      "opcional": true,
+      "delta_db": 3.0,
+      "estado": "opcional",
+      "avisos": [
+        "tapa 'costado'"
+      ],
+      "ventana": [
+        30.15,
+        30.45
+      ],
+      "cue": "'costado': la pluma se pone roja"
+    },
+    {
+      "n": 5,
+      "t": 30.4,
+      "sfx": "viento-noche",
+      "palabra": null,
+      "gain_db": -9,
+      "opcional": true,
+      "delta_db": 0.1,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        30.4,
+        30.7
+      ],
+      "cue": "viento de noche de fondo (cama)"
+    },
+    {
+      "n": 38,
+      "t": 32.92,
+      "sfx": "riser-1s",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 6.0,
+      "estado": "ok",
+      "avisos": [
+        "capa con #39"
+      ],
+      "ventana": [
+        32.62,
+        32.92
+      ],
+      "cue": "antes de 'doblar': tensión"
+    },
+    {
+      "n": 39,
+      "t": 32.92,
+      "sfx": "thud-metal",
+      "palabra": null,
+      "gain_db": 1,
+      "opcional": false,
+      "delta_db": 8.3,
+      "estado": "ok",
+      "avisos": [
+        "capa con #38"
+      ],
+      "ventana": [
+        32.92,
+        33.22
+      ],
+      "cue": "hueco tras 'brazo,': la pluma termina de doblarse"
+    },
+    {
+      "n": 40,
+      "t": 34.42,
+      "sfx": "impacto-pesado",
+      "palabra": null,
+      "gain_db": 2,
+      "opcional": false,
+      "delta_db": 42.8,
+      "estado": "ok",
+      "avisos": [],
+      "ventana": [
+        34.42,
+        34.72
+      ],
+      "cue": "'entera' (hueco): la grúa se inclina, ✗ SE CAE ENTERA"
+    },
+    {
+      "n": 41,
+      "t": 34.74,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 4.2,
+      "estado": "ok",
+      "avisos": [],
+      "ventana": [
+        34.74,
+        35.04
+      ],
+      "cue": "corte: las fichas"
+    },
+    {
+      "n": 42,
+      "t": 35.56,
+      "sfx": "thud-suave",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 32.2,
+      "estado": "ok",
+      "avisos": [],
+      "ventana": [
+        35.56,
+        35.86
+      ],
+      "cue": "sello FRENO SIN SOLTAR 1"
+    },
+    {
+      "n": 43,
+      "t": 37.13,
+      "sfx": "thud-suave",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 2.8,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        37.13,
+        37.43
+      ],
+      "cue": "sello 2"
+    },
+    {
+      "n": 6,
+      "t": 38.0,
+      "sfx": "viento-noche",
+      "palabra": null,
+      "gain_db": -9,
+      "opcional": true,
+      "delta_db": 3.0,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.05 s del #44"
+      ],
+      "ventana": [
+        38.0,
+        38.3
+      ],
+      "cue": "viento de noche de fondo (cama)"
+    },
+    {
+      "n": 44,
+      "t": 38.05,
+      "sfx": "thud-suave",
+      "palabra": null,
+      "gain_db": -3,
+      "opcional": true,
+      "delta_db": 3.7,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.05 s del #6",
+        "tapa 'cayeron'"
+      ],
+      "ventana": [
+        38.05,
+        38.35
+      ],
+      "cue": "sello 3"
+    },
+    {
+      "n": 45,
+      "t": 38.76,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 0.7,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.21 s del #46"
+      ],
+      "ventana": [
+        38.76,
+        39.06
+      ],
+      "cue": "corte: dos grúas"
+    },
+    {
+      "n": 46,
+      "t": 38.97,
+      "sfx": "ding",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 1.5,
+      "estado": "opcional",
+      "avisos": [
+        "a 0.21 s del #45"
+      ],
+      "ventana": [
+        38.97,
+        39.27
+      ],
+      "cue": "'viento': ✓ GIRA"
+    },
+    {
+      "n": 47,
+      "t": 42.06,
+      "sfx": "buzz-error",
+      "palabra": null,
+      "gain_db": 0,
+      "opcional": false,
+      "delta_db": 29.5,
+      "estado": "ok",
+      "avisos": [],
+      "ventana": [
+        42.06,
+        42.36
+      ],
+      "cue": "hueco tras 'quieta.': ✗ QUIETA (remate)"
+    },
+    {
+      "n": 48,
+      "t": 42.54,
+      "sfx": "whoosh-suave",
+      "palabra": null,
+      "gain_db": -4,
+      "opcional": true,
+      "delta_db": 0.3,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        42.54,
+        42.84
+      ],
+      "cue": "corte: vuelve la ventana (loop)"
+    },
+    {
+      "n": 49,
+      "t": 44.31,
+      "sfx": "pop-agudo",
+      "palabra": null,
+      "gain_db": -5,
+      "opcional": true,
+      "delta_db": 0.6,
+      "estado": "opcional",
+      "avisos": [],
+      "ventana": [
+        44.31,
+        44.61
+      ],
+      "cue": "'obra': vuelve la píldora del cuadro 0"
+    }
+  ],
+  "fallas": 0
+}
