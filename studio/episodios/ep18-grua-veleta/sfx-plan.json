@@ -1,6 +1,6 @@
 {
  "_nota": "Ep. 18: voz + efectos + viento de noche de fondo, sin música (como el beat v5). Golpes héroe en los huecos de la voz.",
- "voz": "studio/episodios/ep18-grua-veleta/voz.wav",
+ "voz": "out/voz-libre/ep18-grua-veleta/ep18-grua-veleta.wav",
  "musica": null,
  "catalogo": "tools/sonido/biblioteca/catalog.json",
  "salida": "studio/episodios/ep18-grua-veleta/mezcla.wav",

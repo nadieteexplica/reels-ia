@@ -285,6 +285,12 @@ Extractos completos en la prerelease `caza06-fuentes` → `fuentes_caza06-rascac
 | pendiente (borrador) | Un niño entrena 10 años para el récord de no pestañear | El día del récord estornuda | Pieza y estadio | Enviar |
 | pendiente (borrador) | Un genio le concede a alguien no volver a elegir la fila lenta del súper | Ahora el súper entero tiene una sola fila | Supermercado | Enviar |
 
+### Ronda 14 (2-dic-2026, construcción) — descartados por el revisor ciego
+- Yeso cartón con agua escondida (frena el fuego): "ah, interesante", no se manda.
+- Congelar la tierra para cavar el metro: lejano; misma idea de fondo que la represa Hoover.
+- Ascensores de cable que no pasan de ~500 m: más explicación que sorpresa; el dato del fabricante hay que afinarlo.
+(Los otros 4 que pasaron están en `docs/BANCO.md`; la grúa que gira sola fue el Ep. 18.)
+
 ## 5. Ideas de la comunidad
 | Fecha | @usuario | Pregunta | Red | Puntaje | Estado |
 |---|---|---|---|---|---|
