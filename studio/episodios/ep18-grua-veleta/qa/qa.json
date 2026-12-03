@@ -7,14 +7,14 @@
   "legibilidad": 8,
   "sincronia": 8,
   "una_idea": 8,
-  "subtitulos": 7,
+  "subtitulos": 8,
   "loop": 9
  },
  "motivo_override": null,
  "bloqueantes": [],
- "video": "/private/tmp/claude-501/-Users-tomas-Desktop-Proyecto-reels-ia/5bd96d4a-fc2c-45e7-adcc-b6abca51aae9/scratchpad/borrador5.mp4",
- "fecha": "2026-12-03 09:16",
- "huella_fuentes": "3802da0d209e745dafb14a565ebe0a7066622d700074f8801dfa3018c811b42f",
+ "video": "/private/tmp/claude-501/-Users-tomas-Desktop-Proyecto-reels-ia/5bd96d4a-fc2c-45e7-adcc-b6abca51aae9/scratchpad/borrador6.mp4",
+ "fecha": "2026-12-03 09:26",
+ "huella_fuentes": "e1acfb861e8512ce5fc2ef5f8ba238950373751ddbf8a6c2fa3f62e9096aa4dc",
  "fuentes": [
   "out/voz-libre/ep18-grua-veleta/ep18-grua-veleta.wav",
   "out/voz-libre/ep18-grua-veleta/ep18-grua-veleta.words.json",

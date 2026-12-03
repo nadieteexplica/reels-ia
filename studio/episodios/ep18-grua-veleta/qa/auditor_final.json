@@ -3,24 +3,24 @@
  "bloqueantes": [],
  "sugerencias": [
   {
-   "segundo": "43-45",
-   "sugerencia": "El subtítulo 'MÁNDASELO / A' deja la 'A' sola en la segunda línea y se ve como un error. Mejor partirlo en 'MÁNDASELO' y 'A QUIEN VIVE'. Además, el recuadro 'NADIE LA MANEJA' desaparece en 43-44 y vuelve de golpe en 45. Conviene dejarlo fijo en toda la escena de la ventana (42-45) para que el loop empalme sin que aparezca de repente."
+   "segundo": "4–5",
+   "sugerencia": "La línea de la etiqueta 'CABINA: VACÍA' termina en la luz roja de la punta del brazo, no en la cabina (la caja blanca pegada al mástil). Hay que llevar la línea a la cabina. Además, a los 5 s la flecha de giro se da vuelta (←) cuando de 0 a 4 s apuntaba →. Se ve como un error: mejor mantener el mismo sentido o que el cambio se note como intencional."
   },
   {
-   "segundo": "18-21",
-   "sugerencia": "'SÓLO VE LA PUNTA' marca el extremo del contrapeso, el de arriba, que es el lado del viento, y no la punta del brazo con la luz roja. Además, la barra 'FUERZA DEL VIENTO' no se mueve desde el segundo 14, aunque la voz dice 'mucho menos'. Entre 18-19 y 20-21 la imagen queda casi quieta unos 2 s. Hay que hacer que la barra suba cuando el brazo queda atravesado y baje al alinearse, o que baje justo en 'mucho menos', y que la marca apunte a la cara frontal del brazo. Las rayas verticales del viento parecen lluvia."
+   "segundo": "20–21",
+   "sugerencia": "'SÓLO VE LA PUNTA' marca el extremo del contrapeso (arriba), pero quien escucha 'la punta' piensa en la punta del brazo (la luz roja, abajo). Conviene reescribir la etiqueta o marcar el brazo entero visto de frente. Y en 'MUCHO MENOS' la barra de fuerza no cambia, porque está baja desde los 14 s. Muestra la comparación: un fantasma de la barra alta que baja, o la barra que cae justo en ese momento."
   },
   {
-   "segundo": "24-26",
-   "sugerencia": "Al alejar la cámara, el cartel 'SE ARRIENDA' queda en unos 5 px y no se lee. 'TRABADA' (26s) flota a la derecha sin decir qué está trabado y queda justo en el borde de la zona de 160 px. Conviene mantener el cartel grande y unir 'TRABADA' con el anillo de giro mediante una línea guía o un candado."
+   "segundo": "29–31",
+   "sugerencia": "Entre 29 y 30 s el brazo ya está de costado y las flechas le pegan, pero la barra 'FUERZA DEL VIENTO' sigue baja y recién se llena a los 31 s. Por un momento la imagen contradice lo que se explica. Que la barra suba al mismo tiempo que entran las flechas, cuando la voz dice 'le pega de costado'."
   },
   {
-   "segundo": "36-38",
-   "sugerencia": "Las tarjetas 'PLUMA DOBLADA / PLUMA CAÍDA / GRÚA VOLCADA' son pictogramas de líneas genéricos, se tapan un poco entre sí y se mezclan con la grúa del fondo. 'PLUMA CAÍDA' aparece cuando la voz dice 'se doblaron', y 'FRENO SIN SOLTAR' sale tarde en la segunda tarjeta y nunca en la tercera. Hay que usar siluetas de grúa reales, que cada tarjeta entre con su verbo y que no se monten."
+   "segundo": "43–44",
+   "sugerencia": "En 'MÁNDASELO / A' la 'A' queda sola en la segunda línea; mejor agrupar 'MÁNDASELO' y después 'A QUIEN VIVE FRENTE A'. A los 44 s la pluma, vista de punta, parece un mástil que crece hacia arriba y se sale por el borde superior de la ventana. Cambiaría la fase del giro para que en ese segundo no quede de punta (lo mismo pasa a los 4 s, donde la grúa parece venirse encima)."
   },
   {
-   "segundo": "0 y 5",
-   "sugerencia": "El cuadro 0 se entiende (grúa en la ventana de noche y 'NADIE LA MANEJA'), pero en una imagen quieta no se nota el giro y el subtítulo 'MIENTRAS' no aporta nada solo. Sirve agregar una flecha curva de giro sobre la punta de la torre desde el cuadro 0. En el segundo 5, el subtítulo 'NADIE LA MANEJA' repite el recuadro de abajo; hay que dejar uno solo. En 8-9s, la torre pasa por encima del texto 'A PROPÓSITO'."
+   "segundo": "36–38",
+   "sugerencia": "La tarjeta 'GRÚA VOLCADA' no lleva la etiqueta roja 'FRENO SIN SOLTAR' que sí tienen las otras dos, y así no se entiende si es el mismo caso. Hay que ponérsela o explicar la diferencia. De paso, en 11 s los dos recuadros de 'BRAZO / LARGO' quedan desalineados (escalonados): conviene alinearlos."
   }
  ],
  "notas": {
@@ -28,11 +28,11 @@
   "legibilidad": 8,
   "sincronia": 8,
   "una_idea": 8,
-  "subtitulos": 7,
+  "subtitulos": 8,
   "loop": 9
  },
  "_registro": {
-  "guardado": "2026-12-03 09:14",
-  "sha256_crudo": "2b50604d4fe2fba21dcdf8b2fd3b8b5ad3cb7cd6276c6e789a40918dc6518c07"
+  "guardado": "2026-12-03 09:26",
+  "sha256_crudo": "20f397ff237ff26917be623f8da841ba1f4f67a9b4e037d94db6c91e77143f56"
  }
 }

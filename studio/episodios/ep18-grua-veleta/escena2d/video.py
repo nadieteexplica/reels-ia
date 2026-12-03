@@ -131,8 +131,8 @@ def marca_ok(L, cx, cy, tam, t, t0, alpha=1.0):
 
 # ================================================================================================== E1/E11 ventana
 CAM_VENT = dict(Y=-46, Z=14, pitch=24, F=1750, cx=430, cy=1080, X=-2)
-VEL = 0.30                               # rad/s de giro con viento
-G0 = -0.45                               # giro del cuadro 0: la pluma barre de costado (nunca apunta a cámara)
+VEL = 0.55                               # rad/s de giro con viento (vara relativa: en 0–3 s tiene que pasar algo)
+G0 = -0.95                               # giro del cuadro 0: la pluma barre de costado (nunca apunta a cámara)
 
 
 def giro_ventana(t):
@@ -155,22 +155,28 @@ def giro_ventana(t):
 def plano_ventana(t, sem, loop=False):
     cam3 = K.Cam3D(**CAM_VENT)
     L = lienzo(sem, A.cielo_noche(cam3.horizonte()))
+    # empuje lento hacia la grúa (el marco de la ventana y la almohada van sin cámara: parallax)
+    k = ee(tr(t, 0, C_CORONA)) if not loop else 0.0
+    L.camara(s=1.0 + 0.10 * k, ancla=(470, 820), destino=(470, 820))
     A.ciudad_noche(L, cam3)
-    vacia = aparece(t, wp("sola"), 0.4) if not loop else 1.0
+    vacia = aparece(t, wp("gira"), 0.4) if not loop else 1.0
     pts = A.grua(L, cam3, 0, 0, giro_ventana(t), t=t, cabina_vacia=vacia)
-    A.viento(L, t, 0, 0.8, zona=(0, 450, 1080, 1450), n=18)
+    A.viento(L, t, 0, 1.0, zona=(0, 450, 1080, 1450), n=26, alpha=0.75)
     A.ventana(L, x0=36, y0=210, x1=1044, y1=1520, medio=940)
     A.almohada(L, cy=1720, respira=6 * math.sin(t * 1.4))
     # cabina vacía: etiqueta que sale del vidrio
-    if not loop and t >= wp("sola"):
+    if not loop and t >= wp("gira"):
         vx = sum(p[0] for p in pts["vidrio"]) / 4
         vy = sum(p[1] for p in pts["vidrio"]) / 4
-        K.etiqueta(L, "CABINA: VACÍA", (vx, vy), (420, 1250), t, wp("sola"), C_CORONA - 0.2, tam=52, lado="izq")
-    # píldora del gancho: desde el cuadro 0 (y en el loop, para que el último cuadro sea el primero)
-    if not loop:
-        pild(L, "NADIE LA MANEJA", 520, 1420, t, -1, C_CORONA - 0.15, tam=50)
-    else:
-        pild(L, "NADIE LA MANEJA", 520, 1420, t, wp("obra"), tam=50)
+        K.etiqueta(L, "CABINA: VACÍA", (vx, vy), (420, 1250), t, wp("gira"), C_CORONA - 0.2, tam=52, lado="izq")
+    # flecha curva de giro alrededor de la cabeza desde el cuadro 0 (se ve que GIRA aunque el cuadro esté quieto);
+    # sin píldora: el "nadie la maneja" lo dice la voz (vara relativa: la píldora soltaba el remate antes)
+    cb = pts["cabeza"]
+    sentido = 1 if (loop or t < wp("Nadie") + 0.4) else -1
+    fase = (t * 0.9) % 1.0
+    a0 = 200 if sentido > 0 else 340
+    A.flecha_giro(L, cb[0], cb[1] + 40, 230, 60, a0, a0 + sentido * 140, 0.55 + 0.45 * fase, ancho=9,
+                  alpha=0.9 if not loop else 1.0, cam=True)
     sub(L, t)
     return L
 
